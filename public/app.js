@@ -74,6 +74,7 @@ const els = {
   coverImage: document.getElementById('coverImage'),
   startReadingBtn: document.getElementById('startReadingBtn'),
   openGuideBtn: document.getElementById('openGuideBtn'),
+  authorNoteGuideLink: document.getElementById('authorNoteGuideLink'),
   browseGalleryBtn: document.getElementById('browseGalleryBtn'),
   gallerySection: document.getElementById('gallerySection'),
   chapterGallery: document.getElementById('chapterGallery'),
@@ -600,6 +601,7 @@ function bindEvents() {
   els.homeBtn.addEventListener('click', () => showCover());
   els.guideNavBtn?.addEventListener('click', () => showGuide());
   els.openGuideBtn?.addEventListener('click', () => showGuide());
+  els.authorNoteGuideLink?.addEventListener('click', () => showGuide());
   els.guideBackHomeBtn?.addEventListener('click', () => showCover());
   els.guideStartCh1Btn?.addEventListener('click', () => openChapter(1));
 

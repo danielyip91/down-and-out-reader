@@ -556,11 +556,7 @@
       "title_zh": "當鋪與鮑里斯",
       "wordCount": 1807,
       "readingMinutes": 8,
-      "illustration": {
-        "src": "./illustrations/ch04.svg",
-        "caption_zh": "市立當鋪的櫃檯前",
-        "caption_en": "Pawning the Overcoat at the Crédit Municipal"
-      },
+      "illustration": null,
       "vignette": "pawnshop",
       "paragraphs": [
         {
@@ -874,11 +870,7 @@
       "title_zh": "飢餓與當鋪",
       "wordCount": 2340,
       "readingMinutes": 11,
-      "illustration": {
-        "src": "./illustrations/ch07.svg",
-        "caption_zh": "暮色細雨中的麵包店櫥窗",
-        "caption_en": "Outside the Boulangerie Window at Dusk"
-      },
+      "illustration": null,
       "vignette": "emigre",
       "paragraphs": [
         {
