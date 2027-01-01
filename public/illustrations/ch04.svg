@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <radialGradient id="w1" cx="0.32" cy="0.38" r="0.52">
+      <stop offset="0%" stop-color="#4c6473" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#4c6473" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#f7f3ea" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="w2" cx="0.68" cy="0.52" r="0.46">
+      <stop offset="0%" stop-color="#c8924e" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#9a6b42" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#f7f3ea" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lampGlow" cx="0.5" cy="0.42" r="0.32">
+      <stop offset="0%" stop-color="#f2c879" stop-opacity="0.55"/>
+      <stop offset="60%" stop-color="#d49b54" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#f7f3ea" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="540" fill="#f7f3ea"/>
+  <rect width="960" height="540" fill="url(#w1)"/>
+  <rect width="960" height="540" fill="url(#w2)"/>
+  <rect width="960" height="540" fill="url(#lampGlow)"/>
+
+  <!-- Background pawnshop shelves & wrapped parcels -->
+  <g stroke="#4c6473" stroke-width="1.4" opacity="0.35" stroke-linecap="round">
+    <path d="M130 140h700M130 225h700M130 310h700"/>
+    <rect x="170" y="96" width="84" height="44" rx="3" fill="#4c6473" fill-opacity="0.1"/>
+    <rect x="276" y="104" width="66" height="36" rx="3" fill="#9a6b42" fill-opacity="0.12"/>
+    <rect x="640" y="98" width="96" height="42" rx="3" fill="#4c6473" fill-opacity="0.1"/>
+    <rect x="180" y="180" width="98" height="45" rx="3" fill="#9a6b42" fill-opacity="0.1"/>
+    <rect x="650" y="176" width="86" height="49" rx="3" fill="#4c6473" fill-opacity="0.12"/>
+  </g>
+
+  <!-- Hanging brass lamp -->
+  <g stroke="#2c2621" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M480 40v72"/>
+    <path d="M432 142c10-24 26-30 48-30s38 6 48 30H432z" fill="#9a6b42" fill-opacity="0.32"/>
+    <path d="M468 142c0 9 24 9 24 0" fill="#f5d28a"/>
+  </g>
+
+  <!-- Brass grille of Crédit Municipal counter -->
+  <g stroke="#5a4534" stroke-width="1.8" opacity="0.65">
+    <path d="M220 340h520"/>
+    <path d="M260 190v150M310 190v150M360 190v150M600 190v150M650 190v150M700 190v150"/>
+    <path d="M405 340V235c0-42 150-42 150 0v105" stroke-width="2.2"/>
+  </g>
+
+  <!-- Wooden counter surface -->
+  <path d="M90 342h780l34 118H56l34-118z" fill="#9a6b42" fill-opacity="0.14" stroke="#2c2621" stroke-width="1.8"/>
+  <path d="M120 368h720" stroke="#6e4e37" stroke-width="1.1" opacity="0.35"/>
+
+  <!-- Folded wool overcoat on counter -->
+  <g stroke="#2c2621" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M260 366c45-22 148-24 196-6l18 38c-58 18-166 20-230 2l16-34z" fill="#4c6473" fill-opacity="0.28"/>
+    <path d="M276 382c52-10 132-10 186-2" stroke-width="1.4" opacity="0.65"/>
+    <circle cx="332" cy="378" r="3.5" fill="#2c2621"/>
+    <circle cx="364" cy="376" r="3.5" fill="#2c2621"/>
+    <circle cx="396" cy="377" r="3.5" fill="#2c2621"/>
+  </g>
+
+  <!-- Pocket watch & chain -->
+  <g stroke="#2c2621" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="566" cy="382" r="28" fill="#f7f3ea"/>
+    <circle cx="566" cy="382" r="22" stroke-dasharray="2 4" stroke-width="1.3" stroke="#9a6b42"/>
+    <path d="M566 382v-13M566 382l10 6"/>
+    <path d="M560 350h12M566 350v4"/>
+    <path d="M594 386c22 14 48 16 74 4" stroke="#9a6b42" stroke-dasharray="3 4"/>
+  </g>
+
+  <!-- Pawn ticket & franc coins -->
+  <g stroke="#2c2621" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M622 362l68-8 10 38-68 10-10-40z" fill="#faf7f0"/>
+    <path d="M634 373l44-5M637 383l36-4" stroke="#786d62" stroke-width="1.2"/>
+    <ellipse cx="516" cy="402" rx="14" ry="7" fill="#c79a5b" fill-opacity="0.5"/>
+    <ellipse cx="520" cy="396" rx="14" ry="7" fill="#e2be7f" fill-opacity="0.75"/>
+  </g>
+</svg>

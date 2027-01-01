@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <radialGradient id="dawnGlow" cx="0.52" cy="0.34" r="0.55">
+      <stop offset="0%" stop-color="#f2cf88" stop-opacity="0.52"/>
+      <stop offset="55%" stop-color="#c99558" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#f7f3ea" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="mistBlue" cx="0.22" cy="0.22" r="0.55">
+      <stop offset="0%" stop-color="#4c6473" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#f7f3ea" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="540" fill="#f7f3ea"/>
+  <rect width="960" height="540" fill="url(#mistBlue)"/>
+  <rect width="960" height="540" fill="url(#dawnGlow)"/>
+
+  <!-- Grand classical facade of Hôtel X in morning mist -->
+  <g stroke="#2c2621" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M210 388V122h540v266" fill="#e9e0cf" fill-opacity="0.55"/>
+    <!-- Mansard roof & chimney pots -->
+    <path d="M196 122l28-46h512l28 46H196z" fill="#4c6473" fill-opacity="0.32"/>
+    <rect x="278" y="54" width="16" height="24" fill="#6e4e37" fill-opacity="0.35"/>
+    <rect x="664" y="52" width="16" height="26" fill="#6e4e37" fill-opacity="0.35"/>
+    <!-- Classical columns & cornice -->
+    <path d="M210 176h540M210 264h540" stroke-width="1.4" opacity="0.6"/>
+    <!-- Arched windows -->
+    <rect x="255" y="196" width="44" height="52" rx="22" fill="#4c6473" fill-opacity="0.16"/>
+    <rect x="335" y="196" width="44" height="52" rx="22" fill="#4c6473" fill-opacity="0.16"/>
+    <rect x="580" y="196" width="44" height="52" rx="22" fill="#4c6473" fill-opacity="0.16"/>
+    <rect x="660" y="196" width="44" height="52" rx="22" fill="#4c6473" fill-opacity="0.16"/>
+    <!-- Grand arched entrance with warm dawn light -->
+    <path d="M418 388V276c0-48 124-48 124 0v112" fill="#f3d28e" fill-opacity="0.48" stroke-width="2.2"/>
+    <path d="M480 240v148" stroke-width="1.4" opacity="0.5"/>
+  </g>
+
+  <!-- Two friends walking toward the hotel entrance -->
+  <g stroke="#2c2621" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Boris (taller, with cane) -->
+    <circle cx="352" cy="316" r="11" fill="#f7f3ea"/>
+    <path d="M336 332c10-5 24-5 32 2l6 68h-42l4-70z" fill="#4c6473" fill-opacity="0.42"/>
+    <path d="M346 402l-4 32M362 402l5 32M374 366l12 66" stroke-width="2"/>
+    <!-- Orwell (walking beside him) -->
+    <circle cx="408" cy="326" r="10" fill="#f7f3ea"/>
+    <path d="M394 340c10-4 22-4 28 2l5 62h-38l5-64z" fill="#9a6b42" fill-opacity="0.35"/>
+    <path d="M402 404l-3 30M416 404l4 30" stroke-width="2"/>
+  </g>
+
+  <!-- Damp boulevard cobblestones & dawn reflection -->
+  <path d="M90 388h780" stroke="#2c2621" stroke-width="1.6" opacity="0.45"/>
+  <ellipse cx="480" cy="436" rx="190" ry="24" fill="#f2cf88" fill-opacity="0.28"/>
+  <g stroke="#4c6473" stroke-width="1.2" opacity="0.35" stroke-linecap="round">
+    <path d="M180 422h56M270 444h64M410 456h72M545 446h68M660 428h58M740 452h46"/>
+  </g>
+</svg>

@@ -56,6 +56,7 @@ const state = {
 const els = {
   readingProgress: document.getElementById('readingProgress'),
   homeBtn: document.getElementById('homeBtn'),
+  guideNavBtn: document.getElementById('guideNavBtn'),
   tocTrigger: document.getElementById('tocTrigger'),
   currentChapterLabel: document.getElementById('currentChapterLabel'),
   fontDec: document.getElementById('fontDec'),
@@ -72,10 +73,14 @@ const els = {
   coverView: document.getElementById('coverView'),
   coverImage: document.getElementById('coverImage'),
   startReadingBtn: document.getElementById('startReadingBtn'),
+  openGuideBtn: document.getElementById('openGuideBtn'),
   browseGalleryBtn: document.getElementById('browseGalleryBtn'),
   gallerySection: document.getElementById('gallerySection'),
   chapterGallery: document.getElementById('chapterGallery'),
   upcomingGrid: document.getElementById('upcomingGrid'),
+  guideView: document.getElementById('guideView'),
+  guideBackHomeBtn: document.getElementById('guideBackHomeBtn'),
+  guideStartCh1Btn: document.getElementById('guideStartCh1Btn'),
   readerView: document.getElementById('readerView'),
   chapterArticle: document.getElementById('chapterArticle'),
   chapterPager: document.getElementById('chapterPager'),
@@ -191,7 +196,11 @@ async function init() {
   renderUpcomingRoadmap();
   updateStartButton();
 
-  // Check URL hash (#ch-3)
+  // Check URL hash (#guide or #ch-3)
+  if (window.location.hash === '#guide') {
+    showGuide({ pushHash: false });
+    return;
+  }
   const hashMatch = window.location.hash.match(/^#ch-(\d+)$/);
   if (hashMatch) {
     const chNum = Number(hashMatch[1]);
@@ -343,13 +352,33 @@ function showCover({ pushHash = true } = {}) {
   closeGlossPopover();
   state.currentChapterNum = null;
   els.coverView.classList.remove('hidden');
+  els.guideView.classList.add('hidden');
   els.readerView.classList.add('hidden');
+  els.guideNavBtn?.classList.remove('active');
   els.currentChapterLabel.textContent = '封面與目錄';
   els.readingProgress.style.width = '0%';
   updateStartButton();
   renderToc();
   if (pushHash) {
-    history.replaceState(null, '', '#');
+    history.pushState(null, '', '#');
+  }
+  window.scrollTo({ top: 0, behavior: 'instant' });
+}
+
+function showGuide({ pushHash = true } = {}) {
+  closeToc();
+  closeSettings();
+  closeGlossPopover();
+  state.currentChapterNum = null;
+  els.coverView.classList.add('hidden');
+  els.readerView.classList.add('hidden');
+  els.guideView.classList.remove('hidden');
+  els.guideNavBtn?.classList.add('active');
+  els.currentChapterLabel.textContent = '全書導讀';
+  els.readingProgress.style.width = '0%';
+  renderToc();
+  if (pushHash) {
+    history.pushState(null, '', '#guide');
   }
   window.scrollTo({ top: 0, behavior: 'instant' });
 }
@@ -370,7 +399,9 @@ async function openChapter(num, { pushHash = true } = {}) {
   savePrefs();
 
   els.coverView.classList.add('hidden');
+  els.guideView.classList.add('hidden');
   els.readerView.classList.remove('hidden');
+  els.guideNavBtn?.classList.remove('active');
   els.currentChapterLabel.textContent = `第 ${chapter.roman} 章・${chapter.title_zh}`;
   renderToc();
 
@@ -567,6 +598,10 @@ function updateReadingProgress() {
 
 function bindEvents() {
   els.homeBtn.addEventListener('click', () => showCover());
+  els.guideNavBtn?.addEventListener('click', () => showGuide());
+  els.openGuideBtn?.addEventListener('click', () => showGuide());
+  els.guideBackHomeBtn?.addEventListener('click', () => showCover());
+  els.guideStartCh1Btn?.addEventListener('click', () => openChapter(1));
 
   els.startReadingBtn.addEventListener('click', () => {
     const target = state.prefs.lastChapter || 1;
@@ -677,11 +712,15 @@ function bindEvents() {
 
   // Hash navigation
   window.addEventListener('hashchange', () => {
+    if (window.location.hash === '#guide') {
+      showGuide({ pushHash: false });
+      return;
+    }
     const match = window.location.hash.match(/^#ch-(\d+)$/);
     if (match) {
       const num = Number(match[1]);
       if (num !== state.currentChapterNum) openChapter(num, { pushHash: false });
-    } else if (state.currentChapterNum !== null) {
+    } else {
       showCover({ pushHash: false });
     }
   });

@@ -26,6 +26,7 @@
       </button>
 
       <div class="topbar-center">
+        <button id="guideNavBtn" class="nav-pill" title="閱讀全書導讀">全書導讀</button>
         <button id="tocTrigger" class="chapter-pill" aria-haspopup="dialog" aria-expanded="false">
           <span id="currentChapterLabel">封面與目錄</span>
           <svg class="chevron" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
@@ -125,46 +126,8 @@
         </p>
         <div class="hero-actions">
           <button id="startReadingBtn" class="primary-btn">開始閱讀第一章</button>
+          <button id="openGuideBtn" class="ghost-btn">閱讀全書導讀</button>
           <button id="browseGalleryBtn" class="ghost-btn">瀏覽巴黎篇插畫目錄</button>
-        </div>
-      </div>
-    </section>
-
-    <!-- Editorial Reading Guide -->
-    <section id="guideSection" class="guide-section" aria-label="全書導讀">
-      <div class="guide-card">
-        <div class="guide-header">
-          <span class="section-kicker">EDITOR’S PREFACE · 全書導讀</span>
-          <h2>走進奧威爾的雙城素描：在真實與虛構之間</h2>
-          <p class="guide-lead">
-            1933 年出版的《巴黎倫敦落魄記》是喬治・奧威爾（George Orwell）的第一部長篇作品，也是他正式啟用「奧威爾」這個筆名的起點。書中以冷靜、節制又帶點英式黑色幽默的筆觸，記錄一名身無分文的年輕英國人，先在巴黎底層餐館洗盤子餬口，再回到倫敦街頭與救濟院輾轉流浪的經歷。
-          </p>
-        </div>
-
-        <div class="guide-pillars">
-          <article class="guide-pillar">
-            <span class="pillar-num">01</span>
-            <h3>巴黎與倫敦：兩種截然不同的貧窮</h3>
-            <p>
-              全書 38 章自然切分為「巴黎篇（第 1–22 章）」與「倫敦篇（第 23–38 章）」。巴黎的貧窮是喧鬧而忙亂的——金雞街的清晨叫罵、小酒館的紅酒歌聲、大飯店地下廚房長達十七小時的蒸氣與奔忙；倫敦的貧窮則是潮濕、沉默而無所事事的——排隊等候救濟院（Spike）開門、在泰晤士河堤吹風、被法律與規矩趕著不停步行。
-            </p>
-          </article>
-
-          <article class="guide-pillar guide-pillar-highlight">
-            <span class="pillar-num">02</span>
-            <h3>半自傳，也是一場精巧的「文學虛構」</h3>
-            <p>
-              讀這本書時，最值得留意的一點是：<strong>它並非嚴格意義上的紀實日記，而是揉合親身經歷與文學虛構的「半自傳作品」</strong>。奧威爾自己在 1935 年法文版序言中便曾坦言，書中人物與情節經過大量剪裁與重組——他將不同時期的經歷壓縮成連貫故事，打亂了巴黎與倫敦的真實時間線（現實中他其實先在倫敦體驗過流浪，才前往巴黎），並以多位真實人物為原型揉合出鮑里斯、查理、派迪等鮮明角色，甚至為了戲劇張力潤飾了幾場瀕臨斷糧的危機。書裡那位看似走投無路的「我」，其實始終保有一名中產出身作家的觀察距離；正因這份虛構的剪裁功力，這部作品才能超越單純的社會調查，成為歷久彌新的文學經典。
-            </p>
-          </article>
-
-          <article class="guide-pillar">
-            <span class="pillar-num">03</span>
-            <h3>悠閒慢讀的小提示</h3>
-            <p>
-              這份讀本刻意拿掉了厚重的學術註解，讓你像翻閱旅人速寫本般自在閱讀。文中若遇到巴黎街頭的法文粗話、飲食或時代俚語（例如第一章開頭的 <em>Vache!</em>、<em>Salope!</em> 或 <em>sabots</em>），我們只以細緻的<strong>虛線底線</strong>輕輕標示——滑鼠點一下，就會浮現簡明小註，不打斷閱讀節奏。
-            </p>
-          </article>
         </div>
       </div>
     </section>
@@ -186,6 +149,53 @@
       </div>
       <div id="upcomingGrid" class="upcoming-grid"></div>
     </section>
+  </main>
+
+  <!-- Dedicated Editorial Reading Guide Page (#guide) -->
+  <main id="guideView" class="guide-view hidden" aria-label="全書導讀">
+    <article class="guide-page">
+      <header class="guide-page-header">
+        <span class="section-kicker">EDITOR’S PREFACE · 全書導讀</span>
+        <h1>走進奧威爾的雙城素描：在真實與虛構之間</h1>
+        <p class="guide-lead">
+          1933 年出版的《巴黎倫敦落魄記》（<em>Down and Out in Paris and London</em>）是喬治・奧威爾（George Orwell）的第一部長篇作品，也是他正式啟用「奧威爾」這個筆名的起點。書中以冷靜、節制又帶點英式黑色幽默的筆觸，記錄一名身無分文的年輕英國人，先在巴黎底層餐館洗盤子餬口，再回到倫敦街頭與救濟院輾轉流浪的經歷。
+        </p>
+      </header>
+
+      <div class="guide-sections">
+        <section class="guide-block">
+          <span class="pillar-num">01</span>
+          <h2>巴黎與倫敦：兩種截然不同的貧窮</h2>
+          <p>
+            全書 38 章自然切分為「巴黎篇（第 1–22 章）」與「倫敦篇（第 23–38 章）」。巴黎的貧窮是喧鬧而忙亂的——金雞街的清晨叫罵、小酒館的紅酒歌聲、大飯店地下廚房長達十七小時的蒸氣與奔忙；倫敦的貧窮則是潮濕、沉默而無所事事的——排隊等候救濟院（Spike）開門、在泰晤士河堤吹風、被法律與規矩趕著不停步行。
+          </p>
+        </section>
+
+        <section class="guide-block guide-block-highlight">
+          <span class="pillar-num">02</span>
+          <h2>半自傳，也是一場精巧的「文學虛構」</h2>
+          <p>
+            讀這本書時，最值得留意的一點是：<strong>它並非嚴格意義上的紀實日記，而是揉合親身經歷與文學虛構的「半自傳作品」</strong>。奧威爾自己在 1935 年法文版序言中便曾坦言，書中人物與情節經過大量剪裁與重組——他將不同時期的經歷壓縮成連貫故事，打亂了巴黎與倫敦的真實時間線（現實中他其實先在倫敦體驗過流浪，才前往巴黎），並以多位真實人物為原型揉合出鮑里斯、查理、派迪等鮮明角色，甚至為了戲劇張力潤飾了幾場瀕臨斷糧的危機。
+          </p>
+          <p>
+            書裡那位看似走投無路的「我」，其實始終保有一名中產出身作家的觀察距離；正因這份虛構的剪裁功力，這部作品才能超越單純的社會調查，成為歷久彌新的文學經典。
+          </p>
+        </section>
+
+        <section class="guide-block">
+          <span class="pillar-num">03</span>
+          <h2>悠閒慢讀的小提示</h2>
+          <p>
+            這份讀本刻意拿掉了厚重的學術註解，讓你像翻閱旅人速寫本般自在閱讀。文中若遇到巴黎街頭的法文粗話、飲食或時代俚語（例如第一章開頭的 <em>Vache!</em>、<em>Salope!</em> 或 <em>sabots</em>），我們只以細緻的<strong>虛線底線</strong>輕輕標示——滑鼠點一下，就會浮現簡明小註，不打斷閱讀節奏。
+          </p>
+        </section>
+      </div>
+
+      <div class="guide-page-actions">
+        <button id="guideBackHomeBtn" class="ghost-btn">← 回到首頁與目錄</button>
+        <button id="guideStartCh1Btn" class="primary-btn">開始閱讀第一章 →</button>
+      </div>
+    </article>
   </main>
 
   <!-- Chapter Reader View -->
