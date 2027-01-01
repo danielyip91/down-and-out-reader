@@ -1,0 +1,1765 @@
+{
+  "meta": {
+    "title_en": "Down and Out in Paris and London",
+    "title_zh": "巴黎倫敦落魄記",
+    "author_en": "George Orwell",
+    "author_zh": "喬治・奧威爾",
+    "year": 1933,
+    "edition": "Paris Sketchbook Edition · v0.1 (Chapters I–X)",
+    "coverIllustration": "./illustrations/cover.jpg",
+    "epigraph_en": "O scathful harm, condition of poverte!",
+    "epigraph_zh": "啊，貧窮之境，何等傷人之苦！—— 喬叟"
+  },
+  "glossary": [
+    {
+      "id": "liberte-egalite-fraternite",
+      "term": "Liberté, Egalité, Fraternité",
+      "match": [
+        "Liberté, Egalité, Fraternité"
+      ],
+      "tag": "法文格言",
+      "note": "「自由、平等、博愛」——法國大革命以來的國家格言。奧威爾刻意點出它刻在巴黎公家建築與當鋪外牆上，與眼前的貧困形成微妙反諷。"
+    },
+    {
+      "id": "maitre-dhotel",
+      "term": "maître d'hôtel",
+      "match": [
+        "maître d'hôtel",
+        "maîtres d'hôtel"
+      ],
+      "tag": "法文職稱",
+      "note": "餐廳領班或總管。在 1920 年代巴黎高級飯店裡地位顯赫，負責指揮侍者與接待貴賓，是廚房底層可望而不可即的大人物。"
+    },
+    {
+      "id": "carte-didentite",
+      "term": "carte d'identité",
+      "match": [
+        "carte d'identité"
+      ],
+      "tag": "法文證件",
+      "note": "法國發給外國人的居留身分證。當年外籍勞工在巴黎合法謀生必須持有此證，否則隨時可能遭警方盤查。"
+    },
+    {
+      "id": "credit-municipal",
+      "term": "Crédit Municipal",
+      "match": [
+        "Crédit Municipal"
+      ],
+      "tag": "巴黎機構",
+      "note": "巴黎市立公營當鋪（俗稱 Mont-de-Piété），窮人常把大衣、西裝或懷錶拿去典當，換取幾十法郎勉強度日。"
+    },
+    {
+      "id": "nom-de-dieu",
+      "term": "nom de Dieu",
+      "match": [
+        "nom de Dieu"
+      ],
+      "tag": "法文感嘆",
+      "note": "直譯「以上帝之名」，在巴黎口語裡相當於強烈的「天啊！／該死的！」。"
+    },
+    {
+      "id": "mon-ami",
+      "term": "mon ami",
+      "match": [
+        "mon ami"
+      ],
+      "tag": "法文稱呼",
+      "note": "「我的朋友」。鮑里斯與巴黎街坊說話時常掛在嘴邊，帶著熱絡、老派甚至略帶戲劇感的法式人情味。"
+    },
+    {
+      "id": "sauve-toi",
+      "term": "Sauve-toi",
+      "match": [
+        "Sauve-toi"
+      ],
+      "tag": "法文口語",
+      "note": "「快逃！快閃開！」——情急之下催人趕緊躲避或逃跑的口語。"
+    },
+    {
+      "id": "salope",
+      "term": "Salope",
+      "match": [
+        "Salope"
+      ],
+      "tag": "法文粗話",
+      "note": "巴黎市井吵架時常見的罵人粗話，意近「賤人、潑婦」。書中開篇第一幕便由旅館女老闆的這聲怒罵揭開序幕。"
+    },
+    {
+      "id": "putain",
+      "term": "Putain",
+      "match": [
+        "Putain"
+      ],
+      "tag": "法文粗口",
+      "note": "原意指妓女，但在法國日常口語中常作為強烈咒罵或發洩語氣詞，類似「去他的！／該死！」。"
+    },
+    {
+      "id": "vache",
+      "term": "Vache",
+      "match": [
+        "Vache"
+      ],
+      "tag": "法文俚語",
+      "note": "字面意思是「母牛」，在巴黎街頭罵人時意為「臭母牛、壞蛋、卑鄙的傢伙」，也常用來暗罵警察或討厭的房東。"
+    },
+    {
+      "id": "merde",
+      "term": "Merde",
+      "match": [
+        "Merde"
+      ],
+      "tag": "法文粗口",
+      "note": "字面指「糞便」，是法文裡最常見的感嘆粗口，相當於英文的 Shit 或中文的「該死、見鬼」。"
+    },
+    {
+      "id": "sabots",
+      "term": "sabots",
+      "match": [
+        "sabots"
+      ],
+      "tag": "法文服飾",
+      "note": "木屐；法國傳統以整塊木頭雕成的厚實木鞋，過去常見於農夫、工人與巴黎老城區清晨出門倒垃圾的房東腳上。"
+    },
+    {
+      "id": "bistro",
+      "term": "bistro",
+      "match": [
+        "bistro",
+        "bistros"
+      ],
+      "tag": "巴黎日常",
+      "note": "街角小酒館兼咖啡館，通常設有一張長長的鋅皮吧檯，是巴黎工人與鄰居喝廉價紅酒、聊天唱歌的社交客廳。"
+    },
+    {
+      "id": "plongeur",
+      "term": "plongeur",
+      "match": [
+        "plongeur",
+        "plongeurs"
+      ],
+      "tag": "廚房行話",
+      "note": "原意為「潛水夫」，在巴黎餐館裡專指埋首於地下洗碗間、終日刷洗鍋碗瓢盆與打雜的最底層洗碗工。"
+    },
+    {
+      "id": "patron",
+      "term": "patron",
+      "match": [
+        "patron",
+        "patrons"
+      ],
+      "tag": "法文稱呼",
+      "note": "「老闆、東家」，指小酒館、餐館或廉價旅館的男主人。"
+    },
+    {
+      "id": "debrouillard",
+      "term": "débrouillard",
+      "match": [
+        "débrouillard"
+      ],
+      "tag": "法文形容詞",
+      "note": "「機靈的、腦筋活絡懂得找門路的人」。在落魄度日時，這幾乎是巴黎底層最受推崇的生存本事。"
+    },
+    {
+      "id": "sou",
+      "term": "sou",
+      "match": [
+        "sou",
+        "sous"
+      ],
+      "tag": "法國舊幣",
+      "note": "舊制輔幣「蘇」，1 法郎等於 20 蘇（即 1 蘇 = 5 生丁）。當時 1 法郎約值英幣 2 便士，說「連一蘇都沒有」就是徹底身無分文。"
+    },
+    {
+      "id": "centimes",
+      "term": "centimes",
+      "match": [
+        "centimes",
+        "centime"
+      ],
+      "tag": "法國貨幣",
+      "note": "「生丁」，1 法郎等於 100 生丁。1920 年代末巴黎一塊麵包或一杯廉價咖啡往往只值幾十生丁到一兩法郎。"
+    },
+    {
+      "id": "aperitifs",
+      "term": "apéritifs",
+      "match": [
+        "apéritifs",
+        "apéritif"
+      ],
+      "tag": "法式飲食",
+      "note": "餐前開胃酒（如苦艾酒、苦味酒或雪莉酒），法國人傍晚常坐在酒館外喝上一杯再吃晚餐。"
+    },
+    {
+      "id": "gruyere",
+      "term": "Gruyère",
+      "match": [
+        "Gruyère"
+      ],
+      "tag": "法式飲食",
+      "note": "格呂耶爾起司，源自瑞士的微鹹硬質乳酪，在巴黎雜貨店裡常與法棍麵包一起充當最實惠的一餐。"
+    },
+    {
+      "id": "casserole",
+      "term": "casserole",
+      "match": [
+        "casserole"
+      ],
+      "tag": "法式廚具",
+      "note": "法式厚底平底燉鍋（傳統多為銅製或鑄鐵製），是法國餐館廚房裡最核心、也最沉重的鍋具。"
+    },
+    {
+      "id": "garcon",
+      "term": "garçon",
+      "match": [
+        "garçon"
+      ],
+      "tag": "法文稱呼",
+      "note": "字面意為「男孩」，在 1920 年代的巴黎咖啡館與餐廳裡用來稱呼「侍者、服務生」。"
+    },
+    {
+      "id": "tiens",
+      "term": "Tiens",
+      "match": [
+        "Tiens"
+      ],
+      "tag": "法文語氣",
+      "note": "法文裡極萬用的口語感嘆詞，依語境可譯作「咦！／瞧！／拿去吧！／說起來……」。"
+    },
+    {
+      "id": "voila",
+      "term": "Voilà",
+      "match": [
+        "Voilà"
+      ],
+      "tag": "法文語氣",
+      "note": "「就是這樣／瞧，在這兒」，法國人說完一件事或遞上東西時最愛用的收尾詞。"
+    },
+    {
+      "id": "raffine",
+      "term": "raffiné",
+      "match": [
+        "raffiné"
+      ],
+      "tag": "法文形容詞",
+      "note": "「精緻的、講究品味的」，在奧威爾筆下常帶著一點調侃上流社會做作姿態的意味。"
+    },
+    {
+      "id": "evidemment",
+      "term": "Évidemment",
+      "match": [
+        "Évidemment"
+      ],
+      "tag": "法文副詞",
+      "note": "「顯然、那是當然的」，口語裡常帶著聳肩攤手般的理所當然語氣。"
+    },
+    {
+      "id": "forcement",
+      "term": "forcément",
+      "match": [
+        "forcément"
+      ],
+      "tag": "法文副詞",
+      "note": "「勢必如此、沒辦法的事」，流露一種法式看透世事的無奈與達觀。"
+    },
+    {
+      "id": "sautees",
+      "term": "sautées",
+      "match": [
+        "sautées"
+      ],
+      "tag": "法式烹飪",
+      "note": "煎炒（如 pommes sautées 煎馬鈴薯塊），法文原意有「在鍋中翻跳」之意。"
+    },
+    {
+      "id": "brouilles",
+      "term": "brouillés",
+      "match": [
+        "brouillés"
+      ],
+      "tag": "法式烹飪",
+      "note": "炒碎、攪勻的，菜單上常見於 œufs brouillés（法式嫩炒蛋）。"
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "roman": "I",
+      "part": "paris",
+      "available": true,
+      "title_en": "The Rue du Coq d'Or",
+      "title_zh": "金雞街",
+      "wordCount": 1474,
+      "readingMinutes": 7,
+      "illustration": {
+        "src": "./illustrations/ch01.jpg",
+        "caption_zh": "清晨七點的金雞街",
+        "caption_en": "Rue du Coq d’Or, Seven in the Morning"
+      },
+      "vignette": null,
+      "paragraphs": [
+        {
+          "en": "THE rue du Coq d'Or, Paris, seven in the morning. A succession of furious, choking yells from the street. Madame Monce, who kept the little hotel opposite mine, had come out on to the pavement to address a lodger on the third floor. Her bare feet were stuck into sabots and her grey hair was streaming down.",
+          "zh": "巴黎金雞街，早晨七點。街上傳來一連串憤怒而嘶啞的叫罵聲。在我對面開小旅館的蒙絲太太，赤著腳套上木屐，披散著一頭灰髮，衝到人行道上，仰頭對著三樓的一名房客破口大罵。"
+        },
+        {
+          "en": "MADAME MONCE: 'Salope! Salope! How many times have I told you not to squash bugs on the wallpaper? Do you think you've bought the hotel, eh? Why can't you throw them out of the window like everyone else? Putain! Salope!'",
+          "zh": "蒙絲太太：「臭婊子！臭婊子！我告訴過妳多少遍，別把臭蟲按死在壁紙上？妳以為這家旅館是妳買下來的嗎？妳就不能跟大家一樣，把它們扔出窗外？婊子！臭婊子！」"
+        },
+        {
+          "en": "THE WOMAN ON THE THIRD FLOOR: 'Vache!'",
+          "zh": "三樓的女人：「老母牛！」"
+        },
+        {
+          "en": "Thereupon a whole variegated chorus of yells, as windows were flung open on every side and half the street joined in the quarrel. They shut up abruptly ten minutes later, when a squadron of cavalry rode past and people stopped shouting to look at them.",
+          "zh": "霎時間，四面八方的窗戶猛地推開，半條街的人都加入戰局，爆出一片五花八門的叫罵大合唱。十分鐘後，一隊騎兵打馬經過，眾人停下吵罵去瞧熱鬧，整條街才驟然安靜下來。"
+        },
+        {
+          "en": "I sketch this scene, just to convey something of the spirit of the rue du Coq d'Or. Not that quarrels were the only thing that happened there—but still, we seldom got through the morning without at least one outburst of this description. Quarrels, and the desolate cries of street hawkers, and the shouts of children chasing orange-peel over the cobbles, and at night loud singing and the sour reek of the refuse-carts, made up the atmosphere of the street.",
+          "zh": "我勾勒這幅場面，不過是想傳達幾分金雞街的風氣。倒不是說這裡只會發生爭吵——只不過，我們幾乎沒有哪個早晨能安穩度過，不爆發至少一場這類風波。吵架聲、小販淒涼的叫賣聲、孩子們在鵝卵石路上追踢橘子皮的喧鬧聲，再加上入夜後高亢的歌聲與垃圾車散發的酸臭味，共同交織出這條街的氣息。"
+        },
+        {
+          "en": "It was a very narrow street—a ravine of tall, leprous houses, lurching towards one another in queer attitudes, as though they had all been frozen in the act of collapse. All the houses were hotels and packed to the tiles with lodgers, mostly Poles, Arabs and Italians. At the foot of the hotels were tiny bistros, where you could be drunk for the equivalent of a shilling. On Saturday nights about a third of the male population of the quarter was drunk. There was fighting over women, and the Arab navvies who lived in the cheapest hotels used to conduct mysterious feuds, and fight them out with chairs and occasionally revolvers. At night the policemen would only come through the street two together. It was a fairly rackety place. And yet amid the noise and dirt lived the usual respectable French shopkeepers, bakers and laundresses and the like, keeping themselves to themselves and quietly piling up small fortunes. It was quite a representative Paris slum.",
+          "zh": "這條街極為狹窄，宛如一條峽谷，兩側林立著高大而斑駁破敗的樓房，歪歪斜斜地朝彼此傾軋，彷彿全在即將倒塌的那一瞬間被定格了。每棟房子都是旅館，從底層一路塞滿到屋瓦下，住客多半是波蘭人、阿拉伯人和義大利人。旅館一樓全是小小的小酒館，花上相當於一先令的錢，就能喝個酩酊大醉。每逢週六夜晚，這一帶約莫有三分之一的男人都會喝醉。人們會為女人大打出手，而住在最廉價旅館裡的阿拉伯苦力，彼此間總有些莫名其妙的宿怨，動輒抄起椅子，偶爾甚至拔出手槍來火併。到了晚上，警察巡邏非得兩人結伴才敢走進這條街。這裡確實相當烏煙瘴氣。然而，就在這片喧囂與污穢之中，也住著法國尋常那種規規矩矩的小店主、麵包師、洗衣婦之流，安分守己，默默攢下一筆小財。這是一處再典型不過的巴黎貧民窟。"
+        },
+        {
+          "en": "My hotel was called the Hôtel des Trois Moineaux. It was a dark, rickety warren of five storeys, cut up by wooden partitions into forty rooms. The rooms were small arid inveterately dirty, for there was no maid, and Madame F., the patronne, had no time to do any sweeping. The walls were as thin as matchwood, and to hide the cracks they had been covered with layer after layer of pink paper, which had come loose and housed innumerable bugs. Near the ceiling long lines of bugs marched all day like columns of soldiers, and at night came down ravenously hungry, so that one had to get up every few hours and kill them in hecatombs. Sometimes when the bugs got too bad one used to burn sulphur and drive them into the next room; whereupon the lodger next door would retort by having his room sulphured, and drive the bugs back. It was a dirty place, but homelike, for Madame F. and her husband were good sorts. The rent of the rooms varied between thirty and fifty francs a week.",
+          "zh": "我住的旅館叫「三隻麻雀旅館」。那是座昏暗、搖搖欲墜的五層迷宮，用木板隔成了四十個房間。房間又小又積垢難除，因為店裡沒雇女僕，老闆娘F太太又忙得騰不出手打掃。牆壁薄得像火柴盒木片，為了遮住裂縫，牆上糊了一層又一層的粉紅壁紙，如今全都翹了起來，裡頭藏著數不清的臭蟲。白天裡，成群的臭蟲排成長隊，像行軍的士兵似的在天花板邊緣緩緩爬行；到了夜裡，牠們便飢腸轆轆地湧下來，害得人每隔幾小時就得起身大開殺戒。有時臭蟲實在猖獗得受不了，人們便點燃硫磺，把牠們趕到隔壁房間；隔壁房客隨即如法炮製，也在房裡燻硫磺，把臭蟲再趕回來。這裡雖然髒亂，卻頗有人情味，因為F太太和她丈夫都是好心腸的人。房租大約每週三十到五十法郎不等。"
+        },
+        {
+          "en": "The lodgers were a floating population, largely foreigners, who used to turn up without luggage, stay a week and then disappear again. They were of every trade—cobblers, bricklayers, stonemasons, navvies, students, prostitutes, rag-pickers. Some of them were fantastically poor. In one of the attics there was a Bulgarian student who made fancy shoes for the American market. From six to twelve he sat on his bed, making a dozen pairs of shoes and earning thirty-five francs; the rest of the day he attended lectures at the Sorbonne. He was studying for the Church, and books of theology lay face-down on his leather-strewn floor. In another room lived a Russian woman and her son, who called himself an artist. The mother worked sixteen hours a day, darning socks at twenty-five centimes a sock, while the son, decently dressed, loafed in the Montparnasse cafés. One room was let to two different lodgers, one a day worker and the other a night worker. In another room a widower shared the same bed with his two grown-up daughters, both consumptive.",
+          "zh": "這裡的房客流動性極大，多半是外國人，往往兩手空空而來，住上一週便又杳無蹤跡。他們三教九流應有盡有——鞋匠、瓦匠、石匠、苦力、學生、妓女、拾荒者。其中有些人窮得簡直匪夷所思。有間閣樓裡住著一名保加利亞學生，靠縫製銷往美國市場的精緻女鞋維生。每天早上六點到中午十二點，他坐在床上縫出一打鞋子，掙得三十五法郎；其餘時間則去索邦大學聽課。他攻讀神學，立志獻身教會，滿是碎皮料的地板上，神學書籍就這麼攤開扣著。另一間房裡住著一位俄國婦人與她的兒子，兒子自稱藝術家。母親每天工作十六個小時，替人補襪子，補一隻賺二十五生丁，兒子卻穿得體體面面，整日在蒙帕納斯的咖啡館裡閒晃。有間房同時租給兩名房客，一個上白班，一個上夜班。還有一間房裡，一名鰥夫和兩個已成年的女兒同睡一張床，兩個女兒都染了肺癆。"
+        },
+        {
+          "en": "There were eccentric characters in the hotel. The Paris slums are a gathering-place for eccentric people—people who have fallen into solitary, half-mad grooves of life and given up trying to be normal or decent. Poverty frees them from ordinary standards of behaviour, just as money frees people from work. Some of the lodgers in our hotel lived lives that were curious beyond words.",
+          "zh": "旅館裡頗有些古怪人物。巴黎的貧民窟向來是怪人的聚集地——這些人跌進了孤僻、近乎瘋狂的生活軌道，早就放棄了維持正常或體面。貧窮使他們擺脫了世俗的行為規範，正如金錢使人免於勞役一般。我們旅館裡有幾位房客的活法，怪異得簡直難以言喻。"
+        },
+        {
+          "en": "There were the Rougiers, for instance, an old, ragged, dwarfish couple who plied an extraordinary trade. They used to sell postcards on the Boulevard St Michel. The curious thing was that the postcards were sold in sealed packets as pornographic ones, but were actually photographs of chateaux on the Loire; the buyers did not discover this till too late, and of course never complained. The Rougiers earned about a hundred francs a week, and by strict economy managed to be always half starved and half drunk. The filth of their room was such that one could smell it on the floor below. According to Madame F., neither of the Rougiers had taken off their clothes for four years.",
+          "zh": "好比魯日耶夫婦，這對衣衫襤褸、身材矮小的老夫妻幹著一門稀奇古怪的營生。他們在聖米歇爾大道上兜售明信片。妙就妙在，這些明信片裝在密封的紙袋裡，當作春宮照片來賣，裡頭裝的其實全是羅亞爾河沿岸的城堡風景照；買家往往事後才發現上當，當然也絕不會回頭理論。魯日耶夫婦每週能掙上約一百法郎，靠著精打細算，總能讓自己常年處於半飢半醉的狀態。他們房間的惡臭，連樓下都聞得到。據F太太說，這兩口子已經整整四年沒脫過衣服了。"
+        },
+        {
+          "en": "Or there was Henri, who worked in the sewers. He was a tall, melancholy man with curly hair, rather romantic-looking in his long, sewer-man's boots. Henri's peculiarity was that he did not speak, except for the purposes of work, literally for days together. Only a year before he had been a chauffeur in good employ and saving money. One day he fell in love, and when the girl refused him he lost his temper and kicked her. On being kicked the girl fell desperately in love with Henri, and for a fortnight they lived together and spent a thousand francs of Henri's money. Then the girl was unfaithful; Henri planted a knife in her upper arm and was sent to prison for six months. As soon as she had been stabbed the girl fell more in love with Henri than ever, and the two made up their quarrel and agreed that when Henri came out of jail he should buy a taxi and they would marry and settle down. But a fortnight later the girl was unfaithful again, and when Henri came out she was with child, Henri did not stab her again. He drew out all his savings and went on a drinking-bout that ended in another month's imprisonment; after that he went to work in the sewers. Nothing would induce Henri to talk. If you asked him why he worked in the sewers he never answered, but simply crossed his wrists to signify handcuffs, and jerked his head southward, towards the prison. Bad luck seemed to have turned him half-witted in a single day.",
+          "zh": "又好比在下水道工作的亨利。他是個高大憂鬱的男人，留著一頭捲髮，穿上長筒下水道膠靴，模樣竟有幾分浪漫氣息。亨利的怪癖在於，除了工作上非說不可的話之外，他可以一連好幾天一字不吐。就在一年前，他還是個待遇優渥的司機，正存著錢呢。有天他墜入愛河，姑娘拒絕了他，他一時火大踢了她一腳。挨了這一腳，姑娘反倒死心塌地愛上了他，兩人同居了兩週，花掉亨利一千法郎。後來姑娘移情別戀，亨利一刀扎進她上臂，為此坐了六個月牢。被捅了一刀之後，姑娘竟比從前更愛亨利了，兩人冰釋前嫌，約定等亨利出獄就買輛計程車，結婚成家。誰知才過兩週，姑娘又紅杏出牆；等亨利出獄時，她已經懷了身孕。這回亨利沒有再動刀。他取出全部積蓄，喝了場天昏地暗的大酒，結果又進了監獄關了一個月；出獄後，他便去下水道做工了。任憑你怎麼逗他，亨利都不肯開口。要是問他為何去下水道工作，他從不回答，只是把雙腕交叉比出手銬的模樣，再朝南邊監獄的方向甩一下頭。厄運彷彿在一天之內就把他折磨得半痴半傻了。"
+        },
+        {
+          "en": "Or there was R., an Englishman, who lived six months of the year in Putney with his parents and six months in France. During his time in France he drank four litres of wine a day, and six litres on Saturdays; he had once travelled as far as the Azores, because the wine there is cheaper than anywhere in Europe. He was a gentle, domesticated creature, never rowdy or quarrelsome, and never sober. He would lie in bed till midday, and from then till midnight he was in his corner of the bistro, quietly and methodically soaking. While he soaked he talked, in a refined, womanish voice, about antique furniture. Except myself, R. was the only Englishman in the quarter.",
+          "zh": "還有R，一名英國人，一年有半年在帕特尼陪父母同住，另半年則待在法國。在法國的日子裡，他每天要喝四公升葡萄酒，星期六則喝上六公升；他曾一路遠行到亞速爾群島，只因那裡的酒比歐洲任何地方都便宜。他是個溫和馴順的人，從不鬧事也不吵架，卻也從沒清醒過。他總在床上躺到正午，此後直到午夜都窩在小酒館的角落裡，安靜而有條不紊地把自己灌醉。一邊喝，他一邊用一種文雅而略帶女氣的嗓音，談論著古董家具。除了我之外，R是這一帶唯一的英國人。"
+        },
+        {
+          "en": "There were plenty of other people who lived lives just as eccentric as these: Monsieur Jules, the Roumanian, who had a glass eye and would not admit it, Furex the Limousin stonemason, Roucolle the miser—he died before my time, though—old Laurent the rag-merchant, who used to copy his signature from a slip of paper he carried in his pocket. It would be fun to write some of their biographies, if one had time. I am trying to describe the people in our quarter, not for the mere curiosity, but because they are all part of the story. Poverty is what I am writing about, and I had my first contact with poverty in this slum. The slum, with its dirt and its queer lives, was first an object-lesson in poverty, and then the background of my own experiences. It is for that reason that I try to give some idea of what life was like there.",
+          "zh": "活得同樣古怪的人還有不少：羅馬尼亞人儒勒先生，裝了隻假眼卻死不承認；利穆贊來的石匠菲雷克斯；守財奴魯科勒——不過他死在我搬來之前；還有老收破爛的洛朗，每次簽名都得掏出口袋裡的紙條照著抄。若有工夫，替他們寫幾篇小傳倒也挺有趣。我費心描寫這一帶的人物，並非出於獵奇，而是因為他們全都是這段故事的一部分。我所要寫的是貧窮，而我初次與貧窮正面交鋒，正是在這片貧民窟裡。這片充斥著污垢與古怪人生的貧民窟，先是給我上了一堂活生生的貧窮課，隨後便成了我自身經歷的背景。正因如此，我才想盡力勾勒出那裡的生活面貌。"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "roman": "II",
+      "part": "paris",
+      "available": true,
+      "title_en": "Charlie at the Bistro",
+      "title_zh": "小酒館裡的查理",
+      "wordCount": 1967,
+      "readingMinutes": 9,
+      "illustration": {
+        "src": "./illustrations/ch02.jpg",
+        "caption_zh": "旅館樓下的小酒館",
+        "caption_en": "The Bistro at the Foot of the Hotel"
+      },
+      "vignette": null,
+      "paragraphs": [
+        {
+          "en": "LIFE in the quarter. Our bistro, for instance, at the foot of the Hôtel des Trois Moineaux. A tiny brick-floored room, half underground, with wine-sodden tables, and a photograph of a funeral inscribed 'Crédit est mort'; and red-sashed workmen carving sausage with big jack-knives; and Madame F., a splendid Auvergnat peasant woman with the face of a strong-minded cow, drinking Malaga all day 'for her stomach'; and games of dice for apéritifs; and songs about 'Les Fraises et Les Framboises', and about Madelon, who said, 'Comment épouser un soldat, moi qui aime tout le régiment?'; and extraordinarily public love-making. Half the hotel used to meet in the bistro in the evenings. I wish one could find a pub in London a quarter as cheery.",
+          "zh": "這便是街區裡的日常生活。好比我們那間小酒館，就設在三隻麻雀旅館的底層。那是一間半地下室的狹小磚地房間，擺著浸滿酒漬的桌子，牆上掛著一張葬禮照片，題著「賒帳已死」；繫著紅腰帶的工人用大摺刀切著香腸；F太太是位了不起的奧弗涅農婦，長著一張剛毅母牛似的臉，成天喝著馬拉加甜酒，說是「養胃」；人們擲骰子賭開胃酒；唱著《草莓與覆盆子》，唱著瑪德隆那首「我愛的是整個軍團，怎能只嫁一個兵？」；還有毫不避人的當眾調情。一到晚上，旅館裡半數房客都會聚到小酒館裡。我真盼著倫敦能有哪間酒吧，哪怕只有這裡四分之一的快活勁兒也好。"
+        },
+        {
+          "en": "One heard queer conversations in the bistro. As a sample I give you Charlie, one of the local curiosities, talking.",
+          "zh": "在小酒館裡常能聽到些稀奇古怪的談話。我就舉查理——當地的一大奇人——的高談闊論作個例子吧。"
+        },
+        {
+          "en": "Charlie was a youth of family and education who had run away from home and lived on occasional remittances. Picture him very pink and young, with the fresh cheeks and soft brown hair of a nice little boy, and lips excessively red and wet, like cherries. His feet are tiny, his arms abnormally short, his hands dimpled like a baby's. He has a way of dancing and capering while he talks, as though he were too happy and too full of life to keep still for an instant. It is three in the afternoon, and there is no one in the bistro except Madame F. and one or two men who are out of work; but it is all the same to Charlie whom he talks to, so long as he can talk about himself. He declaims like an orator on a barricade, rolling the words on his tongue and gesticulating with his short arms. His small, rather piggy eyes glitter with enthusiasm. He is, somehow, profoundly disgusting to see.",
+          "zh": "查理出身書香門第，受過良好教育，離家出走後靠家裡偶爾寄來的匯款度日。你可以想像他那副模樣：皮膚粉嫩年輕，長著乖巧小男孩般的紅潤臉頰與柔軟棕髮，嘴唇紅得過分又濕潤，活像櫻桃。他的腳極小，手臂奇短，雙手像嬰兒般帶著肉窩。他說起話來總愛手舞足蹈、蹦蹦跳跳，彷彿渾身洋溢著過剩的快活與生氣，一刻也靜不下來。此刻是下午三點，小酒館裡除了F太太和一兩個失業漢之外別無他人；但對查理來說，聽眾是誰無關緊要，只要能大談自己就行。他像站在街壘上的演說家般慷慨陳詞，把字句含在舌尖反覆品味，揮舞著那雙短胳膊。他那雙略似豬眼的細小眼睛裡閃爍著狂熱的光芒。不知怎麼的，他這副模樣著實令人深感作嘔。"
+        },
+        {
+          "en": "He is talking of love, his favourite subject.",
+          "zh": "他正在大談愛情——他最熱衷的話題。"
+        },
+        {
+          "en": "'Ah, l'amour, l'amour! Ah, que les femmes m'ont tué! Alas, messieurs et dames, women have been my ruin, beyond all hope my ruin. At twenty-two I am utterly worn out and finished. But what things I have learned, what abysses of wisdom have I not plumbed! How great a thing it is to have acquired the true wisdom, to have become in the highest sense of the word a civilized man, to have become raffiné, vicieux,' etc. etc.",
+          "zh": "「啊，愛情，愛情！啊，女人真是要了我的命！唉，諸位先生女士，女人徹底毀了我，毀得無可救藥。才二十二歲，我就已經筋疲力盡、徹底玩完了。但我領悟了多少事啊，我探測過多少智慧的深淵！能夠獲得真正的智慧，成為最高意義上的文明人，變得精緻而墮落，這是多麼了不起的事啊！」諸如此類，滔滔不絕。"
+        },
+        {
+          "en": "'Messieurs et dames, I perceive that you are sad. Ah, mais la vie est belle—you must not be sad. Be more gay, I beseech you!",
+          "zh": "「諸位先生女士，我看得出你們很憂鬱。啊，可是人生多美妙啊——你們萬萬不可憂鬱。快活點兒吧，我懇求你們！"
+        },
+        {
+          "en": "'Ah, que la vie est belle! Listen, messieurs et dames, out of the fullness of my experience I will discourse to you of love. I will explain to you what is the true meaning of love—what is the true sensibility, the higher, more refined pleasure which is known to civilized men alone. I will tell you of the happiest day of my life. Alas, but I am past the time when I could know such happiness as that. It is gone for ever—the very possibility, even the desire for it, are gone.",
+          "zh": "「啊，人生多美妙啊！聽著，諸位先生女士，我要憑著自己飽經滄桑的閱歷，向你們闡述愛情。我要向你們解釋什麼是愛情的真諦——什麼才是真正的敏銳感受，那種唯有文明人才能領略的高級而精緻的歡愉。我要講講我一生中最幸福的一天。唉，可惜我已經過了能夠體會那種幸福的年紀了。它一去不復返了——連那種可能性，甚至連那份渴望，都已蕩然無存。"
+        },
+        {
+          "en": "'Listen, then. It was two years ago; my brother was in Paris—he is a lawyer—and my parents had told him to find me and take me out to dinner. We hate each other, my brother and I, but we preferred not to disobey my parents. We dined, and at dinner he grew very drunk upon three bottles of Bordeaux. I took him back to his hotel, and on the way I bought a bottle of brandy, and when we had arrived I made my brother drink a tumblerful of it—I told him it was something to make him sober. He drank it, and immediately he fell down like somebody in a fit, dead drunk. I lifted him up and propped his back against the bed; then I went through his pockets. I found eleven hundred francs, and with that I hurried down the stairs, jumped into a taxi, and escaped. My brother did not know my address—I was safe.",
+          "zh": "「聽好了。那是兩年前的事；我哥哥來了巴黎——他是個律師——父母囑咐他找到我，請我吃頓飯。我和哥哥彼此憎惡，但都不願違逆父母。我們吃了晚飯，席間他喝了三瓶波爾多紅酒，醉得一塌糊塗。我送他回旅館，半路上買了一瓶白蘭地，到了房間便哄哥哥喝下一整大杯——我告訴他那是解酒的。他一口灌下去，立刻像羊癇瘋發作似的倒地不醒，徹底爛醉如泥。我把他扶起來靠在床邊，接著翻遍他的口袋，搜出一千一百法郎，拿了錢便飛奔下樓，跳上計程車溜之大吉。哥哥不知道我的住處——我安全得很。"
+        },
+        {
+          "en": "'Where does a man go when he has money? To the bordels, naturally. But you do not suppose that I was going to waste my time on some vulgar debauchery fit only for navvies? Confound it, one is a civilized man! I was fastidious, exigeant, you understand, with a thousand francs in my pocket. It was midnight before I found what I was looking for. I had fallen in with a very smart youth of eighteen, dressed en smoking and with his hair cut à l'américaine, and we were talking in a quiet bistro away from the boulevards. We understood one another well, that youth and I. We talked of this and that, and discussed ways of diverting oneself. Presently we took a taxi together and were driven away.",
+          "zh": "「男人手裡有了錢，會上哪兒去？當然是逛妓院囉。但你們可別以為，我會把時間浪費在只配給苦力享用的庸俗放蕩上頭。見鬼，我好歹是個文明人！兜裡揣著一千法郎，我可是講究得很、挑剔得很，你們懂吧。直到午夜，我才找著心儀的門路。我結識了一個十八歲的時髦少年，穿著無尾禮服，剪著美式短髮，我們在遠離林蔭大道的一間幽靜小酒館裡聊了起來。那少年和我可真是心有靈犀。我們天南地北地聊著，商量著尋歡作樂的門道。沒過多久，我們便一同搭上計程車離去。"
+        },
+        {
+          "en": "'The taxi stopped in a narrow, solitary street with a single gas-lamp flaring at the end. There were dark puddles among the stones. Down one side ran the high, blank wall of a convent. My guide led me to a tall, ruinous house with shuttered windows, and knocked several times at the door. Presently there was a sound of footsteps and a shooting of bolts, and the door opened a little. A hand came round the edge of it; it was a large, crooked hand, that held itself palm upwards under our noses, demanding money.",
+          "zh": "「計程車停在一條狹窄偏僻的小街上，街尾孤零零地燃著一盞煤氣燈。石板路間積著黑黝黝的水窪。街道一側是修道院高聳光禿的圍牆。我的引路人帶我來到一棟高大破舊、窗板緊閉的屋子前，敲了幾下門。片刻後，裡頭傳來腳步聲與抽開門閂的響動，門開了一道縫。一隻手從門邊伸了出來，那是隻又大又扭曲的手，掌心朝上遞到我們鼻尖底下討錢。"
+        },
+        {
+          "en": "'My guide put his foot between the door and the step. \"How much do you want?\" he said.",
+          "zh": "「我的引路人把腳卡在門與門檻之間。『妳要多少？』他問。"
+        },
+        {
+          "en": "'\"A thousand francs,\" said a woman's voice. \"Pay up at once or you don't come in.\"",
+          "zh": "「『一千法郎，』一個女人的聲音說，『馬上付清，否則免進。』"
+        },
+        {
+          "en": "'I put a thousand francs into the hand and gave the remaining hundred to my guide: he said good night and left me. I could hear the voice inside counting the notes, and then a thin old crow of a woman in a black dress put her nose out and regarded me suspiciously before letting me in. It was very dark inside: I could see nothing except a flaring gas-jet that illuminated a patch of plaster wall, throwing everything else into deeper shadow. There was a smell of rats and dust. Without speaking, the old woman lighted a candle at the gas-jet, then hobbled in front of me down a stone passage to the top of a flight of stone steps.",
+          "zh": "「我把一千法郎放進那隻手裡，把剩下的一百法郎給了引路人；他道了聲晚安便離去了。我聽見門裡傳來數鈔票的聲音，隨後一個穿著黑衣、瘦得像隻老烏鴉般的女人探出鼻子，滿懷狐疑地打量我一番，這才放我進去。裡頭漆黑一片，只見一簇跳動的煤氣火苗照亮了一小塊粉刷牆壁，反倒把周遭襯得更加陰森。空氣中瀰漫著老鼠與灰塵的氣味。老太婆一言不發，湊到煤氣火苗前點燃一支蠟燭，隨即一瘸一拐地領著我穿過一條石砌走廊，來到一段石階頂端。"
+        },
+        {
+          "en": "'\"Voilà!\" she said; \"go down into the cellar there and do what you like. I shall see nothing, hear nothing, know nothing. You are free, you understand—perfectly free.\"",
+          "zh": "「『瞧！』她說，『下到地窖裡去吧，你想幹什麼都行。我什麼也看不見，什麼也聽不見，什麼也不知道。你是自由的，你懂嗎——徹徹底底的自由。』"
+        },
+        {
+          "en": "'Ha, messieurs, need I describe to you—forcément, you know it yourselves—that shiver, half of terror and half of joy, that goes through one at these moments? I crept down, feeling my way; I could hear my breathing and the scraping of my shoes on the stones, otherwise all was silence. At the bottom of the stairs my hand met an electric switch. I turned it, and a great electrolier of twelve red globes flooded the cellar with a red light. And behold, I was not in a cellar, but in a bedroom, a great, rich, garish bedroom, coloured blood red from top to bottom. Figure it to yourselves, messieurs et dames! Red carpet on the floor, red paper on the walls, red plush on the chairs, even the ceiling red; everywhere red, burning into the eyes. It was a heavy, stifling red, as though the light were shining through bowls of blood. At the far end stood a huge, square bed, with quilts red like the rest, and on it a girl was lying, dressed in a frock of red velvet. At the sight of me she shrank away and tried to hide her knees under the short dress.",
+          "zh": "「哈，諸位先生，還用我形容嗎——你們自己想必也懂——在這種時刻，那股半是恐懼、半是狂喜的戰慄會如何貫穿全身？我摸索著躡手躡腳走下去；四周萬籟俱寂，只聽得見自己的呼吸聲和鞋底摩擦石階的沙沙聲。走到台階盡頭，我的手摸到一個電燈開關。我一按下去，一盞綴著十二個紅燈罩的大吊燈頓時將整間地窖淹沒在紅光之中。放眼望去，我身處的哪裡是什麼地窖，分明是一間臥室，一間寬大、華麗而俗豔的臥室，從上到下全是血紅色。諸位先生女士，你們想像一下吧！地板鋪著紅地毯，牆上糊著紅壁紙，椅子包著紅長毛絨，連天花板都是紅的；觸目所及盡是刺眼的紅。那是種沉重而令人窒息的紅，彷彿燈光是透過一碗碗鮮血照射出來的。房間深處擺著一張碩大的方床，床上的被褥同樣一片鮮紅，上頭躺著一個姑娘，穿著件紅絲絨連衣裙。一見到我，她便往後縮去，試圖用短裙遮住膝蓋。"
+        },
+        {
+          "en": "'I had halted by the door. \"Come here, my chicken,\" I called to her.",
+          "zh": "「我在門口停下腳步。『過來，我的小雞兒。』我喚她。"
+        },
+        {
+          "en": "'She gave a whimper of fright. With a bound I was beside the bed; she tried to elude me, but I seized her by the throat—like this, do you see?—tight! She struggled, she began to cry out for mercy, but I held her fast, forcing back her head and staring down into her face. She was twenty years old, perhaps; her face was the broad, dull face of a stupid child, but it was coated with paint and powder, and her blue, stupid eyes, shining in the red light, wore that shocked, distorted look that one sees nowhere save in the eyes of these women. She was some peasant girl, doubtless, whom her parents had sold into slavery.",
+          "zh": "「她嚇得發出一聲嗚咽。我一步竄到床邊；她想躲閃，但我一把扼住她的喉嚨——就像這樣，看見沒？——緊緊扼住！她拼命掙扎，開口求饒，我卻死死按住她，扳過她的頭，低頭端詳她的臉。她大概二十歲上下，長著一張蠢笨孩童般寬闊而呆鈍的臉，臉上塗滿厚厚的脂粉；她那雙愚笨的藍眼睛在紅光下閃爍著，流露出一種驚駭而扭曲的神色，那是唯有在這類女人眼中才能見到的神情。她多半是個鄉下姑娘，被父母賣身為奴罷了。"
+        },
+        {
+          "en": "'Without another word I pulled her off the bed and threw her on to the floor. And then I fell upon her like a tiger! Ah, the joy, the incomparable rapture of that time! There, messieurs et dames, is what I would expound to you; Voilà l'amour! There is the true love, there is the only thing in the world worth striving for; there is the thing beside which all your arts and ideals, all your philosophies and creeds, all your fine words and high attitudes, are as pale and profitless as ashes. When one has experienced love—the true love—what is there in the world that seems more than a mere ghost of joy?",
+          "zh": "「我二話不說，把她從床上拽下來摔在地板上，接著便如猛虎般撲了上去！啊，那份狂喜，那份無與倫比的銷魂蝕骨！諸位先生女士，這正是我要向你們闡述的：這就是愛情！這才是真正的愛情，是世間唯一值得追尋之物；在它面前，你們所有的藝術與理想、所有的哲學與信條、所有的華美辭藻與高尚姿態，全都蒼白無益，有如死灰。一旦體驗過愛情——真正的愛情——世上還有什麼不是徒具形骸的歡愉幻影？"
+        },
+        {
+          "en": "'More and more savagely I renewed the attack. Again and again the girl tried to escape; she cried out for mercy anew, but I laughed at her.",
+          "zh": "「我一次比一次兇狠地再度進攻。姑娘反覆試圖逃脫，一次次哀聲求饒，我卻放聲大笑。"
+        },
+        {
+          "en": "'\"Mercy!\" I said, \"do you suppose I have come here to show mercy? Do you suppose I have paid a thousand francs for that?\" I swear to you, messieurs et dames, that if it were not for that accursed law that robs us of our liberty, I would have murdered her at that moment.",
+          "zh": "「『求饒！』我說，『妳以為我上這兒來是為了發慈悲的？妳以為我花了一千法郎就為了這個？』諸位先生女士，我向你們發誓，要不是有那該死的法律剝奪了我們的自由，那一刻我真會把她活活殺死。"
+        },
+        {
+          "en": "'Ah, how she screamed, with what bitter cries of agony. But there was no one to hear them; down there under the streets of Paris we were as secure as at the heart of a pyramid. Tears streamed down the girl's face, washing away the powder in long, dirty smears. Ah, that irrecoverable time! You, messieurs et dames, you who have not cultivated the finer sensibilities of love, for you such pleasure is almost beyond conception. And I too, now that my youth is gone—ah, youth!—shall never again see life so beautiful as that. It is finished.",
+          "zh": "「啊，她尖叫得有多慘，發出了多麼淒厲痛苦的哀號。但沒人聽得見；在巴黎街道深處的地底，我們就像身處金字塔核心般萬無一失。淚水順著姑娘的臉頰滾落，把脂粉沖出一道道污濁的長痕。啊，那段再也追不回來的時光！諸位先生女士，你們從未涵養過愛情的精微情致，對你們而言，這般歡愉簡直超乎想像。而我也一樣，如今青春已逝——啊，青春！——再也不會見到那樣美妙的人生了。一切都結束了。"
+        },
+        {
+          "en": "'Ah yes, it is gone—gone for ever. Ah, the poverty, the shortness, the disappointment of human joy! For in reality—car en realité, what is the duration of the supreme moment of love. It is nothing, an instant, a second perhaps. A second of ecstasy, and after that—dust, ashes, nothingness.",
+          "zh": "「啊，是的，一切都過去了——一去不復返了。啊，人類歡愉的貧乏、短暫與失落！因為說到底，愛情最極致的瞬間究竟能持續多久？微不足道，不過一剎那，或許只有一秒鐘。一秒鐘的狂喜，而後便是——塵土、灰燼、虛無。"
+        },
+        {
+          "en": "'And so, just for one instant, I captured the supreme happiness, the highest and most refined emotion to which human beings can attain. And in the same moment it was finished, and I was left—to what? All my savagery, my passion, were scattered like the petals of a rose. I was left cold and languid, full of vain regrets; in my revulsion I even felt a kind of pity for the weeping girl on the floor. Is it not nauseous, that we should be the prey of such mean emotions? I did not look at the girl again; my sole thought was to get away. I hastened up the steps of the vault and out into the street. It was dark and bitterly cold, the streets were empty, the stones echoed under my heels with a hollow, lonely ring. All my money was gone, I had not even the price of a taxi fare. I walked back alone to my cold, solitary room.",
+          "zh": "「就這樣，僅僅在那一瞬間，我捕捉到了至高無上的幸福，人類所能企及的最高尚、最精緻的情感。而在同一剎那，它便宣告終結，留給我的又是什麼？我所有的野性與激情，全都像玫瑰花瓣般飄散殆盡。我只剩下滿心的冰冷、倦怠與徒勞的懊悔；在厭惡之餘，我對地板上抽泣的姑娘竟生出了一絲憐憫。我們竟然會淪為這等卑微情緒的俘虜，豈不令人作嘔？我沒有再看那姑娘一眼，滿腦子只想著逃離。我匆匆衝出地窖的台階，回到街上。夜色深沉，寒氣刺骨，街道空無一人，石板路在我的鞋跟下迴盪著空洞而孤寂的聲響。我的錢全花光了，連搭計程車的車資都沒有。我獨自一人走回我那間冰冷孤寂的房間。"
+        },
+        {
+          "en": "'But there, messieurs et dames, that is what I promised to expound to you. That is Love. That was the happiest day of my life.'",
+          "zh": "「好了，諸位先生女士，這就是我答應向你們闡述的。這就是愛情。這就是我一生中最幸福的一天。」"
+        },
+        {
+          "en": "He was a curious specimen, Charlie. I describe him, just to show what diverse characters could be found flourishing in the Coq d'Or quarter.",
+          "zh": "查理真是個奇特的標本。我描寫他，只是想讓大家見識一下，在金雞街這一帶，究竟滋長著多麼千奇百怪的人物。"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "roman": "III",
+      "part": "paris",
+      "available": true,
+      "title_en": "Life on Six Francs a Day",
+      "title_zh": "一天六法郎的日子",
+      "wordCount": 1768,
+      "readingMinutes": 8,
+      "illustration": {
+        "src": "./illustrations/ch03.jpg",
+        "caption_zh": "閣樓木桌上的六法郎日常",
+        "caption_en": "Bread, Margarine, and Six Francs a Day"
+      },
+      "vignette": null,
+      "paragraphs": [
+        {
+          "en": "I LIVED in the Coq d'Or quarter for about a year and a half. One day, in summer, I found that I had just four hundred and fifty francs left, and beyond this nothing but thirty-six francs a week, which I earned by giving English lessons. Hitherto I had not thought about the future, but I now realized that I must do something at once. I decided to start looking for a job, and—very luckily, as it turned out—I took the precaution of paying two hundred francs for a month's rent in advance. With the other two hundred and fifty francs, besides the English lessons, I could live a month, and in a month I should probably find work. I aimed at becoming a guide to one of the tourist companies, or perhaps an interpreter. However, a piece of bad luck prevented this.",
+          "zh": "我在金雞街區住了大約一年半。某個夏日，我發現自己只剩下四百五十法郎，除此之外，就只有每週靠教英文課賺來的三十六法郎。在此之前我從未想過將來，但現在我意識到必須立刻採取行動。我決定開始找工作，而且——事後證明這真是大幸——我留了個心眼，先把兩百法郎預付了一個月的房租。靠著剩下的兩百五十法郎，加上教英文的收入，我能撐上一個月，一個月內我大概能找到一份差事。我打算去某家旅行社當導遊，或者找個口譯的工作。然而，一場倒楣事把這計畫給攪黃了。"
+        },
+        {
+          "en": "One day there turned up at the hotel a young Italian who called himself a compositor. He was rather an ambiguous person, for he wore side whiskers, which are the mark either of an apache or an intellectual, and nobody was quite certain in which class to put him. Madame F. did not like the look of him, and made him pay a week's rent in advance. The Italian paid the rent and stayed six nights at the hotel. During this time he managed to prepare some duplicate keys, and on the last night he robbed a dozen rooms, including mine. Luckily, he did not find the money that was in my pockets, so I was not left penniless. I was left with just forty-seven francs—that is, seven and tenpence.",
+          "zh": "有天旅館來了一名年輕的義大利人，自稱是排字工人。這人有點摸不透，因為他蓄著鬢角鬍，這要麼是巴黎地痞流氓的標誌，要麼是知識分子的派頭，沒人拿得準該把他歸在哪一類。F太太看他不順眼，硬是要他預付一週房租。那義大利人付了錢，在旅館住了六晚。這期間他設法配了幾把萬能鑰匙，最後一晚洗劫了十來個房間，其中就包括我的。幸好他沒搜走我口袋裡的錢，我才沒落得身無分文。我身上只剩下四十七法郎——也就是七先令十便士。"
+        },
+        {
+          "en": "This put an end to my plans of looking for work. I had now got to live at the rate of about six francs a day, and from the start it was too difficult to leave much thought for anything else. It was now that my experiences of poverty began—for six francs a day, if not actual poverty, is on the fringe of it. Six francs is a shilling, and you can live on a shilling a day in Paris if you know how. But it is a complicated business.",
+          "zh": "我找工作的計畫就此泡湯。現在我必須把開銷壓縮在一天六法郎左右，而這事從一開始就太費心神，根本容不下我再去想別的。我對貧窮的切身體驗便是從此刻開始的——因為一天六法郎就算還不算真正的貧窮，也已經在貧窮的邊緣了。六法郎是一先令，只要懂得門道，在巴黎一天一先令也能活下去。但這可是門複雜的學問。"
+        },
+        {
+          "en": "It is altogether curious, your first contact with poverty. You have thought so much about poverty—it is the thing you have feared all your life, the thing you knew would happen to you sooner or later; and it, is all so utterly and prosaically different. You thought it would be quite simple; it is extraordinarily complicated. You thought it would be terrible; it is merely squalid and boring. It is the peculiar lowness of poverty that you discover first; the shifts that it puts you to, the complicated meanness, the crust-wiping.",
+          "zh": "初次與貧窮正面交鋒，那感覺真是奇妙得很。你曾無數次想像過貧窮——那是你一輩子最恐懼的事，你心裡明白遲早會輪到自己；可它真正降臨時，卻與你想的截然不同，平庸乏味得令人意外。你以為它會很單純，它卻複雜得要命。你以為它會很可怕，它卻只是齷齪而無聊。你最先發現的，是貧窮特有的卑微：它逼你使出的種種權宜之計、繁瑣的寒酸相，以及連麵包屑都得舔乾淨的窘態。"
+        },
+        {
+          "en": "You discover, for instance, the secrecy attaching to poverty. At a sudden stroke you have been reduced to an income of six francs a day. But of course you dare not admit it—you have got to pretend that you are living quite as usual. From the start it tangles you in a net of lies, and even with the lies you can hardly manage it. You stop sending clothes to the laundry, and the laundress catches you in the street and asks you why; you mumble something, and she, thinking you are sending the clothes elsewhere, is your enemy for life. The tobacconist keeps asking why you have cut down your smoking. There are letters you want to answer, and cannot, because stamps are too expensive. And then there are your meals—meals are the worst difficulty of all. Every day at meal-times you go out, ostensibly to a restaurant, and loaf an hour in the Luxembourg Gardens, watching the pigeons. Afterwards you smuggle your food home in your pockets. Your food is bread and margarine, or bread and wine, and even the nature of the food is governed by lies. You have to buy rye bread instead of household bread, because the rye loaves, though dearer, are round and can be smuggled in your pockets. This wastes you a franc a day. Sometimes, to keep up appearances, you have to spend sixty centimes on a drink, and go correspondingly short of food. Your linen gets filthy, and you run out of soap and razor-blades. Your hair wants cutting, and you try to cut it yourself, with such fearful results that you have to go to the barber after all, and spend the equivalent of a day's food. All day you are telling lies, and expensive lies.",
+          "zh": "舉例來說，你會發現貧窮伴隨著種種隱瞞。一夕之間，你的收入驟降到一天六法郎，但你當然不敢承認——你得裝作自己還像往常一樣過日子。打從一開始，這就把你捲進一張謊言織成的網裡，而且就算撒了謊，你也依然捉襟見肘。你不再把衣服送去洗衣店，洗衣婦在街上攔住你問怎麼回事；你含糊其辭地敷衍過去，她以為你把衣服送去了別家，從此與你結下終身梁子。菸草店老闆老是問你怎麼抽得少了。有些信你想回卻回不了，因為郵票太貴。再來就是吃飯——吃飯是最棘手的難題。每天一到飯點，你便出門，佯裝去上館子，其實是在盧森堡公園晃蕩一個鐘頭看鴿子，回程再把食物偷偷塞在口袋裡帶回旅館。你吃的是麵包配人造奶油，或是麵包配葡萄酒，連吃什麼都得受謊言擺布。你得買黑麥麵包而不能買家常麵包，因為黑麥麵包雖然貴些，卻是圓的，方便塞進口袋裡偷渡回家。這讓你一天白白多花一法郎。有時為了撐場面，你不得不花六十生丁買杯酒，飯食自然就得跟著縮水。你的貼身衣物髒得要命，肥皂和刮鬍刀片也用光了。頭髮長了，你試著自己剪，結果剪得慘不忍睹，最後還是得上理髮店，花掉相當於一天飯錢的費用。一整天你都在撒謊，而且是代價高昂的謊。"
+        },
+        {
+          "en": "You discover the extreme precariousness of your six francs a day. Mean disasters happen and rob you of food. You have spent your last eighty centimes on half a litre of milk, and are boiling it over the spirit lamp. While it boils a bug runs down your forearm; you give the bug a flick with your nail, and it falls, plop! straight into the milk. There is nothing for it but to throw the milk away and go foodless.",
+          "zh": "你會發現，一天六法郎的日子脆弱得不堪一擊。一點微不足道的小災難就能奪走你的食物。你把最後的八十生丁花在半公升牛奶上，正架在酒精燈上煮著。水開的時候，一隻臭蟲沿著你的前臂爬了下來；你用指甲輕輕一彈，牠「撲通」一聲，不偏不倚掉進了牛奶裡。無計可施，你只能把牛奶倒掉，挨餓過活。"
+        },
+        {
+          "en": "You go to the baker's to buy a pound of bread, and you wait while the girl cuts a pound for another customer. She is clumsy, and cuts more than a pound. 'Pardon, monsieur,' she says, 'I suppose you don't mind paying two sous extra?' Bread is a franc a pound, and you have exactly a franc. When you think that you too might be asked to pay two sous extra, and would have to confess that you could not, you bolt in panic. It is hours before you dare venture into a baker's shop again.",
+          "zh": "你去麵包店買一磅麵包，等著女店員給另一位顧客切麵包。她手腳笨拙，切得超過了一磅。「抱歉，先生，」她說，「我想您不介意多付兩蘇吧？」麵包一磅一法郎，而你身上恰好只有一法郎。一想到自己等會兒也可能被要求多付兩蘇，到時就得坦承自己拿不出來，你便驚慌失措地奪門而逃。過了好幾個鐘頭，你才敢再踏進麵包店。"
+        },
+        {
+          "en": "You go to the greengrocer's to spend a franc on a kilogram of potatoes. But one of the pieces that make up the franc is a Belgian piece, and the shopman refuses it. You slink out of the shop, and can never go there again.",
+          "zh": "你去菜店想花一法郎買一公斤馬鈴薯。可湊成一法郎的硬幣裡頭有一枚是比利時硬幣，店主拒收。你灰溜溜地溜出店門，從此再也沒臉光顧那家店。"
+        },
+        {
+          "en": "You have strayed into a respectable quarter, and you see a prosperous friend coming. To avoid him you dodge into the nearest café. Once in the café you must buy something, so you spend your last fifty centimes on a glass of black coffee with a dead fly in it. Once could multiply these disasters by the hundred. They are part of the process of being hard up.",
+          "zh": "你誤闖進一個體面的街區，迎面撞見一位闊綽的朋友走來。為了躲避他，你閃身鑽進最近的一家咖啡館。既然進了咖啡館就非點點什麼不可，於是你把最後的五十生丁花在一杯飄著死蒼蠅的黑咖啡上。這類災難可以舉出上百件，全都是囊中羞澀的必經過程。"
+        },
+        {
+          "en": "You discover what it is like to be hungry. With bread and margarine in your belly, you go out and look into the shop windows. Everywhere there is food insulting you in huge, wasteful piles; whole dead pigs, baskets of hot loaves, great yellow blocks of butter, strings of sausages, mountains of potatoes, vast Gruyère cheeses like grindstones. A snivelling self-pity comes over you at the sight of so much food. You plan to grab a loaf and run, swallowing it before they catch you; and you refrain, from pure funk.",
+          "zh": "你會體會到飢餓是什麼滋味。肚裡塞著麵包和人造奶油，你走上街頭，盯著商店櫥窗看。四處都是食物，鋪張浪費地堆成小山，彷彿在公然羞辱你：整頭宰好的豬、一籃籃熱騰騰的麵包、大塊金黃的奶油、一串串香腸、成堆的馬鈴薯，還有磨盤似的巨大格呂耶爾起司。看著這麼多食物，一股窩囊的自憐湧上心頭。你盤算著搶一條麵包就跑，在他們抓到你之前狼吞虎嚥吞下肚；最後卻純粹出於膽怯而作罷。"
+        },
+        {
+          "en": "You discover the boredom which is inseparable from poverty; the times when you have nothing to do and, being underfed, can interest yourself in nothing. For half a day at a time you lie on your bed, feeling like the jeune squelette in Baudelaire's poem. Only food could rouse you. You discover that a man who has gone even a week on bread and margarine is not a man any longer, only a belly with a few accessory organs.",
+          "zh": "你會體會到與貧窮形影不離的無聊；那些無所事事的時刻，因為營養不良，你對什麼都提不起勁。你動輒在床上躺上半天，覺得自己活像波特萊爾詩裡寫的那具「年輕骷髏」。唯有食物能讓你振作起來。你會發現，一個人哪怕只靠麵包和人造奶油過上一星期，就不再是個人了，而只是一個附帶了幾個器官的胃袋。"
+        },
+        {
+          "en": "This—one could describe it further, but it is all in the same style —is life on six francs a day. Thousands of people in Paris live it— struggling artists and students, prostitutes when their luck is out, out-of-work people of all kinds. It is the suburbs, as it were, of poverty.",
+          "zh": "這就是一天六法郎的生活——要再往下寫也行，但全是一個調子。巴黎有成千上萬人過著這樣的日子：苦苦掙扎的藝術家與學生、運氣背的妓女，以及各行各業的失業者。這可以說是貧窮的郊區地帶。"
+        },
+        {
+          "en": "I continued in this style for about three weeks. The forty-seven francs were soon gone, and I had to do what I could on thirty-six francs a week from the English lessons. Being inexperienced, I handled the money badly, and sometimes I was a day without food. When this happened I used to sell a few of my clothes, smuggling them out of the hotel in small packets and taking them to a secondhand shop in the rue de la Montagne St Geneviève. The shopman was a red-haired Jew, an extraordinary disagreeable man, who used to fall into furious rages at the sight of a client. From his manner one would have supposed that we had done him some injury by coming to him. 'Merde!' he used to shout, 'you here again? What do you think this is? A soup kitchen?' And he paid incredibly low prices. For a hat which I had bought for twenty-five shillings and scarcely worn he gave five francs; for a good pair of shoes, five francs; for shirts, a franc each. He always preferred to exchange rather than buy, and he had a trick of thrusting some useless article into one's hand and then pretending that one had accepted it. Once I saw him take a good overcoat from an old woman, put two white billiard-balls into her hand, and then push her rapidly out of the shop before she could protest. It would have been a pleasure to flatten the Jew's nose, if only one could have afforded it.",
+          "zh": "我照這樣過了約莫三個星期。那四十七法郎很快花光，我只能靠教英文每週掙來的三十六法郎勉強度日。由於沒經驗，我把錢管得很糟，有時甚至會斷糧一整天。碰上這種情況，我就把幾件衣服包成小包，偷偷帶出旅館，拿到聖熱納維耶芙山街的一家舊貨店賣掉。店主是個紅髮猶太人，脾氣壞得離譜，一看到顧客就火冒三丈。看他那副態度，彷彿我們上門是害了他似的。「去他的！」他總是吼道，「又是你？你以為這兒是什麼地方？施粥所嗎？」而且他開價低得駭人。一頂我花二十五先令買來、幾乎沒戴過的帽子，他只給五法郎；一雙好鞋，五法郎；襯衫一件一法郎。他向來寧願以物易物也不肯掏錢買，還有一手絕活：把某樣沒用的破爛硬塞到你手裡，然後假裝你已經答應交換了。有次我看見他拿走一位老婦人一件好大衣，往她手裡塞了兩顆白色撞球，不等她抗議，就飛快把她推出了店門。要是負擔得起後果的話，真想一拳把這猶太人的鼻子給打扁。"
+        },
+        {
+          "en": "These three weeks were squalid and uncomfortable, and evidently there was worse coming, for my rent would be due before long. Nevertheless, things were not a quarter as bad as I had expected. For, when you are approaching poverty, you make one discovery which outweighs some of the others. You discover boredom and mean complications and the beginnings of hunger, but you also discover the great redeeming feature of poverty: the fact that it annihilates the future. Within certain limits, it is actually true that the less money you have, the less you worry. When you have a hundred francs in the world you are liable to the most craven panics. When you have only three francs you are quite indifferent; for three francs will feed you till tomorrow, and you cannot think further than that. You are bored, but you are not afraid. You think vaguely, 'I shall be starving in a day or two—shocking, isn't it?' And then the mind wanders to other topics. A bread and margarine diet does, to some extent, provide its own anodyne.",
+          "zh": "這三個星期過得既齷齪又不痛快，顯然更糟的還在後頭，因為房租很快就要到期了。儘管如此，情況連我原先預想的四分之一糟都不到。因為當你步向貧窮時，你會有一個足以抵銷其他種種苦頭的發現。你會體會到無聊、瑣碎的麻煩和飢餓的開端，但你也會發現貧窮的一大可取之處：它消滅了未來。在某種限度內，錢越少就越不發愁，這竟是千真萬確的。當你世上只剩一百法郎時，你會陷入最懦弱的恐慌。當你只剩三法郎時，你反而無所謂了；因為三法郎夠你吃到明天，而你也想不了比明天更遠的事。你覺得無聊，但你不害怕。你會漫不經心地想：「再過一兩天我就得挨餓了——真嚇人，不是嗎？」然後思緒就飄到別處去了。麵包配人造奶油的伙食，在某種程度上自帶止痛藥的效果。"
+        },
+        {
+          "en": "And there is another feeling that is a great consolation in poverty. I believe everyone who has been hard up has experienced it. It is a feeling of relief, almost of pleasure, at knowing yourself at last genuinely down and out. You have talked so often of going to the dogs—and well, here are the dogs, and you have reached them, and you can stand it. It takes off a lot of anxiety,",
+          "zh": "此外，貧窮中還有一種能帶來莫大慰藉的感覺。我相信每個落魄過的人都體會過。那是一種如釋重負、甚至近乎愉悅的感覺——終於知道自己徹底山窮水盡了。你嘴上總說著要跌進谷底——好吧，谷底就在這兒，你已經跌進來了，而且你還受得了。這反而卸下了不少焦慮。"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "roman": "IV",
+      "part": "paris",
+      "available": true,
+      "title_en": "The Pawnshop and Boris",
+      "title_zh": "當鋪與鮑里斯",
+      "wordCount": 1807,
+      "readingMinutes": 8,
+      "illustration": null,
+      "vignette": "pawnshop",
+      "paragraphs": [
+        {
+          "en": "ONE day my English lessons ceased abruptly. The weather was getting hot and one of my pupils, feeling too lazy to go on with his lessons, dismissed me. The other disappeared from his lodgings without notice, owing me twelve francs. I was left with only thirty centimes and no tobacco. For a day and a half I had nothing to cat or smoke, and then, too hungry to put it off any longer, I packed my remaining clothes into my suitcase and took them to the pawnshop. This put an end to all pretence of being in funds, for I could not take my clothes out of the hotel without asking Madame F.'s leave. I remember, however, how surprised she was at my asking her instead of removing the clothes on the sly, shooting the moon being a common trick in our quarter.",
+          "zh": "有天，我的英文課戛然而止。天氣漸漸熱了起來，我的一位學生懶得再上課，便辭退了我。另一位則不告而別，搬離了住處，還欠我十二法郎。我身上只剩下三十生丁，連菸也沒了。整整一天半我沒吃東西也沒抽菸，最後實在餓得熬不住了，只好把剩下的衣服全塞進手提箱，拿去當鋪典當。這下再也裝不下闊氣了，因為不先徵得F太太同意，我沒法把衣服帶出旅館。不過我還記得，當我向她開口請求，而不是偷偷摸摸把東西弄走時，她有多驚訝——半夜捲鋪蓋跑路在我們這街區可是司空見慣的把戲。"
+        },
+        {
+          "en": "It was the first time that I had been in a French pawnshop. One went through grandiose stone portals (marked, of course, 'Liberté, Egalité, Fraternité'—they write that even over the police stations in France) into a large, bare room like a school classroom, with a counter and rows of benches. Forty or fifty people were waiting. One handed one's pledge over the counter and sat down. Presently, when the clerk had assessed its value he would call out, 'Numéro such and such, will you take fifty francs?' Sometimes it was only fifteen francs, or ten, or five—whatever it was, the whole room knew it. As I Came in the clerk called with an air of offence, 'Numéro 83—here!' and gave a little whistle and a beckon, as though calling a dog. Numéro 83 stepped to the counter; he was an old bearded man, with an overcoat buttoned up at the neck and frayed trouser-ends. Without a word the clerk shot the bundle across the counter—evidently it was worth nothing. It fell to the ground and came open, displaying four pairs of men's woollen pants. No one could help laughing. Poor Numéro 83 gathered up his pants and shambled out, muttering to himself.",
+          "zh": "這是我頭一回進法國當鋪。穿過氣派的石頭大門（門楣上當然刻著「自由、平等、博愛」——在法國，就連警察局大門上也寫著這幾個字），裡頭是一間空蕩蕩的大廳，像學校教室一樣，擺著櫃檯和一排排長凳。四五十個人正在等候。人們把典當物遞過櫃檯，然後坐下。過一會兒，估價的辦事員就會喊道：「某某號，五十法郎要嗎？」有時只有十五法郎，或者十法郎、五法郎——不管多少，滿屋子人都聽得一清二楚。我進門時，辦事員正帶著一臉嫌惡喊道：「八十三號——過來！」還吹了聲小口哨並招了招手，活像在喚一條狗。八十三號走到櫃檯前，是個留著鬍子的老頭，大衣扣子一直扣到領口，褲腳磨得毛邊都出來了。辦事員二話不說，把包袱甩過櫃檯——顯然一文不值。包袱掉在地上散了開來，露出四條男用羊毛長內褲。沒人忍得住不笑。可憐的八十三號撿起他的內褲，嘴裡嘟噥著，拖著步子走了出去。"
+        },
+        {
+          "en": "The clothes I was pawning, together with the suitcase, had cost over twenty pounds, and were in good condition. I thought they must be worth ten pounds, and a quarter of this (one expects quarter value at a pawnshop) was two hundred and fifty or three hundred francs. I waited without anxiety, expecting two hundred francs at the worst.",
+          "zh": "我要典當的衣服連同手提箱，當初花了二十多英鎊，而且成色還不錯。我覺得它們至少值十英鎊，按四分之一折算（上當鋪大概也就指望拿到原價的四分之一），總該有兩百五十到三百法郎。我心安理得地等著，心想再怎麼少也能拿到兩百法郎。"
+        },
+        {
+          "en": "At last the clerk called my number: 'Numéro 97!'",
+          "zh": "終於，辦事員喊到我的號碼：「九十七號！」"
+        },
+        {
+          "en": "'Yes,' I said, standing up.",
+          "zh": "「在，」我站起身說。"
+        },
+        {
+          "en": "'Seventy francs?'",
+          "zh": "「七十法郎？」"
+        },
+        {
+          "en": "Seventy francs for ten pounds' worth of clothes! But it was no use arguing; I had seen someone else attempt to argue, and the clerk had instantly refused the pledge. I took the money and the pawnticket and walked out. I had now no clothes except what I stood up in—the coat badly out at the elbow—an overcoat, moderately pawnable, and one spare shirt. Afterwards, when it was too late, I learned that it was wiser to go to a pawnshop in the afternoon. The clerks are French, and, like most French people, are in a bad temper till they have eaten their lunch.",
+          "zh": "值十英鎊的衣服只給七十法郎！但爭辯也沒用；我剛才看見別人想討價還價，辦事員立刻就拒收了當物。我拿了錢和當票走了出來。現在我除了身上穿的這套——外套手肘處已經破了大洞——就只剩一件還算拿得出手去典當的大衣，以及一件備用襯衫。後來我才明白，去當鋪還是下午去比較明智，可惜為時已晚。那些辦事員都是法國人，跟大多數法國人一樣，吃飽午飯前脾氣壞得很。"
+        },
+        {
+          "en": "When I got home, Madame F. was sweeping the bistro floor. She came up the steps to meet me. I could see in her eye that she was uneasy about my rent.",
+          "zh": "我回到旅館時，F太太正在掃小酒館的地板。她走上台階迎我，我從她眼裡看出她正擔心我的房租。"
+        },
+        {
+          "en": "'Well,' she said, 'what did you get for your clothes? Not much, eh?'",
+          "zh": "「怎麼樣，」她說，「衣服當了多少錢？沒多少吧？」"
+        },
+        {
+          "en": "'Two hundred francs,' I said promptly.",
+          "zh": "「兩百法郎，」我脫口而出。"
+        },
+        {
+          "en": "'Tiens!' she said, surprised; 'well, that's not bad. How expensive those English clothes must be!'",
+          "zh": "「哎呀！」她驚訝地說，「那還真不賴。英國衣服肯定貴得要命！」"
+        },
+        {
+          "en": "The lie saved a lot of trouble, and, strangely enough, it came true. A few days later I did receive exactly two hundred francs due to me for a newspaper article, and, though it hurt to do it, I at once paid every penny of it in rent. So, though I came near to starving in the following weeks, I was hardly ever without a roof.",
+          "zh": "這個謊省去了不少麻煩，而且說來也怪，後來竟然成真了。幾天後，我果然收到一篇報紙文章的稿費，正好兩百法郎；雖然心疼，我還是立刻把這筆錢一分不剩地交了房租。因此，接下來的幾個星期我雖然幾度瀕臨餓死，卻幾乎一直有瓦遮頭。"
+        },
+        {
+          "en": "It was now absolutely necessary to find work, and I remembered a friend of mine, a Russian waiter named Boris, who might be able to help me. I had first met him in the public ward of a hospital, where he was being treated for arthritis in the left leg. He had told me to come to him if I were ever in difficulties.",
+          "zh": "現在找工作已經刻不容緩，我想起我的一位朋友——名叫鮑里斯的俄國侍者，說不定能幫上忙。我最初是在醫院的公共病房裡認識他的，那時他因為左腿關節炎住院治療。他曾告訴我，要是哪天遇上難處，儘管去找他。"
+        },
+        {
+          "en": "I must say something about Boris, for he was a curious character and my close friend for a long time. He was a big, soldierly man of about thirty-five, and had been good looking, but since his illness he had grown immensely fat from lying in bed. Like most Russian refugees, he had had an adventurous life. His parents, killed in the Revolution, had been rich people, and he had served through the war in the Second Siberian Rifles, which, according to him, was the best regiment in the Russian Army. After the war he had first worked in a brush factory, then as a porter at Les Halles, then had become a dishwasher, and had finally worked his way up to be a waiter. When he fell ill he was at the Hôtel Scribe, and taking a hundred francs a day in tips. His ambition was to become a maître d'hôtel, save fifty thousand francs, and set up a small, select restaurant on the Right Bank.",
+          "zh": "我得談談鮑里斯，因為他是個奇特的人物，後來也很長一段時間是我的摯友。他是個身材魁梧、很有軍人派頭的男人，約莫三十五歲，原本相貌堂堂，但生病臥床後胖得厲害。和大多數俄國流亡者一樣，他有著充滿冒險的一生。他父母在俄國革命中遇害，生前家境富裕，而他本人在大戰期間服役於西伯利亞第二步槍團——據他說，那是俄國陸軍最精銳的部隊。戰後他先在刷子工廠幹活，接著去巴黎中央市場當搬運工，後來當上洗碗工，最後一步步熬成了侍者。生病前他在斯克里布飯店工作，光小費一天就能拿一百法郎。他的志向是當上餐廳總管，攢夠五萬法郎，在右岸開一家小巧雅致的餐廳。"
+        },
+        {
+          "en": "Boris always talked of the war as the happiest time of his life. War and soldiering were his passion; he had read innumerable books of strategy and military history, and could tell you all about the theories of Napoleon, Kutuzof, Clausewitz, Moltke and Foch. Anything to do with soldiers pleased him. His favourite café was the Gloserie des Lilas in Montparnasse, simply because the statue of Marshal Ney stands outside it. Later on, Boris and I sometimes went to the rue du Commerce together. If we went by Métro, Boris always got out at Cambronne station instead of Commerce, though Commerce was nearer; he liked the association with General Cambronne, who was called on to surrender at Waterloo, and answered simply, 'Merde!'",
+          "zh": "鮑里斯總說打仗那段日子是他一生中最快樂的時光。戰爭與軍旅是他的摯愛；他讀過無數戰略與戰史書籍，對拿破崙、庫圖佐夫、克勞塞維茨、毛奇和福煦的軍事理論如數家珍。凡是跟軍人沾邊的事都令他欣喜。他最愛的咖啡館是蒙帕納斯的丁香園，純粹因為門外立著內伊元帥的雕像。後來鮑里斯和我偶爾會一塊兒去商業街，如果搭地鐵，鮑里斯一定在康布羅納站下車而不是更近的商業站；他喜歡沾沾康布羅納將軍的光——這位將軍在滑鐵盧被勸降時，只回了一句：「狗屁！」"
+        },
+        {
+          "en": "The only things left to Boris by the Revolution were his medals and some photographs of his old regiment; he had kept these when everything else went to the pawnshop. Almost every day he would spread the photographs out on the bed and talk about them:",
+          "zh": "革命過後，鮑里斯僅剩的家當就是他的勳章和幾張舊聯隊的照片；其他東西全送進當鋪了，唯獨這些他一直留著。幾乎每天他都要把照片在床上攤開，娓娓道來："
+        },
+        {
+          "en": "'Voilà, mon ami. There you see me at the head of my company. Fine big men, eh? Not like these little rats of Frenchmen. A captain at twenty—not bad, eh? Yes, a captain in the Second Siberian Rifles; and my father was a colonel.",
+          "zh": "「瞧啊，我的朋友。你看，走在連隊最前頭的就是我。多威武的漢子，對吧？哪像法國這些小老鼠。二十歲就當上上尉——不賴吧？沒錯，西伯利亞第二步槍團的上尉；我父親還是上校呢。"
+        },
+        {
+          "en": "'Ah, mais, mon ami, the ups and downs of life! A captain in the Russian Army, and then, piff! the Revolution—every penny gone. In 1916 I stayed a week at the Hôtel Édouard Sept; in 1920 I was trying for a job as night watchman there. I have been night watchman, cellarman, floor scrubber, dishwasher, porter, lavatory attendant. I have tipped waiters, and I have been tipped by waiters.",
+          "zh": "「唉，可是啊，我的朋友，人生真是大起大落！俄國陸軍的上尉，結果啪的一聲！革命來了——家產蕩然無存。一九一六年我在愛德華七世飯店住了一個星期；一九二〇年我卻去那裡應徵守夜人。我當過守夜人、酒窖管理員、擦地板的、洗碗工、搬運工、廁所管理員。我給過侍者小費，也收過侍者給的小費。"
+        },
+        {
+          "en": "'Ah, but I have known what it is to live like a gentleman, mon ami. I do not say it to boast, but the other day I was trying to compute how many mistresses I have had in my life, and I made it out to be over two hundred. Yes, at least two hundred... Ah, well, ça reviendra. Victory is to him who fights the longest. Courage!' etc. etc.",
+          "zh": "「不過啊，我的朋友，我也見識過紳士是怎麼過日子的。不是我吹牛，前幾天我試著算了算這輩子有過多少情婦，算下來超過兩百個。沒錯，至少兩百個……算了，好日子會回來的。勝利屬於堅持戰鬥到最後的人。鼓起勇氣！」諸如此類。"
+        },
+        {
+          "en": "Boris had a queer, changeable nature. He always wished himself back in the army, but he had also been a waiter long enough to acquire the waiter's outlook. Though he had never saved more than a few thousand francs, he took it for granted that in the end he would be able to set up his own restaurant and grow rich. All waiters, I afterwards found, talk and think of this; it is what reconciles them to being waiters. Boris used to talk interestingly about Hotel life:",
+          "zh": "鮑里斯性情古怪又善變。他心裡總盼著重返軍旅，但當侍者當得夠久，也染上了侍者的眼界。雖然他從沒攢下過超過幾千法郎的積蓄，卻理所當然地相信自己終究能開一家屬於自己的餐廳並發家致富。後來我發現，所有侍者都這麼想、也這麼說；正是這份念想讓他們甘於當侍者。鮑里斯聊起飯店生活來總是津津有味："
+        },
+        {
+          "en": "'Waiting is a gamble,' he used to say; 'you may die poor, you may make your fortune in a year. You are not paid wages, you depend on tips—ten per cent of the bill, and a commission from the wine companies on champagne corks. Sometimes the tips are enormous. The barman at Maxim's, for instance, makes five hundred francs a day. More than five hundred, in the season... I have made two hundred francs a day myself. It was at a Hotel in Biarritz, in the season. The whole staff, from the manager down to the plongeurs, was working twenty-one hours a day. Twenty-one hours' work and two and a half hours in bed, for a month on end. Still, it was worth it, at two hundred francs a day.",
+          "zh": "「當侍者就是場賭博，」他常說，「你可能窮死，也可能一年內就發大財。我們不領薪水，全靠小費——帳單的百分之十，外加酒商給的香檳軟木塞回扣。有時小費多得驚人。比方說馬克西姆餐廳的調酒師，一天就能賺五百法郎。旺季時還不只五百……我自己也掙過一天兩百法郎。那是在比亞里茨的一家飯店，正值旺季。全體員工從經理到洗碗雜工，每天工作二十一個小時。工作二十一小時，睡兩個半小時，整整持續一個月。不過一天兩百法郎，還是划算的。"
+        },
+        {
+          "en": "'You never know when a stroke of luck is coming. Once when I was at the Hôtel Royal an American customer sent for me before dinner and ordered twenty-four brandy cocktails. I brought them all together on a tray, in twenty-four glasses. \"Now, garçon,\" said the customer (he was drunk), \"I'll drink twelve and you'll drink twelve, and if you can walk to the door afterwards you get a hundred francs.\" I walked to the door, and he gave me a hundred francs. And every night for six days he did the same thing; twelve brandy cocktails, then a hundred francs. A few months later I heard he had been extradited by the American Government—embezzlement. There is something fine, do you not think, about these Americans?'",
+          "zh": "「你永遠不知道好運什麼時候會降臨。有次我在皇家飯店，一位美國客人晚飯前叫住我，點了二十四杯白蘭地雞尾酒。我用托盤一次端來二十四杯。『來，侍者，』那客人說（他已經醉了），『我喝十二杯，你喝十二杯，喝完你要是還能走到門口，我就給你一百法郎。』我走到了門口，他便給了我一百法郎。一連六個晚上，他每晚都來這一招：十二杯白蘭地雞尾酒，然後一百法郎。幾個月後我聽說他被美國政府引渡回去了——罪名是挪用公款。你不覺得這些美國人身上有種豪邁氣派嗎？」"
+        },
+        {
+          "en": "I liked Boris, and we had interesting times together, playing chess and talking about war and hotels. Boris used often to suggest that I should become a waiter. 'The life would suit you,' he used to say; 'when you are in work, with a hundred francs a day and a nice mistress, it's not bad. You say you go in for writing. Writing is bosh. There is only one way to make money at writing, and that is to marry a publisher's daughter. But you would make a good waiter if you shaved that moustache off. You are tall and you speak English—those are the chief things a waiter needs. Wait till I can bend this accursed leg, mon ami. And then, if you are ever out of a job, come to me.'",
+          "zh": "我喜歡鮑里斯，我們在一起過得很愉快，常一塊兒下西洋棋，聊戰爭與飯店的趣事。鮑里斯經常勸我去當侍者。「這行很適合你，」他總說，「只要有活幹，一天拿一百法郎，再找個漂亮情婦，日子挺不錯的。你說你打算寫作。寫作純屬胡扯。靠寫作賺錢只有一條路，就是娶出版商的女兒。但要是把你那撮小鬍子剃掉，你會是個好侍者。你個子高，又會說英文——這正是侍者最需要的條件。等我這條該死的腿能彎了，我的朋友，到時候你若是沒了工作，就來找我。」"
+        },
+        {
+          "en": "Now that I was short of my rent, and getting hungry, I remembered Boris's promise, and decided to look him up at once. I did not hope to become a waiter so easily as he had promised, but of course I knew how to scrub dishes, and no doubt he could get me a job in the kitchen. He had said that dishwashing jobs were to be had for the asking during the summer. It was a great relief to remember that I had after all one influential friend to fall back on.",
+          "zh": "如今我湊不齊房租，又開始挨餓，便想起了鮑里斯的承諾，決定立刻去找他。我不敢奢望像他說的那麼容易就當上侍者，但洗盤子我當然會，他肯定能在廚房裡幫我找份差事。他說過，夏天洗碗的活兒隨便要都有。想到自己畢竟還有這麼一位有門路的朋友可以投靠，我心裡頓時踏實了許多。"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "roman": "V",
+      "part": "paris",
+      "available": true,
+      "title_en": "Boris in the Attic",
+      "title_zh": "閣樓裡的鮑里斯",
+      "wordCount": 1818,
+      "readingMinutes": 8,
+      "illustration": {
+        "src": "./illustrations/ch05.jpg",
+        "caption_zh": "斜頂閣樓與俄國侍者鮑里斯",
+        "caption_en": "Boris in the Attic Room"
+      },
+      "vignette": null,
+      "paragraphs": [
+        {
+          "en": "A SHORT time before, Boris had given me an address in the rue du Marché des Blancs Manteaux. All he had said in his letter was that 'things were not marching too badly', and I assumed that he was back at the Hôtel Scribe, touching his hundred francs a day. I was full of hope, and wondered why I had been fool enough not to go to Boris before. I saw myself in a cosy restaurant, with jolly cooks singing love-songs as they broke eggs into the pan, and five solid meals a day. I even squandered two francs fifty on a packet of Gaulois Bleu, in anticipation of my wages.",
+          "zh": "不久之前，鮑里斯曾給了我一個白袍市集街的地址。他在信裡只說「事情進展得不算太差」，我便以為他已經回到斯克里布飯店，又拿著一天一百法郎的薪水了。我滿懷希望，暗自納悶自己當初怎麼那麼傻，沒早點去找鮑里斯。我彷彿已經看見自己待在一間溫馨的餐廳裡，快活的廚師們一邊唱著情歌一邊把雞蛋打進煎鍋，而我每天都能吃上五頓紮紮實實的飯菜。為了預支這份好運，我甚至大手大腳地花了兩法郎五十生丁，買了一包藍高盧香菸。"
+        },
+        {
+          "en": "In the morning I walked down to the rue du Marché des Blancs Manteaux; with a shock, I found it a shimmy back street-as bad as my own. Boris's hotel was the dirtiest hotel in the street. From its dark doorway there came out a vile, sour odour, a mixture of slops and synthetic soup—it was Bouillon Zip, twenty-five centimes a packet. A misgiving came over me. People who drink Bouillon Zip are starving, or near it. Could Boris possibly be earning a hundred francs a day? A surly patron, sitting in the office, said to me. Yes, the Russian was at home—in the attic. I went up six nights of narrow, winding stairs, the Bouillon Zip growing stronger as one got higher. Boris did not answer when I knocked at his door, so I opened it and went in.",
+          "zh": "隔天早上，我步行前往白袍市集街；到了那裡卻大吃一驚，原來這是條破落骯髒的後街，跟我住的那條街一樣不堪。鮑里斯住的旅館是整條街最髒的一家。陰暗的門洞裡飄出一股令人作嘔的酸臭味，像是餿水混雜著人工合成湯的味道——那是「奇普速溶湯粉」，二十五生丁一包。我心頭湧起一陣不祥的預感。喝奇普湯粉的人，不是正在挨餓，就是離挨餓不遠了。鮑里斯真的可能一天賺一百法郎嗎？坐在櫃檯裡的老闆神情陰鬱，對我說，沒錯，那個俄國人在家——就在閣樓上。我沿著狹窄蜿蜒的樓梯爬了六層，越往上走，奇普湯粉的味道越濃。我敲了敲鮑里斯的門，裡頭沒有回應，我便推門進去了。"
+        },
+        {
+          "en": "The room was an attic, ten feet square, lighted only by a skylight, its sole furniture a narrow iron bedstead, a chair, and a washhand-stand with one game leg. A long S-shaped chain of bugs marched slowly across the wall above the bed. Boris was lying asleep, naked, his large belly making a mound under the grimy sheet. His chest was spotted with insect bites. As I came in he woke up, rubbed his eyes, and groaned deeply.",
+          "zh": "那是一間十英尺見方的閣樓，全靠一扇天窗採光，屋裡僅有的家具是一張窄小的鐵架床、一把椅子，還有一張少了一條好腿的盥洗架。床頭上方的牆壁上，一長串排成 S 形的臭蟲正緩慢爬行。鮑里斯赤身裸體地睡著，大肚腩在污濁的床單下隆起一個小丘。他的胸口佈滿了蟲咬的紅點。我進門時他醒了過來，揉揉眼睛，發出一聲深沉的呻吟。"
+        },
+        {
+          "en": "'Name of Jesus Christ!' he exclaimed, 'oh, name of Jesus Christ, my back! Curse it, I believe my back is broken!'",
+          "zh": "「看在耶穌基督的份上！」他叫道，「噢，看在耶穌基督的份上，我的背！該死，我覺得我的背都斷了！」"
+        },
+        {
+          "en": "'What's the matter?' I exclaimed.",
+          "zh": "「怎麼回事？」我驚呼道。"
+        },
+        {
+          "en": "'My back is broken, that is all. I have spent the night on the floor. Oh, name of Jesus Christ! If you knew what my back feels like!'",
+          "zh": "「我的背斷了，就這麼回事。我整晚都睡在地板上。噢，看在耶穌基督的份上！要是你知道我的背現在是什麼滋味就好了！」"
+        },
+        {
+          "en": "'My dear Boris, are you ill?'",
+          "zh": "「親愛的鮑里斯，你病了嗎？」"
+        },
+        {
+          "en": "'Not ill, only starving—yes, starving to death if this goes on much longer. Besides sleeping on the floor, I have lived on two francs a day for weeks past. It is fearful. You have come at a bad moment, mon ami.'",
+          "zh": "「沒病，只是在挨餓——沒錯，再這樣下去就要活活餓死了。除了睡地板，過去好幾個星期我每天只靠兩法郎過活。太可怕了。我的朋友，你來得真不是時候。」"
+        },
+        {
+          "en": "It did not seem much use to ask whether Boris still had his job at the Hôtel Scribe. I hurried downstairs and bought a loaf of bread. Boris threw himself on the bread and ate half of it, after which he felt better, sat up in bed, and told me what was the matter with him. He had failed to get a job after leaving the hospital, because he was still very lame, and he had spent all his money and pawned everything, and finally starved for several days. He had slept a week on the quay under the Font d'Austerlitz, among some empty wine barrels. For the past fortnight he had been living in this room, together with a Jew, a mechanic. It appeared (there was some complicated explanation.) that the Jew owed Boris three hundred francs, and was repaying this by letting him sleep on the floor and allowing him two francs a day for food. Two francs would buy a bowl of coffee and three rolls. The Jew went to work at seven in the mornings, and after that Boris would leave his sleeping-place (it was beneath the skylight, which let in the rain) and get into the bed. He could not sleep much even there owing to the bugs, but it rested his back after the floor.",
+          "zh": "看來也沒什麼必要問鮑里斯是否還在斯克里布飯店工作了。我連忙跑下樓買了一條麵包。鮑里斯撲上去一口氣吃掉了一半，這才覺得好受些，坐起身來，把自己的遭遇告訴了我。他出院後一直找不到工作，因為腿還是瘸得很厲害；他花光了所有積蓄，把能當的東西全當了，最後一連餓了好幾天。他在奧斯特利茨橋下的碼頭露宿了一個星期，窩在幾個空酒桶中間。過去這兩週，他一直和一個當機械工的猶太人合住在這間屋子裡。聽起來經過頗為曲折，總之那個猶太人欠了鮑里斯三百法郎，便用讓他睡地板、每天給兩法郎飯錢的方式抵債。兩法郎能買一碗咖啡和三個小圓麵包。猶太人每天早上七點去上工，之後鮑里斯就會離開自己睡的地板——那地方正好在會漏雨的天窗底下——爬上床去。就算上了床，因為臭蟲太多，他也睡不太著，但睡完地板再躺一會兒，總算能讓背歇口氣。"
+        },
+        {
+          "en": "It was a great disappointment, when I had come to Boris for help, to find him even worse off than myself. I explained that I had only about sixty francs left and must get a job immediately. By this time, however, Boris had eaten the rest of the bread and was feeling cheerful and talkative. He said carelessly:",
+          "zh": "我原本是來找鮑里斯幫忙的，結果發現他比我還慘，心裡真是大失所望。我向他說明，我手頭只剩大約六十法郎，必須馬上找到工作。不過這時候，鮑里斯已經把剩下的麵包全吃光了，情緒頓時高昂起來，話也變多了。他滿不在乎地說："
+        },
+        {
+          "en": "'Good heavens, what are you worrying about? Sixty francs—why, it's a fortune! Please hand me that shoe, mon ami. I'm going to smash some of those bugs if they come within reach.'",
+          "zh": "「天哪，你有什麼好擔心的？六十法郎——哎呀，那可是一筆巨款！我的朋友，勞駕把那隻鞋遞給我。要是那些臭蟲爬進我夠得著的範圍，我非拍死幾隻不可。」"
+        },
+        {
+          "en": "'But do you think there's any chance of getting a job?'",
+          "zh": "「可你覺得我們還有機會找到工作嗎？」"
+        },
+        {
+          "en": "'Chance? It's a certainty. In fact, I have got something already. There is a new Russian restaurant which is to open in a few days in the rue du Commerce. It is une chose entendue that I am to be maître d'hôtel. I can easily get you a job in the kitchen. Five hundred francs a month and your food—tips, too, if you are lucky.'",
+          "zh": "「機會？那是十拿九穩的事。其實，我已經有個著落了。過幾天商業街上會新開一家俄國餐廳。由我來當餐廳領班，已經是板上釘釘的事了。我可以輕輕鬆鬆幫你在廚房裡安插個位子。一個月五百法郎還包吃——運氣好的話，還有小費拿。」"
+        },
+        {
+          "en": "'But in the meantime? I've got to pay my rent before long.'",
+          "zh": "「那在這之前怎麼辦？我過不了多久就得交房租了。」"
+        },
+        {
+          "en": "'Oh, we shall find something. I have got a few cards-up my sleeve. There are people who owe me money, for instance—Paris is full of them. One of them is bound to pay up before long. Then think of all the women who have been my mistress! A woman never forgets, you know—I have only to ask and they will help me. Besides, the Jew tells me he is going to steal some magnetos from the garage where he works, and he will pay us five francs a day to clean them before he sells them. That alone would keep us. Never worry, mon ami. Nothing is easier to get than money.'",
+          "zh": "「噢，我們總會有辦法的。我袖子裡還藏著幾張王牌呢。比方說，有不少人欠我錢——整個巴黎到處都是。其中總有一個人很快就會還錢的。再想想那些當過我情婦的女人！你知道的，女人從不會忘記舊情——我只要開個口，她們就會幫我。再說了，那個猶太人告訴我，他打算從他工作的修車廠偷幾個磁電機出來，賣掉之前讓我們幫忙清理，一天給我們五法郎。光靠這個就夠我們過活了。別操心，我的朋友。沒有什麼比弄到錢更容易的事了。」"
+        },
+        {
+          "en": "'Well, let's go out now and look for a job.'",
+          "zh": "「好吧，那我們現在就出門找工作去。」"
+        },
+        {
+          "en": "'Presently, mon ami. We shan't starve, don't you fear. This is only the fortune of war—I've been in a worse hole scores of times. It's only a question of persisting. Remember Foch's maxim: \"Attaquez! Attaquez! Attaquez!\"'",
+          "zh": "「馬上就去，我的朋友。我們不會餓死的，你放心好了。這不過是戰場上的時運不濟——比這更糟的困境我遇過幾十次了。問題只在於堅持。記住福煦將軍的格言：『進攻！進攻！進攻！』」"
+        },
+        {
+          "en": "It was midday before Boris decided to get up. All the clothes he now had left were one suit, with one shirt, collar and tie, a pair of shoes almost worn out, and a pair of socks all holes. He had also an overcoat which was to be pawned in the last extremity. He had a suitcase, a wretched twenty-franc cardboard thing, but very important, because the patron of the hotel believed that it was full of clothes—without that, he would probably have turned Boris out of doors. What it actually contained were the medals and photographs, various odds and ends, and huge bundles of love-letters. In spite of all this Boris managed to keep a fairly smart appearance. He shaved without soap and with a razor-blade two months old, tied his tie so that the holes did not show, and carefully stuffed the soles of his shoes with newspaper. Finally, when he was dressed, he produced an ink-bottle and inked the skin of his ankles where it showed through his socks. You would never have thought, when it was finished, that he had recently been sleeping under the Seine bridges.",
+          "zh": "直到正午時分，鮑里斯才決定起床。他如今剩下的全部行頭，就只有一套西裝、一件襯衫、一個領子和一條領帶、一雙幾乎穿爛的鞋，還有一雙滿是破洞的襪子。此外他還有一件大衣，留著走投無路時拿去典當。他有一個手提箱，是個二十法郎的寒酸硬紙板箱，但這箱子至關重要，因為旅館老闆以為裡頭裝滿了衣服——要是沒有這口箱子，老闆恐怕早就把他掃地出門了。其實箱子裡裝的只有勳章、照片、各種零碎雜物，以及一大捆一大捆的情書。儘管如此，鮑里斯還是設法把自己打理得相當體面。他不用肥皂，拿一把用了兩個月的刮鬍刀片刮了臉，繫好領帶把襯衫上的破洞遮住，又細心地用報紙墊進鞋底。最後，穿戴整齊後，他拿出一瓶墨水，把從襪子破洞裡露出來的腳踝皮膚塗黑。等這一切大功告成，你絕對看不出他不久前還睡在塞納河的橋洞底下。"
+        },
+        {
+          "en": "We went to a small café off the rue de Rivoli, a well-known rendezvous of hotel managers and employees. At the back was a dark, cave-like room where all kinds of hotel workers were sitting—smart young waiters, others not so smart and clearly hungry, fat pink cooks, greasy dish-washers, battered old scrubbing-women. Everyone had an untouched glass of black coffee in front of him. The place was, in effect, an employment bureau, and the money spent on drinks was the patron's commission. Sometimes a stout, important-looking man, obviously a restaurateur, would come in and speak to the barman, and the barman would call to one of the people at the back of the café. But he never called to Boris or me, and we left after two hours, as the etiquette was that you could only stay two hours for one drink. We learned afterwards, when it was too late, that the dodge was to bribe the barman; if you could afford twenty francs he would generally get you a job.",
+          "zh": "我們來到里沃利街附近的一家小咖啡館，那是出了名的飯店經理與從業人員聚會地。咖啡館後頭有個昏暗得像洞穴似的房間，裡面坐著形形色色的飯店工人——衣著光鮮的年輕侍者、沒那麼光鮮且明顯餓著肚子的侍者、白胖的廚師、油膩膩的洗碗工，以及飽經風霜的老清潔婦。每個人面前都擺著一杯原封未動的黑咖啡。這個地方實際上就是個職業介紹所，花在飲料上的錢就是老闆的佣金。偶爾會有個大腹便便、神氣十足的男人走進來——一看就是餐廳老闆——跟酒保說幾句話，接著酒保就會叫後頭房間裡的某個人出去。但他從沒叫過鮑里斯或我。兩個小時後我們就離開了，因為這裡的規矩是點一杯飲料只能坐兩個小時。事後我們才聽說，這裡的門道其實是要賄賂酒保；只要你出得起二十法郎，他通常就會幫你弄到一份工作，可惜知道得太晚了。"
+        },
+        {
+          "en": "We went to the Hôtel Scribe and waited an hour on the pavement, hoping that the manager would come out, but he never did. Then we dragged ourselves down to the rue du Commerce, only to find that the new restaurant, which was being redecorated, was shut up and the patron away. It was now night. We had walked fourteen kilometres over pavement, and we were so tired that we had to waste one franc fifty on going home by Métro. Walking was agony to Boris with his game leg, and his optimism wore thinner and thinner as the day went on. When he got out of the Métro at the Place d'Italie he was in despair. He began to say that it was no use looking for work—there was nothing for it but to try crime.",
+          "zh": "我們去了斯克里布飯店，在人行道上苦等了一個小時，指望經理會走出來，但他始終沒露面。接著我們拖著步子走到商業街，卻發現那家正在重新裝修的新餐廳大門緊閉，老闆也不在。此時天已經黑了。我們在人行道上走了十四公里，累得實在走不動，只好浪費一法郎五十生丁搭地鐵回家。鮑里斯的瘸腿讓他走起路來痛苦不堪，隨著一天過去，他的樂觀勁兒也越來越薄弱。在義大利廣場站走出地鐵時，他已經陷入絕望。他開始說找工作根本沒用——現在唯一的出路就是去犯罪。"
+        },
+        {
+          "en": "'Sooner rob than starve, mon ami. I have often planned it. A fat, rich American—some dark corner down Montparnasse way—a cobblestone in a stocking—bang! And then go through his pockets and bolt. It is feasible, do you not think? I would not flinch—I have been a soldier, remember.'",
+          "zh": "「與其餓死，不如去搶劫，我的朋友。我早就盤算過好幾次了。挑個肥碩的有錢美國佬——在蒙帕納斯一帶某個陰暗的角落——把一塊鵝卵石塞進長襪裡——砰！然後搜光他的口袋拔腿就跑。你覺得這辦法行得通嗎？我才不會手軟——別忘了，我當過兵。」"
+        },
+        {
+          "en": "He decided against the plan in the end, because we were both foreigners and easily recognized.",
+          "zh": "不過最後他還是打消了這個念頭，因為我們倆都是外國人，太容易被認出來了。"
+        },
+        {
+          "en": "When we had got back to my room we spent another one franc fifty on bread and chocolate. Boris devoured his share, and at once cheered up like magic; food seemed to act on his system as rapidly as a cocktail. He took out a pencil and began making a list of the people who would probably give us jobs. There were dozens of them, he said.",
+          "zh": "回到我的房間後，我們又花了一法郎五十生丁買麵包和巧克力。鮑里斯狼吞虎嚥地吃完自己那份，立刻像變魔術似的振作起來；食物對他身體的效用簡直跟雞尾酒一樣立竿見影。他掏出一支鉛筆，開始列出一份可能會給我們工作的名單。他說，這樣的人足有好幾十個。"
+        },
+        {
+          "en": "'Tomorrow we shall find something, mon ami, I know it in my bones. The luck always changes. Besides, we both have brains—a man with brains can't starve.",
+          "zh": "「明天我們一定會找到門路的，我的朋友，我打從骨子裡這麼覺得。運氣總會轉變的。再說，我們倆都有腦子——有腦子的人是不會餓死的。"
+        },
+        {
+          "en": "'What things a man can do with brains! Brains will make money out of anything. I had a friend once, a Pole, a real man of genius; and what do you think he used to do? He would buy a gold ring and pawn it for fifteen francs. Then—you know how carelessly the clerks fill up the tickets—where the clerk had written \"en or\" he would add \"et diamants\" and he would change \"fifteen francs\" to \"fifteen thousand\". Neat, eh? Then, you see, he could borrow a thousand francs on the security of the ticket. That is what I mean by brains...'",
+          "zh": "「有腦子的人什麼事幹不成！靠腦子什麼都能變出錢來。我從前有個朋友，是個波蘭人，真是個天才；你猜他以前都幹些什麼？他會買一枚金戒指，拿去當鋪當十五法郎。然後——你知道那些店員填當票時有多粗心——在店員寫著『黃金』的地方，他會添上『與鑽石』，再把『十五法郎』改成『一萬五千法郎』。高明吧？這麼一來，你瞧，他就能拿著這張當票作抵押去借一千法郎。這就是我說的腦子……」"
+        },
+        {
+          "en": "For the rest of the evening Boris was in a hopeful mood, talking of the times we should have together when we were waiters together at Nice or Biarritz, with smart rooms and enough money to set up mistresses. He was too tired to walk the three kilometres back to his hotel, and slept the night on the floor of my room, with his coat rolled round his shoes for a pillow.",
+          "zh": "那天晚上剩下的時間裡，鮑里斯一直滿懷希望，大談起我們以後一起在尼斯或畢亞里茲當侍者時的快活日子，住著體面的房間，還有足夠的錢養情婦。他累得走不動那三公里路回自己的旅館，便在我房間的地板上睡了一夜，把大衣捲在鞋子上當枕頭。"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "roman": "VI",
+      "part": "paris",
+      "available": true,
+      "title_en": "Three Weeks of Walking Paris",
+      "title_zh": "徒步尋工的三週",
+      "wordCount": 1552,
+      "readingMinutes": 7,
+      "illustration": {
+        "src": "./illustrations/ch06.jpg",
+        "caption_zh": "塞納河畔長椅上的午後",
+        "caption_en": "Resting Along the Seine Embankment"
+      },
+      "vignette": null,
+      "paragraphs": [
+        {
+          "en": "WE again failed to find work the next day, and it was three weeks before the luck changed. My two hundred francs saved me from trouble about the rent, but everything else went as badly as possible. Day after day Boris and I went up and down Paris, drifting at two miles an hour through the crowds, bored and hungry, and finding nothing. One day, I remember, we crossed the Seine eleven times. We loitered for hours outside service doorways, and when the manager came out we would go up to him ingratiatingly, cap in hand. We always got the same answer: they did not want a lame man, nor a man without experience. Once we were very nearly engaged. While we spoke to the manager Boris stood straight upright, not supporting himself with his stick, and the .manager did not see that he was lame. 'Yes,' he said, 'we want two men in the cellars. Perhaps you would do. Come inside.' Then Boris moved, the game was up. 'Ah,' said the manager, 'you limp. Malheureusement—'",
+          "zh": "隔天我們依然沒能找到工作，就這樣過了三個星期，運氣才終於好轉。我那兩百法郎讓我免於房租的麻煩，但除此之外，一切都糟透了。日復一日，鮑里斯和我穿梭在巴黎的大街小巷，以每小時兩英里的速度在人群中晃蕩，又無聊又飢餓，卻一無所獲。我記得有一天，我們一共過了十一次塞納河。我們在飯店的員工出入口外徘徊好幾個小時，一見經理走出來，便脫帽拿在手裡，滿臉討好地湊上去。我們得到的回答總是千篇一律：他們不要瘸子，也不要沒經驗的人。有一次我們差一點就被錄用了。跟經理說話時，鮑里斯挺直腰桿站著，沒靠拐杖撐著，經理也就沒看出他腿瘸。「好吧，」經理說，「我們酒窖裡缺兩個人手。你們也許合適。進來吧。」可鮑里斯一邁步，戲就演砸了。「啊，」經理說，「你走路一瘸一拐的。真不巧——」"
+        },
+        {
+          "en": "We enrolled our names at agencies and answered advertisements, but walking everywhere made us slow, and we seemed to miss every job by half an hour. Once we very nearly got a job swabbing out railway trucks, but at the last moment they rejected us in favour of Frenchmen. Once we answered an advertisement calling for hands at a circus. You had to shift benches and clean up litter, and, during the performance, stand on two tubs and let a lion jump through your legs. When we got to the place, an hour before the time named, we found a queue of fifty men already waiting. There is some attraction in lions, evidently.",
+          "zh": "我們在職業介紹所登了記，也去應徵報紙上的招聘廣告，但去哪兒都靠走路，腳程太慢，我們似乎每份工作都錯過了半個小時。有一次我們差點兒弄到一份刷洗火車貨車廂的差事，卻在最後關頭被刷了下來，因為人家更願意雇法國人。還有一次，我們去應徵一則馬戲團招工的廣告。工作內容是搬長凳、清垃圾，演出時還要站在兩個木桶上，讓一頭獅子從你兩腿之間跳過去。我們比約定時間提早了一個小時趕到現場，卻發現已經有五十個人排起長隊等著了。看來獅子顯然頗有吸引力。"
+        },
+        {
+          "en": "Once an agency to which I had applied months earlier sent me a petit bleu, telling me of an Italian gentleman who wanted English lessons. The petit bleu said 'Come at once' and promised twenty francs an hour. Boris and I were in despair. Here was a splendid chance, and I could not take it, for it was impossible to go to the agency with my coat out at the elbow. Then it occurred to us that I could wear Boris's coat—it did not match my trousers, but the trousers were grey and might pass for flannel at a short distance. The coat was so much too big for me that I had to wear it unbuttoned and keep one hand in my pocket. I hurried out, and wasted seventy-five centimes on a bus fare to get to the agency. When I got there I found that the Italian had changed his mind and left Paris.",
+          "zh": "有一次，我幾個月前去登記過的一家介紹所給我寄來一封氣動快信，說有位義大利紳士想找人教英文。信裡寫著「立刻前來」，開價一小時二十法郎。鮑里斯和我卻陷入了絕望。這明明是個絕佳的機會，我卻沒辦法去，因為我總不能穿著手肘磨破的外套去介紹所。後來我們靈機一動，想到我可以穿鮑里斯的外套——雖然跟我的褲子不太搭，但我的褲子是灰色的，稍微遠看也許能充作法蘭絨褲。那件外套對我來說實在太大了，我只好敞著扣子穿，還得把一隻手插在口袋裡。我匆匆出門，浪費了七十五生丁搭公車趕到介紹所。到了那裡才知道，那位義大利紳士改變主意，離開巴黎了。"
+        },
+        {
+          "en": "Once Boris suggested that I should go to Les Halles and try for a job as a porter. I arrived at half-past four in the morning, when the work was getting into its swing. Seeing a short, fat man in a bowler hat directing some porters, I went up to him and asked for work. Before answering he seized my right hand and felt the palm.",
+          "zh": "還有一次，鮑里斯建議我去巴黎中央市場碰碰運氣，看看能不能當個搬運工。我凌晨四點半趕到那裡，市場裡的工作正熱火朝天地展開。我看見一個戴著圓頂硬禮帽的矮胖男人正在指揮幾個搬運工，便走上前去求職。他還沒回答，先一把抓住我的右手，摸了摸我的掌心。"
+        },
+        {
+          "en": "'You are strong, eh?' he said.",
+          "zh": "「你力氣很大，是吧？」他說。"
+        },
+        {
+          "en": "'Very strong,' I said untruly.",
+          "zh": "「非常大，」我違心地說。"
+        },
+        {
+          "en": "'Bien. Let me see you lift that crate.'",
+          "zh": "「好。讓我瞧瞧你搬起那個箱子。」"
+        },
+        {
+          "en": "It was a huge wicker basket full of potatoes. I took hold of it, and found that, so far from lifting it, I could not even move it. The man in the bowler hat watched me, then shrugged his shoulders and turned away. I made off. When I had gone some distance I looked back and saw four men lifting the basket on to a cart. It weighed three hundredweight, possibly. The man had seen that I was no use, and taken this way of getting rid of me.",
+          "zh": "那是一個裝滿馬鈴薯的巨大柳條筐。我伸手抓住它，結果別說搬起來，連挪都挪不動一分。戴圓頂禮帽的男人看著我，聳了聳肩，轉身走開了。我也趕緊溜之大吉。走出一段距離後，我回頭一看，只見四個大漢正合力把那隻柳條筐抬上一輛貨車。那玩意兒怕是有三百磅重。那男人早就看出我派不上用場，便用這種法子把我打發走了。"
+        },
+        {
+          "en": "Sometimes in his hopeful moments Boris spent fifty centimes on a stamp and wrote to one of his ex-mistresses, asking for money. Only one of them ever replied. It was a woman who, besides having been his mistress, owed him two hundred francs. When Boris saw the letter waiting and recognized the handwriting, he was wild with hope. We seized the letter and rushed up to Boris's room to read it, like a child with stolen sweets. Boris read the letter, then handed it silently to me. It ran:",
+          "zh": "有時在滿懷希望的當口，鮑里斯會花五十生丁買張郵票，寫信向某位舊日情婦借錢。她們當中只有一個人回過信。那女人除了當過他的情婦，還欠了他兩百法郎。鮑里斯一看到有信等著他，又認出了信封上的筆跡，頓時激動得滿懷憧憬。我們一把抓起信，衝上鮑里斯的房間拆來看，活像兩個偷了糖果的孩子。鮑里斯讀完信，默默地遞給我。信上寫著："
+        },
+        {
+          "en": "This letter disappointed Boris so much that he went straight to bed and would not look for work again that day. My sixty francs lasted about a fortnight. I had given up the pretence of going out to restaurants, and we used to eat in my room, one of us sitting on the bed and the other on the chair. Boris would contribute his two francs and I three or four francs, and we would buy bread, potatoes, milk and cheese, and make soup over my spirit lamp. We had a saucepan and a coffee-bowl and one spoon; every day there was a polite squabble as to who should eat out of the saucepan and who out of the coffee-bowl (the saucepan held more), and every day, to my secret anger, Boris gave in first and had the saucepan. Sometimes we had more bread in the evening, sometimes not. Our linen was getting filthy, and it was three weeks since I had had a bath; Boris, so he said, had not had a bath for months. It was tobacco that made everything tolerable. We had plenty of tobacco, for some time before Boris had met a soldier (the soldiers are given their tobacco free) and bought twenty or thirty packets at fifty centimes each.",
+          "zh": "這封信讓鮑里斯大失所望，他直接躺回床上，那天再也不肯出門找工作了。我的六十法郎撐了大概兩個星期。我早就不再裝模作樣地去餐廳吃飯，我們總是在我的房間裡解決伙食，一個人坐床上，一個人坐椅子上。鮑里斯出他的兩法郎，我出三四法郎，合買些麵包、馬鈴薯、牛奶和起司，用我的酒精燈煮湯喝。我們只有一口長柄鍋、一隻咖啡碗和一把湯匙；每天我們都會客氣地爭執一番，看誰用長柄鍋吃、誰用咖啡碗吃——因為長柄鍋裝得多——而每天令我暗自生氣的是，鮑里斯總是先讓步，把長柄鍋拿走了。晚上有時還有麵包吃，有時就沒有了。我們的貼身衣物越來越髒，我也已經三個星期沒洗過澡了；鮑里斯據他自己說，已經好幾個月沒洗過澡。全靠菸草，這一切才顯得勉強可以忍受。我們的菸草倒是很充足，因為不久前鮑里斯遇見一個士兵——士兵的菸草是免費配發的——以每包五十生丁的價錢買了二三十包。"
+        },
+        {
+          "en": "All this was far worse for Boris than for me. The walking and sleeping on the floor kept his leg and back in constant pain, and with his vast Russian appetite he suffered torments of hunger, though he never seemed to grow thinner. On the whole he was surprisingly gay, and he had vast capacities for hope. He used to say seriously that he had a patron saint who watched over him, and when things were very bad he would search the gutter for money, saying that the saint often dropped a two-franc piece there. One day we were waiting in the rue Royale; there was a Russian restaurant near by, and we were going to ask for a job there. Suddenly, Boris made up his mind to go into the Madeleine and bum a fifty-centime candle to his patron saint. Then, coming out, he said that he would be on the safe side, and solemnly put a match to a fifty-centime stamp, as a sacrifice to the immortal gods. Perhaps the gods and the saints did not get on together; at any rate, we missed the job.",
+          "zh": "這一切對鮑里斯來說，比對我難熬得多。整天走路加上睡地板，讓他的腿和背時刻隱隱作痛；加上他那副俄國人的驚人好胃口，飢餓簡直令他備受煎熬，儘管他看起來似乎從未消瘦過。總體而言，他卻出人意料地開朗，而且滿腦子都是無限的希望。他常一本正經地說，有位守護聖徒一直在保佑著他；每當日子過不下去時，他就會沿著街邊水溝找錢，說那位聖徒經常在那兒掉下兩法郎的硬幣。有一天我們在皇家街等著，附近有家俄國餐廳，我們打算去那裡求職。突然，鮑里斯打定主意要進馬德萊娜教堂，花五十生丁為他的守護聖徒點根蠟燭。接著走出教堂後，他又說為了保險起見，鄭重其事地劃著火柴燒了一張五十生丁的郵票，當作獻給不朽諸神的祭品。也許諸神和聖徒彼此處不來吧；總之，我們還是錯過了那份工作。"
+        },
+        {
+          "en": "On some mornings Boris collapsed in the most utter despair. He would lie in bed almost weeping, cursing the Jew with whom he lived. Of late the Jew had become restive about paying the daily two francs, and, what was worse, had begun putting on intolerable airs of patronage. Boris said that I, as an Englishman, could not conceive what torture it was to a Russian of family to be at the mercy of a Jew.",
+          "zh": "有些早晨，鮑里斯會陷入徹底的絕望。他會躺在床上幾乎掉下淚來，破口大罵跟他同住的那個猶太人。近來那個猶太人對每天付兩法郎的事越來越不耐煩，更糟的是，他還開始擺出一副令人難以忍受的施捨嘴臉。鮑里斯說，我身為一個英國人，根本無法想像對一個出身名門的俄國人而言，受制於一個猶太人是怎樣的折磨。"
+        },
+        {
+          "en": "'A Jew, mon ami, a veritable Jew! And he hasn't even the decency to be ashamed of it. To think that I, a captain in the Russian Army—have I ever told you, mon ami, that I was a captain in the Second Siberian Rifles? Yes, a captain, and my father was a colonel. And here I am, eating the bread of a Jew. A Jew...",
+          "zh": "「一個猶太人，我的朋友，一個徹頭徹尾的猶太人！他甚至連點羞恥心都沒有。想想看，我可是俄國陸軍的上尉——我的朋友，我跟你提過嗎，我曾是西伯利亞第二步槍團的上尉？沒錯，上尉，我父親還是上校。可如今我卻在這裡，吃著一個猶太人的施捨。一個猶太人……"
+        },
+        {
+          "en": "'I will tell you what Jews are like. Once, in the early months of the war, we were on the march, and we had halted at a village for the night. A horrible old Jew, with a red beard like Judas Iscariot, came sneaking up to my billet. I asked him what he wanted. \"Your honour,\" he said, \"I have brought a girl for you, a beautiful young girl only seventeen. It will only be fifty francs.\" \"Thank you,\" I said, \"you can take her away again. I don't want to catch any diseases.\" \"Diseases!\" cried the Jew, \"mais, monsieur le capitaine, there's no fear of that. It's my own daughter!\" That is the Jewish national character for you.",
+          "zh": "「我來告訴你猶太人是什麼貨色。有一回，在戰爭爆發頭幾個月，我們正在行軍，停在一個村子裡過夜。一個長著加略人猶大那種紅鬍子的討厭老猶太人，鬼鬼祟祟地溜進我的駐地。我問他想幹嘛。『老爺，』他說，『我給您帶來了個姑娘，一個漂亮的小姑娘，才十七歲。只要五十法郎。』『免了，』我說，『你把她帶走吧。我可不想染上什麼髒病。』『髒病！』那猶太人叫了起來，『可是，上尉先生，您完全不必擔心這個。那是我自己的親生女兒啊！』這就是猶太人的民族性。"
+        },
+        {
+          "en": "'Have I ever told you, mon ami, that in the old Russian Army it was considered bad form to spit on a Jew? Yes, we thought a Russian officer's spittle was too precious to be wasted on Jews...' etc. etc.",
+          "zh": "「我的朋友，我跟你提過嗎，在從前的俄國軍隊裡，往猶太人身上吐口水都被認為是不合禮數的？沒錯，我們覺得俄國軍官的口水太珍貴了，不值得浪費在猶太人身上……」諸如此類，沒完沒了。"
+        },
+        {
+          "en": "On these days Boris usually declared himself too ill to go out and look for work. He would lie till evening in the greyish, verminous sheets, smoking and reading old newspapers. Sometimes we played chess. We had no board, but we wrote down the moves on a piece of paper, and afterwards we made a board from the side of a packing—case, and a set of men from buttons, Belgian coins and the like. Boris, like many Russians, had a passion for chess. It was a saying of his that the rules of chess are the same as the rules of love and war, and that if you can win at one you can win at the others. But he also said that if you have a chessboard you do not mind being hungry, which was certainly not true in my case.",
+          "zh": "在這樣的日子裡，鮑里斯通常會宣稱自己病得太重，沒法出門找工作。他會一直躺在灰撲撲、滿是蟲子的床單裡直到傍晚，抽著菸，翻看舊報紙。有時我們會下西洋棋。我們沒有棋盤，就把每一步棋記在紙上；後來我們用包裝箱的木板做了一副棋盤，又用鈕扣、比利時硬幣之類的東西湊了一副棋子。鮑里斯和許多俄國人一樣，對西洋棋懷著滿腔熱愛。他有句名言，說西洋棋的規則跟愛情和戰爭的規則一模一樣，只要能贏得其中一樣，就能贏得另外兩樣。不過他還說，只要有一副棋盤，人就不在乎挨餓了——這話對我而言，顯然是不作數的。"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "roman": "VII",
+      "part": "paris",
+      "available": true,
+      "title_en": "Starvation and the Pawnshop",
+      "title_zh": "飢餓與當鋪",
+      "wordCount": 2340,
+      "readingMinutes": 11,
+      "illustration": null,
+      "vignette": "emigre",
+      "paragraphs": [
+        {
+          "en": "MY money oozed away—to eight francs, to four francs, to one franc, to twenty-five centimes; and twenty-five centimes is useless, for it will buy nothing except a newspaper. We went several days on dry bread, and then I was two and a half days with nothing to eat whatever. This was an ugly experience. There are people who do fasting cures of three weeks or more, and they say that fasting is quite pleasant after the fourth day; I do not know, never having gone beyond the third day. Probably it seems different when one is doing it voluntarily and is not underfed at the start.",
+          "zh": "我手頭的錢一點點漏光了——先是剩八法郎，接著四法郎，再來一法郎，最後只剩二十五生丁；而二十五生丁毫無用處，除了買份報紙，什麼也買不到。我們連著好幾天只啃乾麵包，之後我更是整整兩天半滴米未進。這是一段難堪的經歷。聽說有人靠絕食療養三週甚至更久，還說過了第四天就會覺得相當舒暢；這我可不知道，因為我從未撐過第三天。想來如果是出於自願，而且起初並不挨餓，感受大概會截然不同吧。"
+        },
+        {
+          "en": "The first day, too inert to look for work, I borrowed a rod and went fishing in the Seine, baiting with bluebottles. I hoped to catch enough for a meal, but of course I did not. The Seine is full of dace, but they grew cunning during the siege of Paris, and none of them has been caught since, except in nets. On the second day I thought of pawning my overcoat, but it seemed too far to walk to the pawnshop, and I spent the day in bed, reading the Memoirs Of Sherlock Holmes. It was all that I felt equal to, without food. Hunger reduces one to an utterly spineless, brainless condition, more like the after-effects of influenza than anything else. It is as though one had been turned into a jellyfish, or as though all one's blood had been pumped out and luke-warm water substituted. Complete inertia is my chief memory of hunger; that, and being obliged to spit very frequently, and the spittle being curiously white and flocculent, like cuckoo-spit. I do not know the reason for this, but everyone who has gone hungry several days has noticed it.",
+          "zh": "頭一天，我懶散得提不起勁去找工作，便借了根釣竿去塞納河釣魚，用青頭蒼蠅當魚餌。我盼著能釣夠一頓飯的量，結果自然一無所獲。塞納河裡滿是鰷魚，但牠們早在巴黎圍城戰那會兒就學精了，自那以後，除非撒網，誰也別想釣上一條。第二天我動了念頭去當掉大衣，卻覺得走到當鋪實在太遠，索性一整天躺在床上，讀著《福爾摩斯回憶錄》。空著肚子，那是我唯一有力氣做的事。飢餓會把人徹底榨乾，變得毫無骨氣、腦袋空空，那感覺最像大病一場流行性感冒後的虛脫，彷彿整個人化成了水母，又彷彿全身的血都被抽乾，換進了溫吞吞的白開水。我對飢餓最深的記憶，就是徹底的倦怠無力；再有便是總得不停吐口水，那口水白得古怪，還帶著絮狀泡沫，活像杜鵑沫。我不明白這是什麼緣故，但凡連餓幾天的人，都曾留意到這一點。"
+        },
+        {
+          "en": "On the third morning I felt very much better. I realized that I must do something at once, and I decided to go and ask Boris to let me share his two francs, at any rate for a day or two. When I arrived I found Boris in bed, and furiously angry. As soon as I came in he burst out, almost choking:",
+          "zh": "到了第三天早晨，我反倒覺得舒坦了不少。我意識到必須立刻想辦法，便決定去找鮑里斯，求他分我一點他那每天兩法郎的津貼，好歹撐個一兩天。等我趕到時，卻見鮑里斯躺在床上，氣得七竅生煙。我一進門，他就幾乎嗆著嗓子爆發出來："
+        },
+        {
+          "en": "'He has taken it back, the dirty thief! He has taken it back!'",
+          "zh": "「他拿回去了，那個下流的小偷！他拿回去了！」"
+        },
+        {
+          "en": "'Who's taken what?' I said.",
+          "zh": "「誰拿了什麼？」我問。"
+        },
+        {
+          "en": "'The Jew! Taken my two francs, the dog, the thief! He robbed me in my sleep!'",
+          "zh": "「那個猶太人！拿走了我的兩法郎，那條狗，那個小偷！他趁我睡著的時候偷走了！」"
+        },
+        {
+          "en": "It appeared that on the previous night the Jew had flatly refused to pay the daily two francs. They had argued and argued, and at last the Jew had consented to hand over the money; he had done it, Boris said, in the most offensive manner, making a little speech about how kind he was, and extorting abject gratitude. And then in the morning he had stolen the money back before Boris was awake.",
+          "zh": "原來頭天晚上，那個猶太人一口回絕，不肯給每天這兩法郎。兩人吵了又吵，猶太人總算答應掏錢；據鮑里斯說，他給錢的架勢極其討厭，先長篇大論吹噓自己多麼仁慈，硬是逼著鮑里斯卑躬屈膝地向他道謝。結果到了天亮，他又趁鮑里斯還沒醒，把錢悄悄摸了回去。"
+        },
+        {
+          "en": "This was a blow. I was horribly disappointed, for I had allowed my belly to expect food, a great mistake when one is hungry. However, rather to my surprise, Boris was far from despairing. He sat up in bed, lighted his pipe and reviewed the situation.",
+          "zh": "這真是當頭一棒。我失望透頂，因為我一路上竟縱容肚子盼著能吃上飯——挨餓的時候，這可是大忌。不過，出乎我意料的是，鮑里斯遠沒有絕望。他在床上坐起身，點燃煙斗，開始審視眼前的局勢。"
+        },
+        {
+          "en": "'Now listen, mon ami, this is a tight corner. We have only twenty-five centimes between us, and I don't suppose the Jew will ever pay my two francs again. In any case his behaviour is becoming intolerable. Will you believe it, the other night he had the indecency to bring a woman in here, while I was there on the floor. The low animal! And I have a worse thing to tell you. The Jew intends clearing out of here. He owes a week's rent, and his idea is to avoid paying that and give me the slip at the same time. If the Jew shoots the moon I shall be left without a roof, and the patron will take my suitcase in lieu of rent, curse him! We have got to make a vigorous move.'",
+          "zh": "「聽著，我的朋友，現在局勢棘手了。我們倆加起來只有二十五生丁，我看那猶太人是不會再給我兩法郎了。再說他的行徑也越來越叫人無法忍受。你敢信嗎？前兩天晚上，他居然厚顏無恥地帶了個女人回房，當時我可就睡在地板上！真是個下作畜生！而且我還有更糟的事要告訴你。那猶太人打算溜之大吉。他欠了一週房租，打的主意是既賴掉房租，又順便甩掉我。要是他趁夜開溜，我就得露宿街頭，該死的老闆還會扣下我的手提箱抵房租！我們得採取果斷行動了。」"
+        },
+        {
+          "en": "'All right. But what can we do? It seems to me that the only thing is to pawn our overcoats and get some food.'",
+          "zh": "「好吧，可我們能怎麼辦？我看眼下唯一的法子，就是把大衣當了買點吃的。」"
+        },
+        {
+          "en": "'We'll do that, of course, but I must get my possessions out of this house first. To think of my photographs being seized! Well, my plan is ready. I'm going to forestall the Jew and shoot the moon myself. F——le camp—retreat, you understand. I think that is the correct move, eh?'",
+          "zh": "「那當然要當，但我得先把我的東西搬出這棟屋子。一想到我的照片會被扣押，我就受不了！好了，我的計畫已經擬妥。我要搶在猶太人前頭，自己先開溜。溜之大吉——也就是戰略撤退，你明白吧。這步棋走得沒錯吧？」"
+        },
+        {
+          "en": "'But, my dear Boris, how can you, in daytime? You're bound to be caught.'",
+          "zh": "「可是，親愛的鮑里斯，大白天的你怎麼溜？準會被逮個正著。」"
+        },
+        {
+          "en": "'Ah well, it will need strategy, of course. Our patron is on the watch for people slipping out without paying their rent; he's been had that way before. He and his wife take it in turns all day to sit in the office— what misers, these Frenchmen! But I have thought of a way to do it, if you will help.'",
+          "zh": "「啊，那當然得講究策略。我們老闆整天提防房客不付房租就偷偷開溜，他從前吃過這虧。他和太太一天到晚輪流守在櫃檯裡——這些法國人真是守財奴！不過只要你肯幫忙，我已經想出法子了。」"
+        },
+        {
+          "en": "I did not feel in a very helpful mood, but I asked Boris what his plan was. He explained it carefully.",
+          "zh": "我當時實在沒什麼幫人的興致，但還是問他計畫是什麼。他仔細講解起來。"
+        },
+        {
+          "en": "'Now listen. We must start by pawning our overcoats. First go back to your room and fetch your overcoat, then come back here and fetch mine, and smuggle it out under cover of yours. Take them to the pawnshop in the rue des Francs Bourgeois. You ought to get twenty francs for the two, with luck. Then go down to the Seine bank and fill your pockets with stones, and bring them back and put them in my suitcase. You see the idea? I shall wrap as many of my things as I can carry in a newspaper, and go down and ask the patron the way to the nearest laundry. I shall be very brazen and casual, you understand, and of course the patron will think the bundle is nothing but dirty linen. Or, if he does suspect anything, he will do what he always does, the mean sneak; he will go up to my room and feel the weight of my suitcase. And when he feels the weight of stones he will think it is still full. Strategy, eh? Then afterwards I can come back and carry my other things out in my pockets.'",
+          "zh": "「你聽著。我們得先去當大衣。你先回自己房間拿你的大衣，再折回來拿我的，藏在你的大衣裡偷帶出去。把兩件大衣拿到弗朗布爾茹瓦街的當鋪，運氣好的話，兩件應該能當二十法郎。然後你到塞納河邊，往口袋裡裝滿石頭，帶回來塞進我的手提箱。懂這意思吧？我會盡可能多拿些家當，用報紙包好，下樓去問老闆最近的洗衣店在哪兒。我會表現得大大方方、若無其事，你懂的，老闆自然以為那包東西不過是髒衣服。就算他起了疑心，這個卑鄙的小人也只會使出他的老伎倆：上樓到我房間掂掂手提箱的重量。等他摸到裡頭沉甸甸的石頭，就會以為箱子還是滿的。這計謀高明吧？之後我再回來，把剩下的東西塞進口袋分批帶走。」"
+        },
+        {
+          "en": "'But what about the suitcase?'",
+          "zh": "「那手提箱怎麼辦？」"
+        },
+        {
+          "en": "'Oh, that? We shall have to abandon it. The miserable thing only cost about twenty francs. Besides, one always abandons something in a retreat. Look at Napoleon at the Beresina! He abandoned his whole army.'",
+          "zh": "「哦，那個啊？只好捨棄了。那破玩意兒也就值二十法郎。再說了，撤退的時候總得丟下點東西。想想拿破崙在別列津納河！他可是連整支軍隊都丟下了。」"
+        },
+        {
+          "en": "Boris was so pleased with this scheme (he called it ruse de guerre) that he almost forgot being hungry. Its main weakness—that he would have nowhere to sleep after shooting the moon—he ignored.",
+          "zh": "鮑里斯對這套計策得意極了，稱之為「用兵妙計」，高興得幾乎忘了肚子餓。至於這計畫最大的破綻——他開溜之後便沒了落腳睡覺的地方——他壓根兒不予理會。"
+        },
+        {
+          "en": "At first the ruse de guerre worked well. I went home and fetched my overcoat (that made already nine kilometres, on an empty belly) and smuggled Boris's coat out successfully. Then a hitch occurred. The receiver at the pawnshop, a nasty, sour-faced, interfering, little man—a typical French official—refused the coats on the ground that they were not wrapped up in anything. He said that they must be put either in a valise or a cardboard box. This spoiled everything, for we had no box of any kind, and with only twenty-five centimes between us we could not buy one.",
+          "zh": "起初，這條用兵妙計進展順利。我回家取了大衣——空著肚子，這已經走了足足九公里——又成功把鮑里斯的大衣偷運出來。可就在這時出了岔子。當鋪的收當員是個討厭的矮個子，一臉苦瓜相，愛多管閒事，活脫脫是個典型的法國小官僚。他拒收我們的大衣，理由是沒拿東西包好。他說必須裝在手提箱或紙箱裡才行。這下全泡湯了，我們哪有什麼箱子，兩人湊起來才二十五生丁，連個紙箱也買不起。"
+        },
+        {
+          "en": "I went back and told Boris the bad news. 'Merde!' he said, 'that makes it awkward. Well, no matter, there is always a way. We'll put the overcoats in my suitcase.'",
+          "zh": "我回去把壞消息告訴鮑里斯。「見鬼！」他說，「這就有點棘手了。沒關係，總有辦法的。我們把大衣裝進我的手提箱裡。」"
+        },
+        {
+          "en": "'But how are we to get the suitcase past the patron? He's sitting almost in the door of the office. It's impossible!'",
+          "zh": "「可我們怎麼提著箱子從老闆眼皮底下溜過去？他就坐在櫃檯門口，這根本不可能！」"
+        },
+        {
+          "en": "'How easily you despair, mon ami! Where is that English obstinacy that I have read of? Courage! We'll manage it.'",
+          "zh": "「我的朋友，你怎麼動不動就絕望！我在書上讀到的英國人的固執勁兒哪兒去了？拿出勇氣來！我們辦得到。」"
+        },
+        {
+          "en": "Boris thought for a little while, and then produced another cunning plan. The essential difficulty was to hold the patron's attention for perhaps five seconds, while we could slip past with the suitcase. But, as it happened, the patron had just one weak spot—that he was interested in Le Sport, and was ready to talk if you approached him on this subject. Boris read an article about bicycle races in an old copy of the Petit Parisien, and then, when he had reconnoitred the stairs, went down and managed to set the patron talking. Meanwhile, I waited at the foot of the stairs, with the overcoats under one arm and the suitcase under the other. Boris was to give a cough when he thought the moment favourable. I waited trembling, for at any moment the patron's wife might come out of the door opposite the office, and then the game was up. However, presently Boris coughed. I sneaked rapidly past the office and out into the street, rejoicing that my shoes did not creak. The plan might have failed if Boris had been thinner, for his big shoulders blocked the doorway of the office. His nerve was splendid, too; he went on laughing and talking in the most casual way, and so loud that he quite covered any noise I made. When I was well away he came and joined me round the corner, and we bolted.",
+          "zh": "鮑里斯思索片刻，又想出一條狡猾的計策。關鍵難題在於得拖住老闆的注意力大概五秒鐘，好讓我們拎著箱子溜出去。湊巧的是，老闆恰好有個軟肋——他熱衷體育，只要你找他聊這個，他便樂意搭腔。鮑里斯翻出一份舊《小巴黎人報》，讀了一篇關於自行車賽的報導，先到樓梯口偵察一番，隨即下樓，果然成功引得老闆打開話匣子。與此同時，我一手夾著大衣，一手拎著手提箱，守在樓梯腳下。我們約好，鮑里斯覺得時機成熟就咳嗽一聲。我提心吊膽地等著，因為老闆娘隨時可能從櫃檯對面的房門裡走出來，那樣就徹底穿幫了。好在沒多久，鮑里斯咳了一聲。我飛快地躡手躡腳溜過櫃檯，衝到大街上，心裡暗暗慶幸自己的鞋沒發出吱呀聲。要是鮑里斯長得瘦些，這計畫恐怕就敗露了，多虧他寬闊的肩膀把櫃檯門口堵得嚴嚴實實。他的膽識也真了得，一路談笑風生、若無其事，而且嗓門大得很，把我的動靜全蓋了過去。等我走遠了，他才轉過街角來和我會合，我們隨即撒腿就跑。"
+        },
+        {
+          "en": "And then, after all our trouble, the receiver at the pawnshop again refused the overcoats. He told me (one could see his French soul revelling in the pedantry of it) that I had not sufficient papers of identification; my carte d'identité was not enough, and I must show a passport or addressed envelopes. Boris had addressed envelopes by the score, but his carte d'identité was out of order (he never renewed it, so as to avoid the tax), so we could not pawn the overcoats in his name. All we could do was to trudge up to my room, get the necessary papers, and take the coats to the pawnshop in the Boulevard Port Royal.",
+          "zh": "然而費了這番九牛二虎之力，當鋪的收當員居然又拒收了大衣。他告訴我——看得出他那顆法國人的靈魂正沉醉於咬文嚼字的樂趣中——我的身分證明文件不夠齊全，光有身分證不行，還得出示護照或寫有我地址的信封。鮑里斯手頭有幾十個寫著地址的信封，但他的身分證過期了（為了逃稅，他從不續期），所以沒法用他的名字典當。我們無可奈何，只好拖著沉重的步子爬回我的房間，拿齊必要的文件，再去皇家港大道的那家當鋪。"
+        },
+        {
+          "en": "I left Boris at my room and went down to the pawnshop. When I got there I found that it was shut and would not open till four in the afternoon. It was now about half-past one, and I had walked twelve kilometres and had no food for sixty hours. Fate seemed to be playing a series of extraordinarily unamusing jokes.",
+          "zh": "我讓鮑里斯留在房裡，獨自下樓去當鋪。趕到那兒一看，大門緊閉，要到下午四點才開門。這會兒大概下午一點半，我已經走了十二公里，整整六十個小時滴水未進。命運彷彿正在拿我們開一連串毫不好笑的玩笑。"
+        },
+        {
+          "en": "Then the luck changed as though by a miracle. I was walking home through the Rue Broca when suddenly, glittering on the cobbles, I saw a five-sou piece. I pounced on it, hurried home, got our other five-sou piece and bought a pound of potatoes. There was only enough alcohol in the stove to parboil them, and we had no salt, but we wolfed them, skins and all. After that we felt like new men, and sat playing chess till the pawnshop opened.",
+          "zh": "就在這時，時來運轉，簡直像奇蹟一樣。我穿過布羅卡街往回走，忽然瞥見鵝卵石路面上閃著一道亮光，竟是一枚五蘇硬幣。我一把撲上去撿起來，匆匆趕回住處，湊上我們原先那枚五蘇硬幣，買了一磅馬鈴薯。爐子裡的酒精只夠把馬鈴薯煮個半熟，我們也沒有鹽，可還是連皮帶肉狼吞虎嚥地吃了個精光。吃罷，我們彷彿脫胎換骨，坐下來下西洋棋，一直等到當鋪開門。"
+        },
+        {
+          "en": "At four o'clock I went back to the pawnshop. I was not hopeful, for if I had only got seventy francs before, what could I expect for two shabby overcoats in a cardboard suitcase? Boris had said twenty francs, but I thought it would be ten francs, or even five. Worse yet, I might be refused altogether, like poor Numéro 83 on the previous occasion. I sat on the front bench, so as not to see people laughing when the clerk said five francs.",
+          "zh": "四點鐘，我又回到當鋪。我心裡並不抱太大希望，上次拿好東西也才當了七十法郎，這回紙板箱裡裝著兩件寒酸的舊大衣，能指望當多少呢？鮑里斯說二十法郎，我覺得頂多十法郎，甚至五法郎。更糟的是，說不定還會像上次可憐的八十三號那樣被一口回絕。我特地坐在最前排的長凳上，免得等辦事員報出五法郎時，看見身後有人偷笑。"
+        },
+        {
+          "en": "At last the clerk called my number: 'Numéro 117!'",
+          "zh": "辦事員終於叫到我的號碼：「一百一十七號！」"
+        },
+        {
+          "en": "'Yes,' I said, standing up.",
+          "zh": "「在。」我站起身答道。"
+        },
+        {
+          "en": "'Fifty francs?'",
+          "zh": "「五十法郎，行嗎？」"
+        },
+        {
+          "en": "It was almost as great a shock as the seventy francs had been the time before. I believe now that the clerk had mixed my number up with someone else's, for one could not have sold the coats outright for fifty francs. I hurried home and walked into my room with my hands behind my back, saying nothing. Boris was playing with the chessboard. He looked up eagerly.",
+          "zh": "這震驚程度，幾乎不亞於上次拿到七十法郎。如今我倒覺得，辦事員當時一定是把我的號碼跟別人的搞混了，因為這兩件大衣就算直接賣斷，也絕值不了五十法郎。我飛奔回家，雙手背在身後走進房間，一言不發。鮑里斯正擺弄著棋盤，聞聲急切地抬起頭。"
+        },
+        {
+          "en": "'What did you get?' he exclaimed. 'What, not twenty francs? Surely you got ten francs, anyway? Nom de Dieu, five francs—that is a bit too thick. Mon ami, don't say it was five francs. If you say it was five francs I shall really begin to think of suicide.'",
+          "zh": "「當了多少？」他叫道，「怎麼，連二十法郎都沒有？總該有十法郎吧？老天爺，五法郎——這也太過分了。我的朋友，千萬別說是五法郎。要是你說只當了五法郎，我可真要考慮自殺了。」"
+        },
+        {
+          "en": "I threw the fifty-franc, note on to the table. Boris turned white as chalk, and then, springing up, seized my hand and gave it a grip that almost broke the bones. We ran out, bought bread and wine, a piece of meat and alcohol for the stove, and gorged.",
+          "zh": "我把那張五十法郎的鈔票往桌上一拍。鮑里斯臉色瞬間白得像粉筆，隨即一躍而起，一把抓住我的手，握得差點把我的骨頭捏碎。我們衝出門，買了麵包、葡萄酒、一塊肉和爐子用的酒精，大吃大喝了一頓。"
+        },
+        {
+          "en": "After eating, Boris became more optimistic than I had ever known him. 'What did I tell you?' he said. 'The fortune of war! This morning with five sous, and now look at us. I have always said it, there is nothing easier to get than money. And that reminds me, I have a friend in the rue Fondary whom we might go and see. He has cheated me of four thousand francs, the thief. He is the greatest thief alive when he is sober, but it is a curious thing, he is quite honest when he is drunk. I should think he would be drunk by six in the evening. Let's go and find him. Very likely he will pay up a hundred on account. Merde! He might pay two hundred. Allons-y!'",
+          "zh": "酒足飯飽之後，鮑里斯變得比我從前見過的任何時候都要樂觀。「我怎麼跟你說的？」他說，「這就是戰爭的運氣！今早還只剩五蘇，再瞧瞧現在。我向來都說，世上沒什麼比弄錢更容易的了。對了，說起這個，我在豐達里街有個朋友，我們不妨去拜訪他。那個小偷騙了我四千法郎。他清醒的時候是天底下最無恥的騙子，可怪就怪在，他一喝醉反倒老實得很。我估摸著傍晚六點他該喝醉了。我們去找他吧。說不定他會先還個一百法郎。見鬼！沒準能還兩百呢。我們走！」"
+        },
+        {
+          "en": "We went to the rue Fondary and found the man, and he was drunk, but we did not get our hundred francs. As soon as he and Boris met there was a terrible altercation on the pavement. The other man declared that he did not owe Boris a penny, but that on the contrary Boris owed him four thousand francs, and both of them kept appealing to me for my opinion. I never understood the rights of the matter. The two argued and argued, first in the street, then in a bistro, then in a prix fixe restaurant where we went for dinner, then in another bistro. Finally, having called one another thieves for two hours, they went off together on a drinking bout that finished up the last sou of Boris's money.",
+          "zh": "我們去了豐達里街，找到了那個人，他也確實喝醉了，可我們一毛錢也沒要到。他和鮑里斯一碰面，就在人行道上大吵起來。那人一口咬定自己一分錢也不欠鮑里斯，反倒是鮑里斯欠了他四千法郎，兩人還不停轉過頭來叫我評理。我始終沒弄明白誰占理。兩人吵了又吵，先是在街上吵，接著進小酒館吵，後來去套餐小館吃晚飯時還在吵，吃完又換了家小酒館繼續吵。最後，他們互罵了兩個鐘頭「小偷」，竟勾肩搭背地喝起大酒，把鮑里斯身上最後一個蘇也花得精光。"
+        },
+        {
+          "en": "Boris slept the night at the house of a cobbler, another Russian refugee, in the Commerce quarter. Meanwhile, I had eight francs left, and plenty of cigarettes, and was stuffed to the eyes with food and drink. It was a marvellous change for the better after two bad days.",
+          "zh": "鮑里斯當晚寄宿在商業區一個鞋匠家裡，那鞋匠也是俄國流亡者。至於我，兜裡還剩八法郎，香菸充足，酒足飯飽得快溢到嗓子眼兒了。熬過那糟糕的兩天，這可真是再美妙不過的轉機。"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "roman": "VIII",
+      "part": "paris",
+      "available": true,
+      "title_en": "The Russian Secret Society",
+      "title_zh": "俄國秘密社團",
+      "wordCount": 1747,
+      "readingMinutes": 8,
+      "illustration": {
+        "src": "./illustrations/ch08.jpg",
+        "caption_zh": "細雨中的蒙帕納斯咖啡館",
+        "caption_en": "Waiting Under a Montparnasse Awning"
+      },
+      "vignette": null,
+      "paragraphs": [
+        {
+          "en": "WE had now twenty-eight francs in hand, and could start looking for work once more. Boris was still sleeping, on some mysterious terms, at the house of the cobbler, and he had managed to borrow another twenty francs from a Russian friend. He had friends, mostly ex-officers like himself, here and there all over Paris. Some were waiters or dishwashers, some drove taxis, a few lived on women, some had managed to bring money away from Russia and owned garages or dancing-halls. In general, the Russian refugees in Paris are hard-working people, and have put up with/their bad luck far better than one can imagine Englishmen of the same class doing. There are exceptions, of course. Boris told me of an exiled Russian duke whom he had once met, who frequented expensive restaurants. The duke would find out if there was a Russian officer among the waiters, and, after he had dined, call him in a friendly way to his table.",
+          "zh": "我們現在手頭有了二十八法郎，又能重新開始找工作了。鮑里斯不知跟那鞋匠達成了什麼神秘協議，依舊借宿在他家，還設法從一位俄國朋友那兒又借來二十法郎。他在巴黎各處都有朋友，大多和他一樣是前沙俄軍官。有的當侍者或洗碗工，有的開計程車，少數人靠女人養活，還有幾個設法從俄國帶出了錢財，開起了修車廠或舞廳。總的來說，巴黎的俄國流亡者都很勤勞，面對厄運的承受力，遠非同階層的英國人所能比擬。當然也有例外。鮑里斯曾跟我講過他認識的一位流亡俄國公爵，這人專愛光顧高檔餐廳。公爵總會先打聽侍者裡頭有沒有前俄國軍官，用完餐後，便和顏悅色地把對方叫到桌前。"
+        },
+        {
+          "en": "'Ah,' the duke would say, 'so you are an old soldier, like myself? These are bad days, eh? Well, well, the Russian soldier fears nothing. And what was your regiment?'",
+          "zh": "「啊，」公爵會說，「原來你也和我一樣是老軍人？世道艱難啊，是不是？好吧，好吧，俄國軍人無所畏懼。你從前在哪個團服役？」"
+        },
+        {
+          "en": "'The so-and-so, sir,' the waiter would answer.",
+          "zh": "「某某團，大人。」侍者回答。"
+        },
+        {
+          "en": "'A very gallant regiment! I inspected them in 1912. By the way, I have unfortunately left my notecase at home. A Russian officer will, I know, oblige me with three hundred francs.'",
+          "zh": "「非常英勇的部隊！一九一二年我曾檢閱過他們。對了，真不巧，我把皮夾忘在家裡了。我知道，一位俄國軍官定會樂意借我三百法郎的。」"
+        },
+        {
+          "en": "If the waiter had three hundred francs he would hand it over, and, of course, never see it again. The duke made quite a lot in this way. Probably the waiters did not mind being swindled. A duke is a duke, even in exile.",
+          "zh": "要是侍者身上有三百法郎，就會雙手奉上，自然從此肉包子打狗。公爵靠這法子撈了不少油水。大概那些侍者並不介意上當受騙。公爵終究是公爵，哪怕流亡在外也不例外。"
+        },
+        {
+          "en": "It was through one of these Russian refugees that Boris heard of something which seemed to promise money. Two days after we had pawned the overcoats, Boris said to me rather mysteriously:",
+          "zh": "正是透過其中一位俄國流亡者，鮑里斯打聽到一件看似大有油水可撈的門路。當掉大衣兩天後，鮑里斯頗為神秘地問我："
+        },
+        {
+          "en": "'Tell me, mon ami, have you any political opinions?'",
+          "zh": "「告訴我，我的朋友，你有什麼政治立場嗎？」"
+        },
+        {
+          "en": "'No,'I said.",
+          "zh": "「沒有。」我說。"
+        },
+        {
+          "en": "'Neither have I. Of course, one is always a patriot; but still—Did not Moses say something about spoiling the Egyptians? As an Englishman you will have read the Bible. What I mean is, would you object to earning money from Communists?'",
+          "zh": "「我也沒有。當然，人總歸是愛國的；不過話說回來——摩西不是說過要『奪取埃及人的財物』嗎？你是英國人，肯定讀過《聖經》。我的意思是，你介意賺共產黨人的錢嗎？」"
+        },
+        {
+          "en": "'No, of course not.'",
+          "zh": "「當然不介意。」"
+        },
+        {
+          "en": "'Well, it appears that there is a Russian secret society in Paris who might do something for us. They are Communists; in fact they are agents for the Bolsheviks. They act as a friendly society, get in touch with exiled Russians, and try to get them to turn Bolshevik. My friend has joined their society, and he thinks they would help us if we went to them.'",
+          "zh": "「好，巴黎似乎有個俄國秘密社團，說不定能幫上我們。他們是共產黨，其實就是布爾什維克的代理人。他們打著互助會的幌子，接觸流亡俄國人，設法拉攏他們改信布爾什維克。我那朋友已經入了會，他覺得我們要是去找他們，他們會伸出援手。」"
+        },
+        {
+          "en": "'But what can they do for us? In any case they won't help me, as I'm not a Russian.'",
+          "zh": "「可他們能幫我們什麼？再說我又不是俄國人，他們絕不會幫我的。」"
+        },
+        {
+          "en": "'That is just the point. It seems that they are correspondents for a Moscow paper, and they want some articles on English politics. If we got to them at once they may commission you to write the articles.'",
+          "zh": "「關鍵就在這兒。聽說他們是一家莫斯科報紙的駐外記者，正需要幾篇評論英國政治的文章。要是我們馬上找上門去，他們說不定會委託你來寫。」"
+        },
+        {
+          "en": "'Me? But I don't know anything about politics.'",
+          "zh": "「我？可我對政治一竅不通啊。」"
+        },
+        {
+          "en": "'Merde! Neither do they. Who does know anything about politics? It's easy. All you have to do is to copy it out of the English papers. Isn't there a Paris Daily Mail? Copy it from that.'",
+          "zh": "「見鬼！他們也一樣一竅不通。誰又真懂什麼政治呢？這容易得很。你只要從英國報紙上抄就行。巴黎不是有《每日郵報》嗎？照著抄就是了。」"
+        },
+        {
+          "en": "'But the Daily Mail is a Conservative paper. They loathe the Communists.'",
+          "zh": "「可《每日郵報》是保守派報紙，他們痛恨共產黨。」"
+        },
+        {
+          "en": "'Well, say the opposite of what the Daily Mail says, then you can't be wrong. We mustn't throw this chance away, mon ami. It might mean hundreds of francs.'",
+          "zh": "「那就把《每日郵報》的話全反著說，準不會出錯。我的朋友，我們可不能白白放過這個機會，這說不定意味著好幾百法郎呢。」"
+        },
+        {
+          "en": "I did not like the idea, for the Paris police are very hard on Communists, especially if they are foreigners, and I was already under suspicion. Some months before, a detective had seen me come out of the office of a Communist weekly paper, and I had had a great deal of trouble with the police. If they caught me going to this secret society, it might mean deportation. However, the chance seemed too good to be missed. That afternoon Boris's friend, another waiter, came to take us to the rendezvous. I cannot remember the name of the street—it was a shabby street running south from the Seine bank, somewhere near the Chamber of Deputies. Boris's friend insisted on great caution. We loitered casually down the street, marked the doorway we were to enter—it was a laundry—and then strolled back again, keeping an eye on all the windows and cafés. If the place were known as a haunt of Communists it was probably watched, and we intended to go home if we saw anyone at all like a detective. I was frightened, but Boris enjoyed these conspiratorial proceedings, and quite forgot that he was about to trade with the slayers of his parents.",
+          "zh": "我並不太喜歡這個主意，因為巴黎警方對共產黨人極其嚴厲，尤其是外國人，而我早就是警方的重點懷疑對象了。幾個月前，一名便衣偵探看見我從一家共產黨週報的辦公室走出來，害我惹上好一陣子官司。要是這回被他們抓到我進出什麼秘密社團，弄不好會被驅逐出境。不過，這機會實在太誘人，錯過可惜。當天下午，鮑里斯的那位侍者朋友便來帶我們去接頭地點。我記不得街名了——那是條從塞納河岸往南延伸的破舊小街，離眾議院不遠。鮑里斯的朋友再三叮囑務必萬分小心。我們先若無其事地沿街閒逛，暗自記下要進的門洞——那是家洗衣店——再踱著步折回來，眼睛緊盯著沿街所有的窗戶和咖啡館。如果這裡是眾所周知的共產黨窩點，多半正被人監視著；只要瞧見任何長得像偵探的人，我們就打算打道回府。我心裡直發毛，鮑里斯卻對這套密謀行徑樂此不疲，早把他即將與殺父弒母的仇人做交易這回事忘到了九霄雲外。"
+        },
+        {
+          "en": "When we were certain that the coast was clear we dived quickly into the doorway. In the laundry was a Frenchwoman ironing clothes, who told us that 'the Russian gentlemen' lived up a staircase across the courtyard. We went up several flights of dark stairs and emerged on to a landing. A strong, surly-looking young man, with hair growing low on his head, was standing at the top of the stairs. As I came up he looked at me suspiciously, barred the way with his arm and said something in Russian.",
+          "zh": "確認四周安全無虞後，我們一頭鑽進了門洞。洗衣店裡有個法國婦人正在熨衣服，她告訴我們「那幾位俄國先生」住在穿過院子的樓上。我們爬上幾段陰暗的樓梯，來到一處樓梯平台。一個身強力壯、神色陰鬱的年輕人正站在樓梯口，頭髮長得極低，快壓到眉梢。見我上來，他滿眼狐疑地打量我，橫起胳膊攔住去路，用俄語說了句什麼。"
+        },
+        {
+          "en": "'Mot d'ordre!' he said sharply when I did not answer.",
+          "zh": "「口令！」見我沒答話，他厲聲喝道。"
+        },
+        {
+          "en": "I stopped, startled. I had not expected passwords.",
+          "zh": "我嚇了一跳，停下腳步。我壓根兒沒想到還得對暗號。"
+        },
+        {
+          "en": "'Mot d'ordre!' repeated the Russian.",
+          "zh": "「口令！」那俄國人又重複了一遍。"
+        },
+        {
+          "en": "Boris's friend, who was walking behind, now came forward and said something in Russian, either the password or an explanation. At this, the surly young man seemed satisfied, and led us into a small, shabby room with frosted windows. It was like a very poverty-stricken office, with propaganda posters in Russian lettering and a huge, crude picture of Lenin tacked on the walls. At the table sat an unshaven Russian in shirt sleeves, addressing newspaper wrappers from a pile in front of him. As I came in he spoke to me in French, with a bad accent.",
+          "zh": "走在後頭的鮑里斯的朋友連忙上前，用俄語說了幾句，不知是暗號還是解釋。那陰鬱的年輕人聽罷似乎滿意了，領我們進了一間裝著毛玻璃窗的破舊小屋。屋裡活像一間窮酸透頂的辦公室，牆上釘著俄文字母的宣傳海報，還貼著一張粗糙的列寧巨幅畫像。桌旁坐著一個滿臉鬍碴的俄國人，穿著襯衫袖子，正對著面前一堆報紙封套抄寫地址。我一進門，他就用帶著濃重口音的法語對我開了口。"
+        },
+        {
+          "en": "'This is very careless!' he exclaimed fussily. 'Why have you come here without a parcel of washing?'",
+          "zh": "「這太不小心了！」他大驚小怪地叫道，「你來這兒怎麼沒拎一包待洗的衣服？」"
+        },
+        {
+          "en": "'Washing?'",
+          "zh": "「待洗的衣服？」"
+        },
+        {
+          "en": "'Everybody who comes here brings washing. It looks as though they were going to the laundry downstairs. Bring a good, large bundle next time. We don't want the police on our tracks.'",
+          "zh": "「凡是上這兒來的人，都得拎一包衣服，這樣看著才像是去樓下洗衣店的。下回務必帶上一大包。我們可不想讓警察盯上。」"
+        },
+        {
+          "en": "This was even more conspiratorial than I had expected. Boris sat down in the only vacant chair, and there was a great deal of talking in Russian. Only the unshaven man talked; the surly one leaned against the wall with his eyes on me, as though he still suspected me. It was queer, standing in the little secret room with its revolutionary posters, listening to a conversation of which I did not understand a word. The Russians talked quickly and eagerly, with smiles and shrugs of the shoulders. I wondered what it was all about. They would be calling each other 'little father', I thought, and 'little dove', and 'Ivan Alexandrovitch', like the characters in Russian novels. And the talk would be of revolutions. The unshaven man would be saying firmly, 'We never argue. Controversy is a bourgeois pastime. Deeds are our arguments.' Then I gathered that it was not this exactly. Twenty francs was being demanded, for an entrance fee apparently, and Boris was promising to pay it (we had just seventeen francs in the world). Finally Boris produced our precious store of money and paid five francs on account.",
+          "zh": "這密謀的架勢比我預想的還要講究。鮑里斯在屋裡唯一空著的椅子上坐下，接著便是好一陣俄語交談。開口的只有那個滿臉鬍碴的男人，陰鬱的年輕人則靠在牆邊，眼睛死死盯著我，彷彿依舊信不過我。站在這間貼滿革命海報的小密室裡，聽著一場我一個字也聽不懂的談話，感覺實在古怪。那些俄國人語速飛快、神情熱切，不時露出微笑、聳聳肩膀。我暗自揣測他們究竟在聊些什麼。我想，他們八成像俄國長篇小說裡的人物一樣，彼此稱呼著「小父親」、「小鴿子」、「伊萬・亞歷山德羅維奇」，聊的無非是革命大業。那鬍碴男想必正斬釘截鐵地說：「我們從不爭辯。空談是資產階級的消遣，行動才是我們的論據。」可聽著聽著，我才發覺實情並不完全如此。對方似乎在索要二十法郎的入會費，鮑里斯滿口答應付錢（其實我們全部家當加起來只有十七法郎）。最後，鮑里斯掏出我們珍貴的積蓄，先付了五法郎定金。"
+        },
+        {
+          "en": "At this the surly man looked less suspicious, and sat down on the edge of the table. The unshaven one began to question me in French, making notes on a slip of paper. Was I a Communist? he asked. By sympathy, I answered; I had never joined any organization. Did I understand the political situation in England? Oh, of course, of course. I mentioned the names of various Ministers, and made some contemptuous remarks about the Labour Party. And what about Le Sport? Could I do articles on Le Sport? (Football and Socialism have some mysterious connexion on the Continent.) Oh, of course, again. Both men nodded gravely. The unshaven one said:",
+          "zh": "見狀，那陰鬱的年輕人臉上的戒備頓時消了大半，往桌沿上一坐。滿臉鬍碴的男人則開始用法語盤問我，邊問邊在紙條上記錄。我是共產黨員嗎？他問。我回答，思想上同情，但從未加入過任何組織。了解英國的政治局勢嗎？哦，當然，當然。我報出幾位大臣的名字，又對工黨發表了一通輕蔑的評論。那體育運動呢？能不能寫體育文章？（在歐洲大陸，足球與社會主義之間似乎有著某種神秘的聯繫。）哦，那當然也可以。兩人鄭重其事地點了點頭。那鬍碴男說道："
+        },
+        {
+          "en": "'Évidemment, you have a thorough knowledge of conditions in England. Could you undertake to write a series of articles for a Moscow weekly paper? We will give you the particulars.'",
+          "zh": "「顯然，你對英國的情況瞭如指掌。你能為莫斯科的一家週報撰寫一系列文章嗎？具體要求我們會提供給你。」"
+        },
+        {
+          "en": "'Certainly.'",
+          "zh": "「沒問題。」"
+        },
+        {
+          "en": "'Then, comrade, you will hear from us by the first post tomorrow. Or possibly the second post. Our rate of pay is a hundred and fifty francs an article. Remember to bring a parcel of washing next time you come. Au revoir, comrade.'",
+          "zh": "「那麼，同志，明天第一班郵差送來的信裡就會有我們的消息，或者第二班。我們的稿費標準是一篇一百五十法郎。記住，下次來一定要帶包待洗的衣服。再見，同志。」"
+        },
+        {
+          "en": "We went downstairs, looked carefully out of the laundry to see if there was anyone in the street, and slipped out. Boris was wild with joy. In a sort of sacrificial ecstasy he rushed into the nearest tobacconist's and spent fifty centimes on a cigar. He came out thumping his stick on the pavement and beaming.",
+          "zh": "我們走下樓，在洗衣店門口小心翼翼地張望了一番，確認街上沒人，這才溜了出去。鮑里斯樂得快發瘋了。他陷入某種近乎獻祭般的狂喜，衝進最近的一家菸草店，花了五十生丁買了支雪茄。他走出店門，手杖把人行道敲得咚咚響，眉開眼笑。"
+        },
+        {
+          "en": "'At last! At last! Now, mon ami, out fortune really is made. You took them in finely. Did you hear him call you comrade? A hundred and fifty francs an article—Nom de Dieu, what luck!'",
+          "zh": "「終於啊！終於！這下好了，我的朋友，咱們真要發跡了。你把他們糊弄得太漂亮了。聽見他叫你『同志』了嗎？一篇文章一百五十法郎——老天爺，這什麼運氣！」"
+        },
+        {
+          "en": "Next morning when I heard the postman I rushed down to the bistro for my letter; to my disappointment, it had not come. I stayed at home for the second post; still no letter. When three days had gone by and I had not heard from the secret society, we gave up hope, deciding that they must have found somebody else to do their articles.",
+          "zh": "次日清晨，一聽見郵差的動靜，我便飛奔下樓到小酒館去取信；令我失望的是，信沒來。我待在家裡等第二班郵差，依然杳無音訊。一連過去了三天，秘密社團始終毫無回音，我們便死了心，認定他們肯定是另找別人寫稿去了。"
+        },
+        {
+          "en": "Ten days later we made another visit to the office of the secret society, taking care to bring a parcel that looked like washing. And the secret society had vanished! The woman in the laundry knew nothing—she simply said that 'ces messieurs' had left some days ago, after trouble about the rent. What fools we looked, standing there with our parcel! But it was a consolation that we had paid only five francs instead of twenty.",
+          "zh": "十天之後，我們再次登門拜訪那間秘密社團的辦公室，還特意拎了一包看著像待洗衣服的包裹。可那秘密社團竟然人間蒸發了！洗衣店的婦人一問三不知，只說「那幾位先生」前幾天因為房租起了糾紛，已經搬走了。我們拎著包裹傻站在那兒，模樣要多蠢有多蠢！好在我們只付了五法郎而不是二十法郎，總算是不幸中的萬幸。"
+        },
+        {
+          "en": "And that was the last we ever heard of the secret society. Who or what they really were, nobody knew. Personally I do not think they had anything to do with the Communist Party; I think they were simply swindlers, who preyed upon Russian refugees by extracting entrance fees to an imaginary society. It was quite safe, and no doubt they are still doing it in some other city. They were clever fellows, and played their part admirably. Their office looked exactly as a secret Communist office should look, and as for that touch about bringing a parcel of washing, it was genius.",
+          "zh": "自那以後，我們再也沒聽說過這個秘密社團的下落。他們究竟是什麼人、幹什麼勾當，誰也不清楚。就我個人而言，我認為他們跟共產黨壓根兒毫無瓜葛；他們不過是一夥騙子，專門坑蒙俄國流亡者，靠收取子虛烏有的社團入會費斂財。這買賣既穩妥又安全，毫無疑問，他們如今正在別的城市故技重施。這幫傢伙精明得很，戲也演得無懈可擊。那間辦公室佈置得活脫脫就是秘密共產黨機關該有的模樣，至於要人帶包待洗衣服那招，簡直是神來之筆。"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "roman": "IX",
+      "part": "paris",
+      "available": true,
+      "title_en": "A Glimmer of Hope",
+      "title_zh": "一線生機",
+      "wordCount": 1380,
+      "readingMinutes": 6,
+      "illustration": null,
+      "vignette": "bureau",
+      "paragraphs": [
+        {
+          "en": "FOR three more days we continued traipsing about looking for work, coming home for diminishing meals of soup and bread in my bedroom. There were now two gleams of hope. In the first place, Boris had heard of a possible job at the Hôtel X, near the Place de la Concorde, and in the second, the patron of the new restaurant in the rue du Commerce had at last come back. We went down in the afternoon and saw him. On the way Boris talked of the vast fortunes we should make if we got this job, and on the importance of making a good impression on the patron.",
+          "zh": "接下來三天，我們繼續四處奔波找工作，回到我房間吃的湯和麵包卻一日比一日少。不過，現在有了兩線希望：首先，鮑里斯聽說協和廣場附近的 X 大飯店可能有缺；其次，商業街那家新餐廳的老闆總算回來了。當天下午我們便去拜訪他。一路上，鮑里斯大談特談一旦拿到這份差事我們會發多大的財，又強調給老闆留個好印象有多重要。"
+        },
+        {
+          "en": "'Appearance—appearance is everything, mon ami. Give me a new suit and I will borrow a thousand francs by dinner-time. What a pity I did not buy a collar when we had money. I turned my collar inside out this morning; but what is the use, one side is as dirty as the other. Do you think I look hungry, mon ami?'",
+          "zh": "「外表——外表就是一切，老兄。給我一套新西裝，晚飯前我就能借到一千法郎。真可惜咱們有錢的時候我沒買條新領子。今天早上我把領子反過來戴，可那有什麼用，兩面一樣髒。老兄，你看我像餓壞了嗎？」"
+        },
+        {
+          "en": "'You look pale.'",
+          "zh": "「你臉色挺蒼白的。」"
+        },
+        {
+          "en": "'Curse it, what can one do on bread and potatoes? It is fatal to look hungry. It makes people want to kick you. Wait.'",
+          "zh": "「該死，天天吃麵包和馬鈴薯能不蒼白嗎？露出一副飢腸轆轆的樣子最致命，會讓人想踹你一腳。等一下。」"
+        },
+        {
+          "en": "He stopped at a jeweller's window and smacked his cheeks sharply to bring the blood into them. Then, before the flush had faded, we hurried into the restaurant and introduced ourselves to the patron.",
+          "zh": "他在一家珠寶店的櫥窗前停下腳步，狠狠往自己臉頰上拍了幾下，讓血色浮上來。接著，趁著那陣紅暈還沒退去，我們趕緊走進餐廳，向老闆自我介紹。"
+        },
+        {
+          "en": "The patron was a short, fattish, very dignified man with wavy grey hair, dressed in a smart, double-breasted flannel suit and smelling of scent. Boris told me that he too was an ex-colonel of the Russian Army. His wife was there too, a horrid, fat Frenchwoman with a dead-white face and scarlet lips, reminding me of cold veal and tomatoes. The patron greeted Boris genially, and they talked together in Russian for a few minutes. I stood in the background, preparing to tell some big lies about my experience as a dish-washer.",
+          "zh": "老闆個子不高，微胖，派頭十足，留著一頭波浪狀的灰髮，身穿一套筆挺的法蘭絨雙排扣西裝，身上飄著香水味。鮑里斯告訴我，他以前也是俄國陸軍的上校。他太太也在場，是個討厭的胖法國女人，臉色慘白，嘴唇塗得血紅，讓我想起冷小牛肉配番茄。老闆和氣地向鮑里斯打招呼，兩人用俄語聊了幾分鐘。我站在一旁，心裡打著草稿，準備把自己當洗碗工的資歷吹得天花亂墜。"
+        },
+        {
+          "en": "Then the patron came over towards me. I shuffled uneasily, trying to look servile. Boris had rubbed it into me that a plongeur is a slave's slave, and I expected the patron to treat me like dirt. To my astonishment, he seized me warmly by the hand.",
+          "zh": "接著，老闆朝我走過來。我侷促地挪了挪腳步，努力裝出一副卑微順從的樣子。鮑里斯早就跟我灌輸過，洗碗工是奴隸中的奴隸，所以我原本以為老闆會像對待塵土一樣踩我一腳。沒想到，他竟熱情地握住了我的手。"
+        },
+        {
+          "en": "'So you are an Englishman!' he exclaimed. 'But how charming! I need not ask, then, whether you are a golfer?'",
+          "zh": "「原來你是英國人！」他驚喜地叫道，「那可太棒了！那我就不必問你會不會打高爾夫球了吧？」"
+        },
+        {
+          "en": "'Mais certainement,' I said, seeing that this was expected of me.",
+          "zh": "「那當然，」我見他滿心期待，便順口答道。"
+        },
+        {
+          "en": "'All my life I have wanted to play golf. Will you, my dear monsieur, be so kind as to show me a few of the principal strokes?'",
+          "zh": "「我這輩子一直想學高爾夫。親愛的先生，能否勞駕您指點我幾個主要的揮桿動作？」"
+        },
+        {
+          "en": "Apparently this was the Russian way of doing business. The patron listened attentively while I explained the difference between a driver and an iron, and then suddenly informed me that it was all entendu; Boris was to be maître d'hôtel when the restaurant opened, and I plongeur, with a chance of rising to lavatory attendant if trade was good. When would the restaurant open? I asked. 'Exactly a fortnight from today,' the patron answered grandly (he had a manner of waving his hand and flicking off his cigarette ash at the same time, which looked very grand), 'exactly a fortnight from today, in time for lunch.' Then, with obvious pride, he showed us over the restaurant.",
+          "zh": "這顯然就是俄國人談生意的方式。老闆聚精會神地聽我解說木桿和鐵桿的區別，隨後突然宣布一切都說定了：等餐廳開幕，鮑里斯就當餐廳領班，我當洗碗工，要是生意好，還有機會升任廁所管理員。我問餐廳什麼時候開幕。「從今天算起，整整兩週後，」老闆氣派十足地回答——他一邊說話，一邊習慣性地揮手彈掉菸灰，看起來神氣極了——「整整兩週後，趕上午餐時間。」說完，他滿臉得意地帶我們參觀了整間餐廳。"
+        },
+        {
+          "en": "It was a smallish place, consisting of a bar, a dining-room, and a kitchen no bigger than the average bathroom. The patron was decorating it in a trumpery 'picturesque' style (he called it 'le Normand'; it was a matter of sham beams stuck on the plaster, and the like) and proposed to call it the Auberge de Jehan Cottard, to give a medieval effect. He had a leaflet printed, full of lies about the historical associations of the quarter, and this leaflet actually claimed, among other things, that there had once been an inn on the site of the restaurant which was frequented by Charlemagne. The patron was very pleased with this touch. He was also having the bar decorated with indecent pictures by an artist from the Salon. Finally he gave us each an expensive cigarette, and after some more talk he went home.",
+          "zh": "餐廳不算大，裡頭有一座吧檯、一間餐廳主廳，還有一間不比普通浴室大多少的廚房。老闆正把它裝潢成一種俗氣的「古風」樣式——他稱之為「諾曼第風」，說穿了不過是在灰泥牆上貼些假橫樑之類的玩意兒——而且打算把店名取為「讓・科塔爾客棧」，藉此營造中世紀的情調。他還印了一張傳單，裡頭寫滿關於這一帶歷史淵源的鬼話，甚至宣稱餐廳原址從前有間小客棧，查理曼大帝常來光顧。老闆對這個點子得意非凡。此外，他還請了一位沙龍畫家在吧檯裡畫些下流的圖畫。最後，他各給了我們一支昂貴的香菸，又閒聊了幾句便回家去了。"
+        },
+        {
+          "en": "I felt strongly that we should never get any good from this restaurant. The patron had looked to me like a cheat, and, what was worse, an incompetent cheat, and I had seen two unmistakable duns hanging about the back door. But Boris, seeing himself a maître d'hôtel once more, would not be discouraged.",
+          "zh": "我強烈覺得我們在這家餐廳絕討不到什麼好處。在我看來，那位老闆活脫脫是個騙子，更糟的是，還是個不怎麼高明的騙子；而且我還看見兩個明擺著是討債鬼的傢伙在後門徘徊。但鮑里斯眼看自己又要當上餐廳領班了，怎麼也不肯洩氣。"
+        },
+        {
+          "en": "'We've brought it off—only a fortnight to hold out. What is a fortnight? Je m'en f——. To think that in only three weeks I shall have my mistress! Will she be dark or fair, I wonder? I don't mind, so long as she is not too thin.'",
+          "zh": "「咱們成了——只要再撐兩週。兩週算什麼？管他媽的。想想再過三週我就能養個情婦！真不知道她會是黑髮還是金髮？我倒是不挑，只要別太瘦就行。」"
+        },
+        {
+          "en": "Two bad days followed. We had only sixty centimes left, and we spent it on half a pound of bread, with a piece of garlic to rub it with. The point of rubbing garlic on bread is that the taste lingers and gives one the illusion of having fed recently. We sat most of that day in the Jardin des Plantes. Boris had shots with stones at the tame pigeons, but always missed them, and after that we wrote dinner menus on the backs of envelopes. We were too hungry even to try and think of anything except food. I remember the dinner Boris finally selected for himself. It was: a dozen oysters, bortch soup (the red, sweet, beetroot soup with cream on top), crayfishes, a young chicken en casserole, beef with stewed plums, new potatoes, a salad, suet pudding and Roquefort cheese, with a litre of Burgundy and some old brandy. Boris had international tastes in food. Later on, when we were prosperous, I occasionally saw him eat meals almost as large without difficulty.",
+          "zh": "接下來是兩天苦日子。我們身上只剩六十生丁，買了半磅麵包和一瓣用來擦麵包的大蒜。把大蒜擦在麵包上，妙處在於蒜味久久不散，能給人一種剛吃飽不久的錯覺。那一天我們大半時間都坐在巴黎植物園裡。鮑里斯拿石子砸那些不怕人的鴿子，卻回回落空，後來我們乾脆在信封背面寫起晚餐菜單。我們實在餓得太厲害了，連想點食物以外的事都提不起勁。我還記得鮑里斯最後為自己定下的菜單：一打生蠔、羅宋湯——就是那種紅通通、甜甜的、上面浮著一層奶油的甜菜湯——小龍蝦、砂鍋嫩雞、梅乾燉牛肉、新馬鈴薯、沙拉、板油布丁和羅克福乾酪，再配一公升勃艮第紅酒和幾杯陳年白蘭地。鮑里斯在吃上面向來很有國際視野。後來我們寬裕了，我偶爾見他一頓吃下幾乎這麼多東西，照樣面不改色。"
+        },
+        {
+          "en": "When our money came to an end I stopped looking for work, and was another day without food. I did not believe that the Auberge de Jehan Cottard was really going to open, and I could see no other prospect, but I was too lazy to do anything but lie in bed. Then the luck changed abruptly. At night, at about ten o'clock, I heard an eager shout from the street. I got up and went to the window. Boris was there, waving his stick and beaming. Before speaking he dragged a bent loaf from his pocket and threw it up to me.",
+          "zh": "等錢徹底花光，我也懶得再找工作了，又餓了一整天。我壓根不信「讓・科塔爾客棧」真能開得成，眼下又看不到別的出路，整個人倦怠得很，除了躺在床上什麼也不想做。就在這時，運氣卻驟然轉彎。晚上十點左右，我聽見街上傳來一陣急切的呼喊。我起身走到窗邊，只見鮑里斯站在樓下，揮舞著手杖，滿面春風。還沒開口，他先從口袋裡掏出一條壓彎了的長麵包，朝我扔了上來。"
+        },
+        {
+          "en": "'Mon ami, mon cher ami, we're saved! What do you think?'",
+          "zh": "「老兄，親愛的老兄，我們得救了！你猜怎麼著？」"
+        },
+        {
+          "en": "'Surely you haven't got a job!'",
+          "zh": "「你該不會找到工作了吧！」"
+        },
+        {
+          "en": "'At the Hôtel X, near the Place de la Concorde—five hundred francs a month, and food. I have been working there today. Name of Jesus Christ, how I have eaten!'",
+          "zh": "「就在協和廣場附近的 X 大飯店——月薪五百法郎，還包吃。我今天已經上工了。老天爺呀，我今天可真是吃痛快了！」"
+        },
+        {
+          "en": "After ten or twelve hours' work, and with his game leg, his first thought had been to walk three kilometres to my hotel and tell me the good news! What was more, he told me to meet him in the Tuileries the next day during his afternoon interval, in case he should be able to steal some food for me. At the appointed time I met Boris on a public bench. He undid his waistcoat and produced a large, crushed, newspaper packet; in it were some minced veal, a wedge of Camembert cheese, bread and an éclair, all jumbled together.",
+          "zh": "拖著一條跛腿忙活了十到十二個小時之後，他第一個念頭竟是走三公里路到我住的旅館來報喜！更難得的是，他還約我隔天下午趁他歇班時去杜樂麗花園碰面，看能不能順手偷點吃的給我。到了約定時間，我在公園的一張長椅上見到了鮑里斯。他解開背心鈕扣，掏出一大包壓得扁扁的報紙包；裡頭裝著些剁碎的小牛肉、一塊卡門貝爾乾酪、麵包和一個閃電泡芙，全都擠成了一團。"
+        },
+        {
+          "en": "'Voilà!' said Boris, 'that's all I could smuggle out for you. The doorkeeper is a cunning swine.'",
+          "zh": "「瞧！」鮑里斯說，「我就只能替你偷渡出這些。那個門房是個狡猾的雜種。」"
+        },
+        {
+          "en": "It is disagreeable to eat out of a newspaper on a public seat, especially in the Tuileries, which are generally full of pretty girls, but I was too hungry to care. While I ate, Boris explained that he was working in the cafeterie of the hotel—that is, in English, the stillroom. It appeared that the cafeterie was the very lowest post in the hotel, and a dreadful come-down for a waiter, but it would do until the Auberge de Jehan Cottard opened. Meanwhile I was to meet Boris every day in the Tuileries, and he would smuggle out as much food as he dared. For three days we continued with this arrangement, and I lived entirely on the stolen food. Then all our troubles came to an end, for one of the plongeurs left the Hôtel X, and on Boris's recommendation I was given a job there myself.",
+          "zh": "坐在公共長椅上從報紙裡扒飯吃挺難堪的，尤其是在滿是漂亮姑娘的杜樂麗花園，但我實在太餓了，也顧不得那麼多。我吃東西的時候，鮑里斯跟我說起他在飯店的茶水間幹活。看來茶水間是飯店裡最底層的職位，對一個侍者而言簡直是天大的落魄，但撐到「讓・科塔爾客棧」開張前也只好湊合著幹。這段期間，我每天都去杜樂麗花園找鮑里斯，他能冒險偷出多少食物就帶多少給我。這樣的安排持續了三天，我全靠那些偷來的食物過活。接著，我們所有的困境便迎刃而解了——X 大飯店裡有位洗碗工辭職，經由鮑里斯推薦，我也得到了那份工作。"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "roman": "X",
+      "part": "paris",
+      "available": true,
+      "title_en": "First Day at the Hôtel X",
+      "title_zh": "初入 X 大飯店",
+      "wordCount": 1784,
+      "readingMinutes": 8,
+      "illustration": {
+        "src": "./illustrations/ch10.jpg",
+        "caption_zh": "X 大飯店蒸氣瀰漫的地下廚房",
+        "caption_en": "The Underground Scullery of Hôtel X"
+      },
+      "vignette": null,
+      "paragraphs": [
+        {
+          "en": "THE Hôtel X was a vast, grandiose place with a classical facade, and at one side a little, dark doorway like a rat-hole, which was the service entrance. I arrived at a quarter to seven in the morning. A stream of men with greasy trousers were hurrying in and being checked by a doorkeeper who sat in a tiny office. I waited, and presently the chef du personnel, a sort of assistant manager, arrived and began to question me. He was an Italian, with a round, pale face, haggard from overwork. He asked whether I was an experienced dishwasher, and I said that I was; he glanced at my hands and saw that I was lying, but on hearing that I was an Englishman he changed his tone and engaged me.",
+          "zh": "X 大飯店氣派非凡，有著古典風格的宏偉立面，側面卻開著一扇像老鼠洞似的幽暗小門，那就是員工出入口。我早上六點四十五分到達。一群穿著油膩長褲的男人正匆匆魚貫而入，由坐在窄小值班室裡的門房逐一核對。我在一旁等著，不一會兒，人事主管——算是副經理一類的角色——走了過來，開始盤問我。他是個義大利人，生著一張圓潤蒼白的臉，因過度勞累而顯得憔悴。他問我是不是有經驗的洗碗工，我說是；他瞥了一眼我的手，立刻看穿我在撒謊，但一聽說我是英國人，口氣便緩和下來，當場錄用了我。"
+        },
+        {
+          "en": "'We have been looking for someone to practise our English on,' he said. 'Our clients are all Americans, and the only English we know is——' He repeated something that little boys write on the walls in London. 'You may be useful. Come downstairs.'",
+          "zh": "「我們一直想找個人練練英語呢，」他說，「我們的客人清一色是美國人，可我們會的英語就只有——」他說了一句倫敦小男孩常寫在牆上的髒話。「你應該派得上用場。跟我下樓吧。」"
+        },
+        {
+          "en": "He led me down a winding staircase into a narrow passage, deep underground, and so low that I had to stoop in places. It was stiflingly hot and very dark, with only dim, yellow bulbs several yards apart. There seemed to be miles of dark labyrinthine passages—actually, I suppose, a few hundred yards in all—that reminded one queerly of the lower decks of a liner; there were the same heat and cramped space and warm reek of food, and a humming, whirring noise (it came from the kitchen furnaces) just like the whir of engines. We passed doorways which let out sometimes a shouting of oaths, sometimes the red glare of a fire, once a shuddering draught from an ice chamber. As we went along, something struck me violently in the back. It was a hundred-pound block of ice, carried by a blue-aproned porter. After him came a boy with a great slab of veal on his shoulder, his cheek pressed into the damp, spongy flesh. They shoved me aside with a cry of 'Sauve-toi, idiot!' and rushed on. On the wall, under one of the lights, someone had written in a very neat hand: 'Sooner will you find a cloudless sky in winter, than a woman at the Hôtel X who has her maidenhead.' It seemed a queer sort of place.",
+          "zh": "他領著我沿著一道旋轉樓梯往下走，鑽進一條深埋地底的狹窄走廊，有些地方低得我不得不彎腰前行。走廊裡悶熱難當，昏暗異常，每隔好幾碼才吊著一盞微弱的黃色燈泡。這條幽暗如迷宮般的通道彷彿綿延好幾英里——實際上我猜總共不過幾百碼——卻奇異地讓人想起遠洋郵輪的底層甲板：同樣的酷熱、逼仄的空間、溫熱的食物濁氣，還有一陣嗡嗡作響的轟鳴聲，那是廚房爐火傳來的，活像輪船引擎的運轉聲。我們經過一扇扇門，有的門裡爆出一陣咒罵，有的透出熊熊火紅的爐光，還有一回從冰庫裡竄出一陣令人打顫的寒氣。正走著，有樣東西猛地撞上我的後背。原來是一名繫著藍圍裙的搬運工扛著一塊一百磅重的冰塊。緊跟在他身後的是個男孩，肩上扛著一大塊小牛肉，臉頰緊貼在潮濕軟綿的生肉上。他們一面喊著「滾開，白痴！」一面把我推到一邊，匆匆跑過。在其中一盞燈底下的牆面上，有人用極為工整的字跡寫著：「與其在 X 大飯店找一個處女，不如在冬天找一片無雲的天空。」這地方看來還真古怪。"
+        },
+        {
+          "en": "One of the passages branched off into a laundry, where an old, skull-faced woman gave me a blue apron and a pile of dishcloths. Then the chef du personnel took me to a tiny underground den—a cellar below a cellar, as it were—where there were a sink and some gas-ovens. It was too low for me to stand quite upright, and the temperature was perhaps 110 degrees Fahrenheit. The chef du personnel explained that my job was to fetch meals for the higher hotel employees, who fed in a small dining-room above, clean their room and wash their crockery. When he had gone, a waiter, another Italian, thrust a fierce, fuzzy head into the doorway and looked down at me.",
+          "zh": "其中一條走廊分岔通往洗衣房，裡頭有個臉像骷髏似的老婦人發給我一條藍圍裙和一疊抹布。接著，人事主管帶我走進一間狹小的地下窩棚——簡直是地下室裡的地下室——裡面有一個水槽和幾座瓦斯爐。天花板低得我沒法完全站直，裡頭的溫度大概有華氏一百一十度。人事主管交代說，我的差事是幫樓上一間小餐廳裡用餐的高級職員取餐、打掃他們的餐廳，並清洗餐具。他一走，一個侍者——也是義大利人——便把一顆兇神惡煞、頭髮蓬亂的腦袋探進門裡，居高臨下地盯著我。"
+        },
+        {
+          "en": "'English, eh?' he said. 'Well, I'm in charge here. If you work well' —he made the motion of up-ending a bottle and sucked noisily. 'If you don't'—he gave the doorpost several vigorous kicks. 'To me, twisting your neck would be no more than spitting on the floor. And if there's any trouble, they'll believe me, not you. So be careful.'",
+          "zh": "「英國人，嗯？」他說，「聽著，這兒我說了算。你要是好好幹」——他比了個舉起酒瓶往嘴裡灌的動作，嘖嘖有聲地吮著嘴。「要是你不好好幹」——他朝門柱狠狠踹了幾腳。「對我來說，擰斷你的脖子跟往地上吐口唾沫一樣輕鬆。而且要是出了什麼事，他們只會信我，不會信你。所以給我放聰明點。」"
+        },
+        {
+          "en": "After this I set to work rather hurriedly. Except for about an hour, I was at work from seven in the morning till a quarter past nine at night; first at washing crockery, then at scrubbing the tables and floors of the employees' dining-room, then at polishing glasses and knives, then at fetching meals, then at washing crockery again, then at fetching more meals and washing more crockery. It was easy work, and I got on well with it except when I went to the kitchen to fetch meals. The kitchen was like nothing I had ever seen or imagined—a stifling, low-ceilinged inferno of a cellar, red-lit from the fires, and deafening with oaths and the clanging of pots and pans. It was so hot that all the metal-work except the stoves had to be covered with cloth. In the middle were furnaces, where twelve cooks skipped to and fro, their faces dripping sweat in spite of their white caps. Round that were counters where a mob of waiters and plongeurs clamoured with trays. Scullions, naked to the waist, were stoking the fires and scouring huge copper saucepans with sand. Everyone seemed to be in a hurry and a rage. The head cook, a fine, scarlet man with big moustachios, stood in the middle booming continuously, 'Ça marche deux oeufs brouillés! Ça marche un Chateaubriand aux pommes sautées!' except when he broke off to curse at a plongeur. There were three counters, and the first time I went to the kitchen I took my tray unknowingly to the wrong one. The head cook walked up to me, twisted his moustaches, and looked me up and down. Then he beckoned to the breakfast cook and pointed at me.",
+          "zh": "聽完這話，我趕緊埋頭幹活。除了中間歇了大約一小時，我從早上七點一直忙到晚上九點一刻：先洗碗盤，再擦洗職員餐廳的桌子和地板，接著擦亮玻璃杯和餐刀，再去取餐，然後又洗碗盤，再取餐、再洗碗盤。這活兒本身並不難，我幹得挺順手，唯一棘手的是得進廚房取餐。那間廚房超乎我以往的任何見聞與想像——簡直是座悶熱低矮的地下煉獄，爐火映得滿室通紅，咒罵聲與鍋碗瓢盆的碰撞聲震耳欲聾。裡頭熱得要命，除了爐灶以外，所有金屬器具都得裹上布塊。廚房中央是一排爐灶，十二名廚師在前面跳躍穿梭，儘管戴著白高帽，臉上依然大汗淋漓。爐灶四周是一圈櫃檯，一大群侍者和洗碗工端著托盤擠在那裡大聲嚷嚷。打雜的廚房小工赤著上身，忙著添煤生火，還用沙子猛刷巨大的銅燉鍋。每個人看起來都又急又氣。廚師長是個滿臉通紅、留著兩撇大八字鬍的體面漢子，站在正中央不停地大聲吼叫：「兩份炒蛋走菜！一份夏多布里昂牛排配煎馬鈴薯走菜！」只有停下來臭罵洗碗工時才會中斷。廚房裡有三個櫃檯，我頭一回進去時，不知情地把托盤端錯了地方。廚師長朝我大步走來，撚著八字鬍，上下打量了我一番，隨後朝早餐廚師招了招手，指著我說："
+        },
+        {
+          "en": "'Do you see that? That is the type of plongeur they send us nowadays. Where do you come from, idiot? From Charenton, I suppose?' (There is a large lunatic asylum at Charenton.)",
+          "zh": "「你瞧見那玩意兒沒有？這就是他們如今給咱們派來的洗碗工。白痴，你打哪兒來的？我看是從沙朗通來的吧？」沙朗通那裡有座大型瘋人院。"
+        },
+        {
+          "en": "'From England,' I said.",
+          "zh": "「我從英國來的，」我說。"
+        },
+        {
+          "en": "'I might have known it. Well, mon cher monsieur l'Anglais, may I inform you that you are the son of a whore? And now—the camp to the other counter, where you belong.'",
+          "zh": "「我早該猜到的。好吧，親愛的英國先生，容我通知您一聲，您真是個婊子養的！現在給我滾到你該去的那個櫃檯去。」"
+        },
+        {
+          "en": "I got this kind of reception every time I went to the kitchen, for I always made some mistake; I was expected to know the work, and was cursed accordingly. From curiosity I counted the number of times I was called maquereau during the day, and it was thirty-nine.",
+          "zh": "每次進廚房我都受到這般款待，因為我總會出點岔子；他們指望我一來就熟門熟路，自然毫不留情地破口大罵。出於好奇，我數了數自己這一天被人罵「皮條客」的次數，一共三十九次。"
+        },
+        {
+          "en": "At half past four the Italian told me that I could stop working, but that it was not worth going out, as we began at five. I went to the lavatory for a smoke; smoking was strictly forbidden, and Boris had warned me that the lavatory was the only safe place. After that I worked again till a quarter past nine, when the waiter put his head into the doorway and told me to leave the rest of the crockery. To my astonishment, after calling me pig, mackerel, etc., all day, he had suddenly grown quite friendly. I realized that the curses I had met with were only a kind of probation.",
+          "zh": "下午四點半，那個義大利人告訴我可以歇會兒了，不過五點就得開工，出去也不划算。我便溜進廁所抽根菸；飯店嚴禁抽菸，鮑里斯事先提醒過我，廁所是唯一安全的地方。之後我又一路幹到晚上九點一刻，那位侍者把頭探進門來，叫我把剩下的碗盤先放著。令我吃驚的是，他整天豬玀、皮條客地罵我，這會兒卻突然變得和藹可親。我這才明白，先前挨的那些罵不過是某種試用期考驗罷了。"
+        },
+        {
+          "en": "'That'll do, mon p'tit,' said the waiter. 'Tu n'es pas débrouillard, but you work all right. Come up and have your dinner. The hotel allows us two litres of wine each, and I've stolen another bottle. We'll have a fine booze.'",
+          "zh": "「行了，小夥子，」侍者說，「你手腳是不夠機靈，不過幹活還算賣力。上來吃晚飯吧。飯店每人發兩公升葡萄酒，我又順手偷了一瓶。咱們好好喝一頓。」"
+        },
+        {
+          "en": "We had an excellent dinner from the leavings of the higher employees. The waiter, grown mellow, told me stories about his love-affairs, and about two men whom he had stabbed in Italy, and about how he had dodged his military service. He was a good fellow when one got to know him; he reminded me of Benvenuto Cellini, somehow. I was tired and drenched with sweat, but I felt a new man after a day's solid food. The work did not seem difficult, and I felt that this job would suit me. It was not certain, however, that it would continue, for I had been engaged as an 'extra' for the day only, at twenty-five francs. The sour-faced doorkeeper counted out the money, less fifty centimes which he said was for insurance (a lie, I discovered afterwards). Then he stepped out into the passage, made me take off my coat, and carefully prodded me all over, searching for stolen food. After this the chef du personnel appeared and spoke to me. Like the waiter, he had grown more genial on seeing that I was willing to work.",
+          "zh": "我們靠著高級職員吃剩的菜餚，享用了豐盛的一頓晚餐。侍者喝得微醺，話也多了起來，跟我講起他的風流韻事，講他在義大利捅過兩個人的往事，還講他當初怎麼逃兵役。混熟之後，他其實是個挺不錯的傢伙，不知怎地讓我想起本韋努托・切利尼。我雖然渾身疲憊、汗流浹背，但紮紮實實吃了一天飽飯，整個人彷彿脫胎換骨。這活兒看來不算吃力，我覺得自己挺適合幹這行。然而我並不確定能不能繼續做下去，因為我只是以「臨時工」的名義被僱了一天，日薪二十五法郎。那位板著臉的門房把錢點給我，卻扣了五十生丁，說是保險費——後來我才知道那全是胡扯。接著他走到走廊上，叫我脫下外套，仔仔細細從頭到腳摸了一遍，搜查我身上有沒有藏著偷來的食物。搜完後，人事主管現身跟我說話。和那位侍者一樣，見我肯幹活，他也變得客氣多了。"
+        },
+        {
+          "en": "'We will give you a permanent job if you like,' he said. 'The head waiter says he would enjoy calling an Englishman names. Will you sign on for a month?'",
+          "zh": "「你願意的話，我們可以給你一份長期工作，」他說，「領班說他挺樂意拿個英國人來罵著玩。你肯簽一個月的約嗎？」"
+        },
+        {
+          "en": "Here was a job at last, and I was ready to jump at it. Then I remembered the Russian restaurant, due to open in a fortnight. It seemed hardly fair to promise working a month, and then leave in the middle. I said that I had other work in prospect—could I be engaged for a fortnight? But at that the chef du personnel shrugged his shoulders and said that the hotel only engaged men by the month. Evidently I had lost my chance of a job.",
+          "zh": "總算有工作了，我恨不得一口答應。可這時我忽然想起兩週後就要開張的俄國餐廳。答應幹一個月卻做到一半就走，似乎不太厚道。我便說我另有一份工作在等著——能不能只僱我兩週？人事主管一聽，聳了聳肩，說飯店向來只按月僱人。顯然，我把這份差事給弄丟了。"
+        },
+        {
+          "en": "Boris, by arrangement, was waiting for me in the Arcade of the Rue de Rivoli. When I told him what had happened, he was furious. For the first time since I had known him he forgot his manners and called me a fool.",
+          "zh": "照事先約定，鮑里斯正在里沃利街的拱廊下等我。我把經過告訴他，他頓時勃然大怒。認識他以來，他頭一回顧不上禮數，張口就罵我蠢貨。"
+        },
+        {
+          "en": "'Idiot! Species of idiot! What's the good of my finding you a job when you go and chuck it up the next moment? How could you be such a fool as to mention the other restaurant? You'd only to promise you would work for a month.'",
+          "zh": "「白痴！蠢到家的白痴！我費盡心思幫你找份工作，你轉眼就把它給丟了，這算什麼事？你怎麼蠢到把另一家餐廳的事捅出去？你只要答應幹一個月不就完了嗎？」"
+        },
+        {
+          "en": "'It seemed more honest to say I might have to leave,' I objected.",
+          "zh": "「我覺得先說清楚自己可能得走，比較誠實，」我辯解道。"
+        },
+        {
+          "en": "'Honest! Honest! Who ever heard of a plongeur being honest? Mon ami'—suddenly he seized my lapel and spoke very earnestly—'mon ami, you have worked here all day. You see what hotel work is like. Do you think a plongeur can afford a sense of honour?'",
+          "zh": "「誠實！誠實！誰聽說過洗碗工講誠實的？老兄」——他突然一把揪住我的衣領，神情無比鄭重地說——「老兄，你在這兒幹了一整天，也見識到飯店的工作是什麼模樣了。你覺得一個洗碗工負擔得起榮譽感嗎？」"
+        },
+        {
+          "en": "'No, perhaps not.'",
+          "zh": "「不，或許負擔不起。」"
+        },
+        {
+          "en": "'Well, then, go back quickly and tell the chef du personnel you are quite ready to work for a month. Say you will throw the other job over. Then, when our restaurant opens, we have only to walk out.'",
+          "zh": "「那就趕緊回去，告訴人事主管你完全願意幹滿一個月，說你打算把另一份工作推掉。等咱們的餐廳一開張，直接拍拍屁股走人就是了。」"
+        },
+        {
+          "en": "'But what about my wages if I break my contract?",
+          "zh": "「可我要是毀約，工錢怎麼辦？」"
+        },
+        {
+          "en": "'Boris banged his stick on the pavement and cried out at such stupidity. 'Ask to be paid by the day, then you won't lose a sou. Do you suppose they would prosecute a plongeur for breaking his contract? A plongeur is too low to be prosecuted.'",
+          "zh": "鮑里斯氣得用手杖猛敲人行道，對我的愚蠢大為光火。「要求按日結薪啊，那樣你連一個蘇都不會虧。你以為他們會為了毀約去告一個洗碗工嗎？洗碗工太低賤了，連被告的資格都沒有。」"
+        },
+        {
+          "en": "I hurried back, found the chef du personnel, and told him that I would work for a month, whereat he signed me on. Ibis was my first lesson in plongeur morality. Later I realized how foolish it had been to have any scruples, for the big hotels are quite merciless towards their employees. They engage or discharge men as the work demands, and they all sack ten per cent or more of their staff when the season is over. Nor have they any difficulty in replacing a man who leaves at short notice, for Paris is thronged by hotel employees out of work.",
+          "zh": "我連忙趕回去找到人事主管，說我願意幹滿一個月，他當即替我辦了入職手續。這是我學到的第一堂洗碗工道德課。後來我才明白，當初那點顧忌有多可笑，因為大飯店對待員工向來冷酷無情。需要人手就招，不需要就趕，一到淡季，家家飯店都會裁掉一成以上的員工。就算有人臨時走人，他們也絲毫不愁找不到替補，因為整個巴黎到處都是失業的飯店夥計。"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "roman": "XI",
+      "part": "paris",
+      "available": false,
+      "title_en": "Six Weeks in the Scullery",
+      "title_zh": "地下洗碗間的六週",
+      "wordCount": 1919,
+      "readingMinutes": 9,
+      "illustration": null,
+      "vignette": "nib",
+      "paragraphs": []
+    },
+    {
+      "number": 12,
+      "roman": "XII",
+      "part": "paris",
+      "available": false,
+      "title_en": "The Fourth-Floor Pantry",
+      "title_zh": "四樓配菜間的片刻喘息",
+      "wordCount": 961,
+      "readingMinutes": 4,
+      "illustration": null,
+      "vignette": "nib",
+      "paragraphs": []
+    },
+    {
+      "number": 13,
+      "roman": "XIII",
+      "part": "paris",
+      "available": false,
+      "title_en": "The Hotel Hierarchy",
+      "title_zh": "大飯店裡的階級秩序",
+      "wordCount": 1670,
+      "readingMinutes": 8,
+      "illustration": null,
+      "vignette": "nib",
+      "paragraphs": []
+    },
+    {
+      "number": 14,
+      "roman": "XIV",
+      "part": "paris",
+      "available": false,
+      "title_en": "Behind the Luxury",
+      "title_zh": "奢華餐廳的幕後真相",
+      "wordCount": 2692,
+      "readingMinutes": 12,
+      "illustration": null,
+      "vignette": "nib",
+      "paragraphs": []
+    },
+    {
+      "number": 15,
+      "roman": "XV",
+      "part": "paris",
+      "available": false,
+      "title_en": "Queer Tales of the Hotel",
+      "title_zh": "飯店裡的奇聞軼事",
+      "wordCount": 1764,
+      "readingMinutes": 8,
+      "illustration": null,
+      "vignette": "nib",
+      "paragraphs": []
+    },
+    {
+      "number": 16,
+      "roman": "XVI",
+      "part": "paris",
+      "available": false,
+      "title_en": "Waiting for the Auberge",
+      "title_zh": "等待新餐館開業",
+      "wordCount": 1127,
+      "readingMinutes": 5,
+      "illustration": null,
+      "vignette": "nib",
+      "paragraphs": []
+    },
+    {
+      "number": 17,
+      "roman": "XVII",
+      "part": "paris",
+      "available": false,
+      "title_en": "Saturday Nights in the Quarter",
+      "title_zh": "拉丁區週六夜的小酒館",
+      "wordCount": 1386,
+      "readingMinutes": 6,
+      "illustration": null,
+      "vignette": "nib",
+      "paragraphs": []
+    },
+    {
+      "number": 18,
+      "roman": "XVIII",
+      "part": "paris",
+      "available": false,
+      "title_en": "Charlie's Story",
+      "title_zh": "查理的醉後長談",
+      "wordCount": 821,
+      "readingMinutes": 4,
+      "illustration": null,
+      "vignette": "nib",
+      "paragraphs": []
+    },
+    {
+      "number": 19,
+      "roman": "XIX",
+      "part": "paris",
+      "available": false,
+      "title_en": "Boris Disappears",
+      "title_zh": "鮑里斯不告而別",
+      "wordCount": 1856,
+      "readingMinutes": 8,
+      "illustration": null,
+      "vignette": "nib",
+      "paragraphs": []
+    },
+    {
+      "number": 20,
+      "roman": "XX",
+      "part": "paris",
+      "available": false,
+      "title_en": "The Auberge de Jehan Cottard",
+      "title_zh": "約翰・科塔德客棧的廚房",
+      "wordCount": 2141,
+      "readingMinutes": 10,
+      "illustration": null,
+      "vignette": "nib",
+      "paragraphs": []
+    },
+    {
+      "number": 21,
+      "roman": "XXI",
+      "part": "paris",
+      "available": false,
+      "title_en": "Seventeen Hours a Day",
+      "title_zh": "日復一日的十七小時工時",
+      "wordCount": 1257,
+      "readingMinutes": 6,
+      "illustration": null,
+      "vignette": "nib",
+      "paragraphs": []
+    },
+    {
+      "number": 22,
+      "roman": "XXII",
+      "part": "paris",
+      "available": false,
+      "title_en": "Reflections on the Plongeur",
+      "title_zh": "關於巴黎洗碗工的隨想",
+      "wordCount": 1919,
+      "readingMinutes": 9,
+      "illustration": null,
+      "vignette": "nib",
+      "paragraphs": []
+    },
+    {
+      "number": 23,
+      "roman": "XXIII",
+      "part": "london",
+      "available": false,
+      "title_en": "Farewell to Paris",
+      "title_zh": "告別巴黎",
+      "wordCount": 1326,
+      "readingMinutes": 6,
+      "illustration": null,
+      "vignette": "nib",
+      "paragraphs": []
+    },
+    {
+      "number": 24,
+      "roman": "XXIV",
+      "part": "london",
+      "available": false,
+      "title_en": "Crossing to England",
+      "title_zh": "三等艙渡海返英",
+      "wordCount": 2209,
+      "readingMinutes": 10,
+      "illustration": null,
+      "vignette": "nib",
+      "paragraphs": []
+    },
+    {
+      "number": 25,
+      "roman": "XXV",
+      "part": "london",
+      "available": false,
+      "title_en": "Waterloo Road & East End",
+      "title_zh": "滑鐵盧路與倫敦東區",
+      "wordCount": 1766,
+      "readingMinutes": 8,
+      "illustration": null,
+      "vignette": "nib",
+      "paragraphs": []
+    },
+    {
+      "number": 26,
+      "roman": "XXVI",
+      "part": "london",
+      "available": false,
+      "title_en": "Down to a Halfpenny",
+      "title_zh": "口袋只剩半便士",
+      "wordCount": 1303,
+      "readingMinutes": 6,
+      "illustration": null,
+      "vignette": "nib",
+      "paragraphs": []
+    },
+    {
+      "number": 27,
+      "roman": "XXVII",
+      "part": "london",
+      "available": false,
+      "title_en": "First Night in the Spike",
+      "title_zh": "初進倫敦救濟院",
+      "wordCount": 2161,
+      "readingMinutes": 10,
+      "illustration": null,
+      "vignette": "nib",
+      "paragraphs": []
+    },
+    {
+      "number": 28,
+      "roman": "XXVIII",
+      "part": "london",
+      "available": false,
+      "title_en": "Paddy the Tramp",
+      "title_zh": "流浪漢夥伴派迪",
+      "wordCount": 1259,
+      "readingMinutes": 6,
+      "illustration": null,
+      "vignette": "nib",
+      "paragraphs": []
+    },
+    {
+      "number": 29,
+      "roman": "XXIX",
+      "part": "london",
+      "available": false,
+      "title_en": "On the Road to Edbury",
+      "title_zh": "前往埃德伯里途中",
+      "wordCount": 2275,
+      "readingMinutes": 10,
+      "illustration": null,
+      "vignette": "nib",
+      "paragraphs": []
+    },
+    {
+      "number": 30,
+      "roman": "XXX",
+      "part": "london",
+      "available": false,
+      "title_en": "Bozo the Screever",
+      "title_zh": "粉筆街頭畫家博佐",
+      "wordCount": 2408,
+      "readingMinutes": 11,
+      "illustration": null,
+      "vignette": "nib",
+      "paragraphs": []
+    },
+    {
+      "number": 31,
+      "roman": "XXXI",
+      "part": "london",
+      "available": false,
+      "title_en": "Ninepence a Night",
+      "title_zh": "九便士一晚的廉價旅舍",
+      "wordCount": 1936,
+      "readingMinutes": 9,
+      "illustration": null,
+      "vignette": "nib",
+      "paragraphs": []
+    },
+    {
+      "number": 32,
+      "roman": "XXXII",
+      "part": "london",
+      "available": false,
+      "title_en": "London Slang & Swearing",
+      "title_zh": "倫敦底層俚語與粗口",
+      "wordCount": 1334,
+      "readingMinutes": 6,
+      "illustration": null,
+      "vignette": "nib",
+      "paragraphs": []
+    },
+    {
+      "number": 33,
+      "roman": "XXXIII",
+      "part": "london",
+      "available": false,
+      "title_en": "Ten Days on Two Pounds",
+      "title_zh": "兩英鎊撐過十天",
+      "wordCount": 2474,
+      "readingMinutes": 11,
+      "illustration": null,
+      "vignette": "nib",
+      "paragraphs": []
+    },
+    {
+      "number": 34,
+      "roman": "XXXIV",
+      "part": "london",
+      "available": false,
+      "title_en": "Southward by Old Kent Road",
+      "title_zh": "沿老肯特路南行",
+      "wordCount": 1846,
+      "readingMinutes": 8,
+      "illustration": null,
+      "vignette": "nib",
+      "paragraphs": []
+    },
+    {
+      "number": 35,
+      "roman": "XXXV",
+      "part": "london",
+      "available": false,
+      "title_en": "Lower Binfield",
+      "title_zh": "下賓菲爾德的午後",
+      "wordCount": 2163,
+      "readingMinutes": 10,
+      "illustration": null,
+      "vignette": "nib",
+      "paragraphs": []
+    },
+    {
+      "number": 36,
+      "roman": "XXXVI",
+      "part": "london",
+      "available": false,
+      "title_en": "General Remarks on Tramps",
+      "title_zh": "關於流浪漢的觀察隨筆",
+      "wordCount": 2432,
+      "readingMinutes": 11,
+      "illustration": null,
+      "vignette": "nib",
+      "paragraphs": []
+    },
+    {
+      "number": 37,
+      "roman": "XXXVII",
+      "part": "london",
+      "available": false,
+      "title_en": "Where the Homeless Sleep",
+      "title_zh": "倫敦無家者的過夜之處",
+      "wordCount": 1488,
+      "readingMinutes": 7,
+      "illustration": null,
+      "vignette": "nib",
+      "paragraphs": []
+    },
+    {
+      "number": 38,
+      "roman": "XXXVIII",
+      "part": "london",
+      "available": false,
+      "title_en": "The Road Ahead",
+      "title_zh": "尾聲：貧窮的真實面貌",
+      "wordCount": 359,
+      "readingMinutes": 3,
+      "illustration": null,
+      "vignette": "nib",
+      "paragraphs": []
+    }
+  ]
+}

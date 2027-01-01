@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="parchment" data-mode="side-by-side">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>巴黎倫敦落魄記 · Down and Out in Paris and London</title>
+  <meta name="description" content="George Orwell《Down and Out in Paris and London》法式鋼筆水彩插畫中英對照悠閒讀本" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Noto+Serif+TC:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Subtle top reading progress line -->
+  <div id="readingProgress" class="reading-progress" aria-hidden="true"></div>
+
+  <!-- Minimal floating header -->
+  <header id="topbar" class="topbar">
+    <div class="topbar-inner">
+      <button id="homeBtn" class="brand-btn" title="回到封面與目錄">
+        <span class="brand-mark" aria-hidden="true">✒</span>
+        <span class="brand-text">
+          <span class="brand-zh">巴黎倫敦落魄記</span>
+          <span class="brand-en">Down and Out in Paris and London</span>
+        </span>
+      </button>
+
+      <div class="topbar-center">
+        <button id="tocTrigger" class="chapter-pill" aria-haspopup="dialog" aria-expanded="false">
+          <span id="currentChapterLabel">封面與目錄</span>
+          <svg class="chevron" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+            <path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="topbar-actions">
+        <div class="font-controls" role="group" aria-label="字體大小調整">
+          <button id="fontDec" class="font-btn" title="縮小字體">A-</button>
+          <button id="fontReset" class="font-btn font-btn-reset" title="重設字體大小（100%）">A</button>
+          <button id="fontInc" class="font-btn" title="放大字體">A+</button>
+        </div>
+        <button id="settingsTrigger" class="icon-btn" title="閱讀偏好設定" aria-haspopup="dialog" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 7h16M4 17h16"/>
+            <circle cx="9" cy="7" r="2.2" fill="var(--bg)"/>
+            <circle cx="15" cy="17" r="2.2" fill="var(--bg)"/>
+          </svg>
+          <span class="btn-label">排版</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Settings Popover -->
+  <aside id="settingsPopover" class="settings-popover hidden" role="dialog" aria-label="閱讀設定">
+    <div class="settings-group">
+      <div class="settings-label">對照方式</div>
+      <div class="segmented" role="radiogroup" aria-label="對照方式">
+        <button class="seg-btn" data-mode="side-by-side">並排</button>
+        <button class="seg-btn" data-mode="interleaved">逐段</button>
+        <button class="seg-btn" data-mode="en-focus">點譯英文</button>
+        <button class="seg-btn" data-mode="zh-only">純中文</button>
+      </div>
+      <p id="modeHint" class="settings-hint">左右並排閱讀，滑鼠移至段落會輕柔對應。</p>
+    </div>
+
+    <div class="settings-group">
+      <div class="settings-label">紙張色調</div>
+      <div class="theme-swatches" role="radiogroup" aria-label="紙張色調">
+        <button class="swatch-btn" data-theme="parchment">
+          <span class="swatch swatch-parchment"></span>
+          <span>水彩紙</span>
+        </button>
+        <button class="swatch-btn" data-theme="dusk">
+          <span class="swatch swatch-dusk"></span>
+          <span>咖啡館</span>
+        </button>
+        <button class="swatch-btn" data-theme="midnight">
+          <span class="swatch swatch-midnight"></span>
+          <span>夜塞納</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="settings-group">
+      <div class="settings-label">字體大小 <span id="fontScaleLabel" class="scale-readout">100%</span></div>
+      <div class="font-controls-wide" role="group" aria-label="字體大小微調">
+        <button class="seg-btn" data-font-action="dec">A-</button>
+        <button class="seg-btn" data-font-action="reset">預設 (100%)</button>
+        <button class="seg-btn" data-font-action="inc">A+</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Slide-out Table of Contents Drawer -->
+  <div id="tocBackdrop" class="drawer-backdrop hidden" aria-hidden="true"></div>
+  <aside id="tocDrawer" class="toc-drawer hidden" role="dialog" aria-label="章節目錄">
+    <div class="drawer-header">
+      <div>
+        <div class="drawer-kicker">GEORGE ORWELL · 1933</div>
+        <h2 class="drawer-title">章節目錄</h2>
+      </div>
+      <button id="tocClose" class="close-btn" aria-label="關閉目錄">✕</button>
+    </div>
+    <div id="tocList" class="drawer-body"></div>
+  </aside>
+
+  <!-- Cover & Illustrated Gallery View -->
+  <main id="coverView" class="cover-view">
+    <section class="hero">
+      <figure class="hero-art">
+        <img id="coverImage" src="./illustrations/cover.jpg" alt="1929 年巴黎金雞街黃昏水彩插圖" />
+      </figure>
+      <div class="hero-copy">
+        <p class="hero-kicker">GEORGE ORWELL · 1933 · ILLUSTRATED BILINGUAL EDITION</p>
+        <h1 class="hero-title-zh">巴黎倫敦落魄記</h1>
+        <p class="hero-title-en">Down and Out in Paris and London</p>
+        <blockquote class="hero-epigraph">
+          <p class="epigraph-en">“O scathful harm, condition of poverte!”</p>
+          <p class="epigraph-zh">「啊，貧窮之境，何等傷人之苦！」—— 喬叟</p>
+        </blockquote>
+        <p class="hero-intro">
+          沒有繁瑣考據與側欄註解，只有一杯咖啡的時間、幾幅巴黎街頭的鋼筆淡彩速寫，以及奧威爾筆下既拮据又迷人的左岸日常。
+        </p>
+        <div class="hero-actions">
+          <button id="startReadingBtn" class="primary-btn">開始閱讀第一章</button>
+          <button id="browseGalleryBtn" class="ghost-btn">瀏覽巴黎篇插畫目錄</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Reading Guide -->
+    <section id="guideSection" class="guide-section" aria-label="全書導讀">
+      <div class="guide-card">
+        <div class="guide-header">
+          <span class="section-kicker">EDITOR’S PREFACE · 全書導讀</span>
+          <h2>走進奧威爾的雙城素描：在真實與虛構之間</h2>
+          <p class="guide-lead">
+            1933 年出版的《巴黎倫敦落魄記》是喬治・奧威爾（George Orwell）的第一部長篇作品，也是他正式啟用「奧威爾」這個筆名的起點。書中以冷靜、節制又帶點英式黑色幽默的筆觸，記錄一名身無分文的年輕英國人，先在巴黎底層餐館洗盤子餬口，再回到倫敦街頭與救濟院輾轉流浪的經歷。
+          </p>
+        </div>
+
+        <div class="guide-pillars">
+          <article class="guide-pillar">
+            <span class="pillar-num">01</span>
+            <h3>巴黎與倫敦：兩種截然不同的貧窮</h3>
+            <p>
+              全書 38 章自然切分為「巴黎篇（第 1–22 章）」與「倫敦篇（第 23–38 章）」。巴黎的貧窮是喧鬧而忙亂的——金雞街的清晨叫罵、小酒館的紅酒歌聲、大飯店地下廚房長達十七小時的蒸氣與奔忙；倫敦的貧窮則是潮濕、沉默而無所事事的——排隊等候救濟院（Spike）開門、在泰晤士河堤吹風、被法律與規矩趕著不停步行。
+            </p>
+          </article>
+
+          <article class="guide-pillar guide-pillar-highlight">
+            <span class="pillar-num">02</span>
+            <h3>半自傳，也是一場精巧的「文學虛構」</h3>
+            <p>
+              讀這本書時，最值得留意的一點是：<strong>它並非嚴格意義上的紀實日記，而是揉合親身經歷與文學虛構的「半自傳作品」</strong>。奧威爾自己在 1935 年法文版序言中便曾坦言，書中人物與情節經過大量剪裁與重組——他將不同時期的經歷壓縮成連貫故事，打亂了巴黎與倫敦的真實時間線（現實中他其實先在倫敦體驗過流浪，才前往巴黎），並以多位真實人物為原型揉合出鮑里斯、查理、派迪等鮮明角色，甚至為了戲劇張力潤飾了幾場瀕臨斷糧的危機。書裡那位看似走投無路的「我」，其實始終保有一名中產出身作家的觀察距離；正因這份虛構的剪裁功力，這部作品才能超越單純的社會調查，成為歷久彌新的文學經典。
+            </p>
+          </article>
+
+          <article class="guide-pillar">
+            <span class="pillar-num">03</span>
+            <h3>悠閒慢讀的小提示</h3>
+            <p>
+              這份讀本刻意拿掉了厚重的學術註解，讓你像翻閱旅人速寫本般自在閱讀。文中若遇到巴黎街頭的法文粗話、飲食或時代俚語（例如第一章開頭的 <em>Vache!</em>、<em>Salope!</em> 或 <em>sabots</em>），我們只以細緻的<strong>虛線底線</strong>輕輕標示——滑鼠點一下，就會浮現簡明小註，不打斷閱讀節奏。
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallerySection" class="gallery-section">
+      <div class="section-heading">
+        <span class="section-kicker">PART I · PARIS SKETCHBOOK</span>
+        <h2>巴黎篇・開篇十章</h2>
+        <p>從金雞街清晨七點的喧囂出發，走過樓下小酒館、典當鋪、鮑里斯的閣樓，直到 X 大飯店蒸氣瀰漫的地下廚房。</p>
+      </div>
+      <div id="chapterGallery" class="chapter-gallery"></div>
+    </section>
+
+    <section id="upcomingSection" class="upcoming-section" aria-label="建構中章節目錄">
+      <div class="section-heading">
+        <span class="section-kicker">FULL 38-CHAPTER ROADMAP · 建構中章節</span>
+        <h2>後續章節預覽（第 XI – XXXVIII 章）</h2>
+        <p>巴黎篇續卷與倫敦篇全卷正陸續精譯與繪製插畫中，以下為全書完整章節路線圖。</p>
+      </div>
+      <div id="upcomingGrid" class="upcoming-grid"></div>
+    </section>
+  </main>
+
+  <!-- Chapter Reader View -->
+  <main id="readerView" class="reader-view hidden">
+    <article id="chapterArticle" class="chapter-article"></article>
+
+    <nav id="chapterPager" class="chapter-pager" aria-label="章節翻頁"></nav>
+  </main>
+
+  <!-- Inline Glossary Popover -->
+  <div id="glossPopover" class="gloss-popover hidden" role="dialog" aria-label="詞彙小註">
+    <div class="gloss-popover-head">
+      <span id="glossTerm" class="gloss-popover-term"></span>
+      <span id="glossTag" class="gloss-popover-tag"></span>
+    </div>
+    <p id="glossNote" class="gloss-popover-note"></p>
+  </div>
+
+  <!-- Illustration Lightbox -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-label="插畫鑑賞">
+    <button id="lightboxClose" class="lightbox-close" aria-label="關閉畫作">✕</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <footer class="site-footer">
+    <p>英文原文採用 George Orwell (1933) 公版文本（Project Gutenberg Australia）；繁體中文譯文與法式鋼筆水彩插畫為本讀本原創製作。</p>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

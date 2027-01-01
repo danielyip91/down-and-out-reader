@@ -1,0 +1,14 @@
+{
+  "name": "down-and-out-reader",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "George Orwell《Down and Out in Paris and London》法式鋼筆水彩插畫中英對照讀本",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
