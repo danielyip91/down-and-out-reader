@@ -344,9 +344,10 @@ function renderUpcomingRoadmap() {
     </div>
   `;
 
-  els.upcomingGrid.innerHTML =
-    renderCol('Part I · 巴黎篇續卷', 'Ch. XI – XXII', parisUpcoming) +
-    renderCol('Part II · 倫敦篇全卷', 'Ch. XXIII – XXXVIII', londonUpcoming);
+  const cols = [];
+  if (parisUpcoming.length) cols.push(renderCol('Part I · 巴黎篇續卷', 'Ch. XI – XXII', parisUpcoming));
+  if (londonUpcoming.length) cols.push(renderCol('Part II · 倫敦篇全卷', 'Ch. XXIII – XXXVIII', londonUpcoming));
+  els.upcomingGrid.innerHTML = cols.join('');
 }
 
 function showCover({ pushHash = true } = {}) {
@@ -498,7 +499,7 @@ function renderChapterPager(currentNum) {
     `
     : `
       <button class="pager-btn next" data-action="cover">
-        <span class="pager-dir">巴黎篇開篇十章完 →</span>
+        <span class="pager-dir">巴黎篇全二十二章完 →</span>
         <span class="pager-title">回到封面與插畫目錄</span>
         <span class="pager-sub">Back to Cover & Gallery</span>
       </button>

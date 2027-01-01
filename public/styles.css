@@ -952,6 +952,12 @@ html[data-theme="midnight"] .primary-btn {
   gap: 1.6rem;
 }
 
+.upcoming-grid-single {
+  grid-template-columns: 1fr;
+  max-width: 780px;
+  margin: 0 auto;
+}
+
 .upcoming-col {
   background: var(--bg-card);
   border: 1px solid var(--rule);

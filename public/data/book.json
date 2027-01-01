@@ -5,7 +5,7 @@
     "author_en": "George Orwell",
     "author_zh": "喬治・奧威爾",
     "year": 1933,
-    "edition": "Paris Sketchbook Edition · v0.1 (Chapters I–X)",
+    "edition": "Complete Paris Sketchbook Edition · v0.2 (Chapters I–XXII)",
     "coverIllustration": "./illustrations/cover.jpg",
     "epigraph_en": "O scathful harm, condition of poverte!",
     "epigraph_zh": "啊，貧窮之境，何等傷人之苦！—— 喬叟"
@@ -19,6 +19,15 @@
       ],
       "tag": "法文格言",
       "note": "「自由、平等、博愛」——法國大革命以來的國家格言。奧威爾刻意點出它刻在巴黎公家建築與當鋪外牆上，與眼前的貧困形成微妙反諷。"
+    },
+    {
+      "id": "chef-du-personnel",
+      "term": "chef du personnel",
+      "match": [
+        "chef du personnel"
+      ],
+      "tag": "飯店職稱",
+      "note": "大飯店的人事主管，掌管基層員工的僱用、排班與解僱，在地下廚房與配菜間裡握有生殺大權。"
     },
     {
       "id": "maitre-dhotel",
@@ -47,6 +56,15 @@
       ],
       "tag": "巴黎機構",
       "note": "巴黎市立公營當鋪（俗稱 Mont-de-Piété），窮人常把大衣、西裝或懷錶拿去典當，換取幾十法郎勉強度日。"
+    },
+    {
+      "id": "lhumanite",
+      "term": "L'Humanité",
+      "match": [
+        "L'Humanité"
+      ],
+      "tag": "法國報刊",
+      "note": "《人道報》，法國共產黨機關報，1920–30 年代巴黎左派工人與底層勞工常在咖啡館裡傳閱的報紙。"
     },
     {
       "id": "nom-de-dieu",
@@ -112,6 +130,15 @@
       "note": "字面指「糞便」，是法文裡最常見的感嘆粗口，相當於英文的 Shit 或中文的「該死、見鬼」。"
     },
     {
+      "id": "faineant",
+      "term": "fainéant",
+      "match": [
+        "fainéant"
+      ],
+      "tag": "法文口語",
+      "note": "「懶骨頭、游手好閒的傢伙」，廚房主管訓斥偷懶雜役時最愛甩出的罵詞。"
+    },
+    {
       "id": "sabots",
       "term": "sabots",
       "match": [
@@ -131,6 +158,15 @@
       "note": "街角小酒館兼咖啡館，通常設有一張長長的鋅皮吧檯，是巴黎工人與鄰居喝廉價紅酒、聊天唱歌的社交客廳。"
     },
     {
+      "id": "auberge",
+      "term": "Auberge",
+      "match": [
+        "Auberge"
+      ],
+      "tag": "法文餐館",
+      "note": "原指「鄉村客棧、驛站小館」，1920 年代末巴黎許多刻意營造古樸懷舊情調的新派餐廳特別愛用此名吸引觀光客。"
+    },
+    {
       "id": "plongeur",
       "term": "plongeur",
       "match": [
@@ -139,6 +175,24 @@
       ],
       "tag": "廚房行話",
       "note": "原意為「潛水夫」，在巴黎餐館裡專指埋首於地下洗碗間、終日刷洗鍋碗瓢盆與打雜的最底層洗碗工。"
+    },
+    {
+      "id": "cafetier",
+      "term": "cafetier",
+      "match": [
+        "cafetier"
+      ],
+      "tag": "飯店職稱",
+      "note": "大飯店裡的「咖啡間雜役／茶水工」，專責準備咖啡、茶、熱牛奶、烤吐司與冷飲，比一般洗碗工稍微體面一些。"
+    },
+    {
+      "id": "concierge",
+      "term": "concierge",
+      "match": [
+        "concierge"
+      ],
+      "tag": "巴黎日常",
+      "note": "巴黎公寓大樓的門房與管理員，通常住在一樓入口旁的小隔間，幾乎掌握整棟樓房客的信件、門禁與大小流言。"
     },
     {
       "id": "patron",
@@ -154,10 +208,38 @@
       "id": "debrouillard",
       "term": "débrouillard",
       "match": [
-        "débrouillard"
+        "débrouillard",
+        "débrouiller"
       ],
       "tag": "法文形容詞",
       "note": "「機靈的、腦筋活絡懂得找門路的人」。在落魄度日時，這幾乎是巴黎底層最受推崇的生存本事。"
+    },
+    {
+      "id": "epatant",
+      "term": "épatant",
+      "match": [
+        "épatant"
+      ],
+      "tag": "法文口語",
+      "note": "「棒極了！了不起！」，1920 年代法語裡極具時代感的讚嘆詞。"
+    },
+    {
+      "id": "saoule",
+      "term": "saoulé",
+      "match": [
+        "saoulé"
+      ],
+      "tag": "法文口語",
+      "note": "「喝得爛醉」，巴黎小酒館週末夜晚的常見狀態。"
+    },
+    {
+      "id": "ecoute",
+      "term": "Écoute",
+      "match": [
+        "Écoute"
+      ],
+      "tag": "法文口語",
+      "note": "「聽著！／你聽我說」，法語對話中急著要對方專心聽自己說話的開場詞。"
     },
     {
       "id": "sou",
@@ -197,6 +279,15 @@
       ],
       "tag": "法式飲食",
       "note": "格呂耶爾起司，源自瑞士的微鹹硬質乳酪，在巴黎雜貨店裡常與法棍麵包一起充當最實惠的一餐。"
+    },
+    {
+      "id": "cotelette",
+      "term": "côtelette",
+      "match": [
+        "côtelette"
+      ],
+      "tag": "法式飲食",
+      "note": "法式帶骨肉排（常見為羊排或小牛排），高級餐廳菜單上的經典主菜。"
     },
     {
       "id": "casserole",
@@ -556,8 +647,12 @@
       "title_zh": "當鋪與鮑里斯",
       "wordCount": 1807,
       "readingMinutes": 8,
-      "illustration": null,
-      "vignette": "pawnshop",
+      "illustration": {
+        "src": "./illustrations/ch04.jpg",
+        "caption_zh": "市立當鋪的櫃檯前",
+        "caption_en": "Pawning the Overcoat at the Crédit Municipal"
+      },
+      "vignette": null,
       "paragraphs": [
         {
           "en": "ONE day my English lessons ceased abruptly. The weather was getting hot and one of my pupils, feeling too lazy to go on with his lessons, dismissed me. The other disappeared from his lodgings without notice, owing me twelve francs. I was left with only thirty centimes and no tobacco. For a day and a half I had nothing to cat or smoke, and then, too hungry to put it off any longer, I packed my remaining clothes into my suitcase and took them to the pawnshop. This put an end to all pretence of being in funds, for I could not take my clothes out of the hotel without asking Madame F.'s leave. I remember, however, how surprised she was at my asking her instead of removing the clothes on the sly, shooting the moon being a common trick in our quarter.",
@@ -870,8 +965,12 @@
       "title_zh": "飢餓與當鋪",
       "wordCount": 2340,
       "readingMinutes": 11,
-      "illustration": null,
-      "vignette": "emigre",
+      "illustration": {
+        "src": "./illustrations/ch07.jpg",
+        "caption_zh": "暮色細雨中的麵包店櫥窗",
+        "caption_en": "Outside the Boulangerie Window at Dusk"
+      },
+      "vignette": null,
       "paragraphs": [
         {
           "en": "MY money oozed away—to eight francs, to four francs, to one franc, to twenty-five centimes; and twenty-five centimes is useless, for it will buy nothing except a newspaper. We went several days on dry bread, and then I was two and a half days with nothing to eat whatever. This was an ugly experience. There are people who do fasting cures of three weeks or more, and they say that fasting is quite pleasant after the fourth day; I do not know, never having gone beyond the third day. Probably it seems different when one is doing it voluntarily and is not underfed at the start.",
@@ -1195,7 +1294,7 @@
         "caption_zh": "晨霧中走向大飯店後門",
         "caption_en": "Approaching the Grand Hotel at Dawn"
       },
-      "vignette": "bureau",
+      "vignette": null,
       "paragraphs": [
         {
           "en": "FOR three more days we continued traipsing about looking for work, coming home for diminishing meals of soup and bread in my bedroom. There were now two gleams of hope. In the first place, Boris had heard of a possible job at the Hôtel X, near the Place de la Concorde, and in the second, the patron of the new restaurant in the rue du Commerce had at last come back. We went down in the afternoon and saw him. On the way Boris talked of the vast fortunes we should make if we got this job, and on the importance of making a good impression on the patron.",
@@ -1405,157 +1504,1041 @@
       "number": 11,
       "roman": "XI",
       "part": "paris",
-      "available": false,
-      "title_en": "Six Weeks in the Scullery",
-      "title_zh": "地下洗碗間的六週",
+      "available": true,
+      "title_en": "Life in the Cafeterie",
+      "title_zh": "咖啡間的烈火時光",
       "wordCount": 1919,
       "readingMinutes": 9,
       "illustration": null,
-      "vignette": "nib",
-      "paragraphs": []
+      "vignette": "emigre",
+      "paragraphs": [
+        {
+          "en": "AS it turned out, I did not break my contract, for it was six weeks before the Auberge de Jehan Cottard even showed signs of opening. In the meantime I worked at the Hôtel X, four days a week in the cafeterie, one day helping the waiter on the fourth floor, and one day replacing the woman who washed up for the dining-room. My day off, luckily, was Sunday, but sometimes another man was ill and I had to work that day as well. The hours were from seven in the morning till two in the afternoon, and from five in the evening till nine—eleven hours; but it was a fourteen-hour day when I washed up for the dining-room. By the ordinary standards of a Paris plongeur, these are exceptionally short hours. The only hardship of life was the fearful heat and stuffiness of these labyrinthine cellars. Apart from this the hotel, which was large and well organized, was considered a comfortable one.",
+          "zh": "結果我並沒有違約，因為約翰・科塔德客棧足足拖了六個星期，都還沒見一點開業的跡象。這段期間，我一直在 X 大飯店幹活：每週四天待在咖啡間，一天幫四樓的侍者打下手，還有一天替餐廳的洗碗女工頂班。所幸我的公休日排在星期天，但偶爾遇上別人請病假，那天我也得照常上工。班表是早上七點到下午兩點，傍晚五點到晚上九點，合計十一個小時；不過幫餐廳洗碗的那天，工時會拉長到十四個小時。按照巴黎洗碗工的一般行情，這樣的工時已經短得異乎尋常了。這份差事唯一的苦處，就是那宛如迷宮般的地下室酷熱難當、悶不透風。撇開這點不談，這家大飯店規模宏大、管理井然，在行內算得上是個舒服的去處。"
+        },
+        {
+          "en": "Our cafeterie was a murky cellar measuring twenty feet by seven by eight high, and so crowded with coffee-urns, breadcutters and the like that one could hardly move without banging against something. It was lighted by one dim electric bulb, and four or five gas-fires that sent out a fierce red breath. There was a thermometer there, and the temperature never fell below 110 degrees Fahrenheit—it neared 130 at some times of the day. At one end were five service lifts, and at the other an ice cupboard where we stored milk and butter. When you went into the ice cupboard you dropped a hundred degrees of temperature at a single step; it used to remind me of the hymn about Greenland's icy mountains and India's coral strand. Two men worked in the cafeterie besides Boris and myself. One was Mario, a huge, excitable Italian—he was like a city policeman with operatic gestures—and the other, a hairy, uncouth animal whom we called the Magyar; I think he was a Transylvanian, or something even more remote. Except the Magyar we were all big men, and at the rush hours we collided incessantly.",
+          "zh": "我們的咖啡間是一間昏暗的地下室，長二十英尺、寬七英尺、高八英尺，裡頭塞滿了咖啡壺、切麵包機和各式傢伙，人幾乎一轉身就會撞到東西。屋裡只靠一盞暗淡的電燈泡照明，四、五座瓦斯爐卻呼呼吐著熾紅的熱氣。牆上掛著一支溫度計，水銀柱從沒掉到華氏一百一十度以下，一天裡有幾個鐘頭甚至逼近一百三十度。咖啡間一頭是五部送餐升降機，另一頭則是存放牛奶和奶油的冷藏庫。一腳踏進冷藏庫，氣溫驟降整整一百度；那滋味總讓我想起那首聖詩，唱什麼格陵蘭的冰山與印度的珊瑚岸。除了鮑里斯和我之外，咖啡間裡還有兩名夥計。一個是馬里奧，他是個身材魁梧、容易激動的義大利人，活脫脫像個比劃著歌劇手勢的城市警察；另一個毛茸茸、粗野得像頭牲口，我們都叫他馬扎爾人——我想他大概是外西凡尼亞人，或者來自更偏遠的地方。除了馬扎爾人，我們幾個都是大塊頭，一到尖峰時段就免不了撞成一團。"
+        },
+        {
+          "en": "The work in the cafeterie was spasmodic. We were never idle, but the real work only came in bursts of two hours at a time—we called each burst 'un coup de feu'. The first coup de feu came at eight, when the guests upstairs began to wake up and demand breakfast. At eight a sudden banging and yelling would break out all through the basement; bells rang on all sides, blue-aproned men rushed through the passages, our service lifts came down with a simultaneous crash, and the waiters on all five floors began shouting Italian oaths down the shafts. I don't remember all our duties, but they included making tea, coffee and chocolate, fetching meals from the kitchen, wines from the cellar and fruit and so forth from the dining-room, slicing bread, making toast, rolling pats of butter, measuring jam, opening milk-cans, counting lumps of sugar, boiling eggs, cooking porridge, pounding ice, grinding coffee—all this for from a hundred to two hundred customers. The kitchen was thirty yards away, and the dining-room sixty or seventy yards. Everything we sent up in the service lifts had to be covered by a voucher, and the vouchers had to be carefully filed, and there was trouble if even a lump of sugar was lost. Besides this, we had to supply the staff with bread and coffee, and fetch the meals for the waiters upstairs. All in all, it was a complicated job.",
+          "zh": "咖啡間的活計是陣發性的。我們從來沒閒過，但真正的硬仗總是一陣一陣襲來，每次持續兩個鐘頭——我們把每一陣尖峰叫做「開火時刻」。第一波開火時刻在八點打響，那時樓上的房客陸續醒來，開始點早餐。八點整，整座地下室驟然爆發出敲打與吆喝聲；四面八方鈴聲大作，繫著藍圍裙的男人在過道間奔走如飛，五部送餐升降機轟隆隆同時砸落下來，五個樓層的侍者對著升降井口飆起義大利髒話。我記不清我們究竟得幹多少雜活，總之包括泡茶、煮咖啡、沖熱巧克力，到廚房取餐、到酒窖領酒、到餐廳拿水果之類的東西，還要切麵包、烤吐司、搓奶油球、量果醬、開牛奶罐、數方糖、煮水煮蛋、熬燕麥粥、搗碎冰、磨咖啡豆——全都要應付一百到兩百位客人的份量。廚房在三十碼外，餐廳更在六、七十碼開外。凡是透過升降機送上去的東西都得附單據，單據還得仔細歸檔，哪怕少了一塊方糖都會惹出麻煩。除此之外，我們還得供應員工的麵包和咖啡，並幫樓上的侍者把飯菜端上去。總而言之，這差事複雜得很。"
+        },
+        {
+          "en": "I calculated that one had to walk and run about fifteen miles during the day, and yet the strain of the work was more mental than physical. Nothing could be easier, on the face of it, than this stupid scullion work, but it is astonishingly hard when one is in a hurry. One has to leap to and fro between a multitude of jobs—it is like sorting a pack of cards against the clock. You are, for example, making toast, when bang! down comes a service lift with an order for tea, rolls and three different kinds of jam, and simultaneously bang! down comes another demanding scrambled eggs, coffee and grapefruit; you run to the kitchen for the eggs and to the dining-room for the fruit, going like lightning so as to be back before your toast bums, and having to remember about the tea and coffee, besides half a dozen other orders that are still pending; and at the same time some waiter is following you and making trouble about a lost bottle of soda-water, and you are arguing with him. It needs more brains than one might think. Mario said, no doubt truly, that it took a year to make a reliable cafetier.",
+          "zh": "我算過，一整天下來，連走帶跑大概得趕上十五英里路，然而這份工作的消耗與其說是體力上的，不如說是精神上的。表面看來，這種愚蠢的廚房雜役再簡單不過，可一旦火燒眉毛，卻難得令人咋舌。你得在成堆的差事間上躥下跳，簡直像趕著倒數計時分揀一整副撲克牌。比方說，你正烤著吐司，砰的一聲！一部升降機砸下來，點單要紅茶、小圓麵包和三種不同口味的果醬；幾乎同一瞬間，砰！另一部也砸下來，催著要炒蛋、咖啡和葡萄柚。你飛奔去廚房拿蛋，再去餐廳取水果，疾如閃電，只求在吐司烤焦前趕回來，腦子裡還得記掛著茶和咖啡，外加手頭懸而未決的另外五、六張單子；偏偏這當口，某個侍者還跟在你屁股後頭，為了一瓶不見蹤影的蘇打水跟你糾纏爭吵。這活兒比外人想像的費腦筋多了。馬里奧說，要練出一個靠得住的咖啡工得花上一年功夫，這話八成不假。"
+        },
+        {
+          "en": "The time between eight and half past ten was a sort of delirium. Sometimes we were going as though we had only five minutes to live; sometimes there were sudden lulls when the orders stopped and everything seemed quiet for a moment. Then we swept up the litter from the floor, threw down fresh sawdust, and swallowed gallipots of wine or coffee or water—anything, so long as it was wet. Very often we used to break off chunks of ice and suck them while we worked. The heat among the gas-fires was nauseating; we swallowed quarts of drink during the day, and after a few hours even our aprons were drenched with sweat. At times we were hopelessly behind with the work, and some of the customers would have gone without their breakfast, but Mario always pulled us through. He had worked fourteen years in the cafeterie, and he had the skill that never wastes a second between jobs. The Magyar was very stupid and I was inexperienced, and Boris was inclined to shirk, partly because of his lame leg, partly because he was ashamed of working in the cafeterie after being a waiter; but Mario was wonderful. The way he would stretch his great arms right across the cafeterie to fill a coffee-pot with one hand and boil an egg with the other, at the same time watching toast and shouting directions to the Magyar, and between whiles singing snatches from Rigoletto, was beyond all praise. The patron knew his value, and he was paid a thousand francs a month, instead of five hundred like the rest of us.",
+          "zh": "早上八點到十點半之間，簡直是一場譫妄般的狂亂。有時我們拼起命來，活像只剩五分鐘可活；有時訂單忽然中斷，一切陷入片刻的寂靜。我們便趁隙把地上的垃圾掃淨，撒上新鮮的木屑，抓起大杯往嘴裡狂灌紅酒、咖啡或白開水——只要是濕的就行。我們還常敲下碎冰塊，含在嘴裡邊嘬邊幹活。瓦斯爐旁的暑熱令人作嘔，我們一天要灌下好幾夸脫飲料，才幹沒幾個鐘頭，連圍裙都被汗水濕透。有時候我們落後得一塌糊塗，眼看不少客人就要餓著肚子沒早餐吃了，但馬里奧總能把我們拉出泥潭。他在咖啡間幹了十四年，練就一身絕技，銜接活計時從不浪費一秒鐘。馬扎爾人笨手笨腳，我又生疏，鮑里斯則愛偷懶，一來是他腿跛，二來他當過侍者，待在咖啡間裡覺得掉價；唯有馬里奧叫人嘆為觀止。看他伸長那雙巨臂橫跨整間咖啡間，一手斟咖啡壺、一手煮雞蛋，眼睛還盯著吐司，嘴裡對馬扎爾人發號施令，空檔裡還能哼上兩句《弄臣》，真是無可挑剔。老闆深知他的價值，給他開了一千法郎的月薪，而我們其餘人只有五百法郎。"
+        },
+        {
+          "en": "The breakfast pandemonium stopped at half past ten. Then we scrubbed the cafeterie tables, swept the floor and polished the brasswork, and, on good mornings, went one at a time to the lavatory for a smoke. This was our slack time—only relatively slack, however, for we had only ten minutes for lunch, and we never got through it uninterrupted. The customers' luncheon hour, between twelve and two, was another period of turmoil like the breakfast hour. Most of our work was fetching meals from the kitchen, which meant constant engueulades from the cooks. By this time the cooks had sweated in front of their furnaces for four or five hours, and their tempers were all warmed up.",
+          "zh": "早餐的混亂在十點半告一段落。接著我們擦洗咖啡間的桌子、掃地、把黃銅器皿擦亮，碰上清閒的早晨，還能輪流溜進廁所抽根菸。這算我們的空檔——當然也只是相對空閒，因為我們吃午飯只有十分鐘，而且從來沒法安安穩穩吃完。中午十二點到兩點是客人的午餐時間，又是一場不亞於早餐的兵荒馬亂。我們大半的工夫都在往廚房跑腿取餐，這意味著免不了挨廚師一頓接一頓的臭罵。到了這會兒，廚師們已經在火爐前揮汗如雨幹了四、五個鐘頭，脾氣早就烤得火冒三丈了。"
+        },
+        {
+          "en": "At two we were suddenly free men. We threw off our aprons and put on our coats, hurried out of doors, and, when we had money, dived into the nearest bistro. It was strange, coming up into the street from those firelit cellars. The air seemed blindingly clear and cold, like arctic summer; and how sweet the petrol did smell, after the stenches of sweat and food! Sometimes we met some of our cooks and waiters in the bistros, and they were friendly and stood us drinks. Indoors we were their slaves, but it is an etiquette in hotel life that between hours everyone is equal, and the engueulades do not count.",
+          "zh": "兩點一到，我們驟然成了自由人。我們甩掉圍裙，穿上外套，匆匆衝出門去，口袋裡有錢的話，就一頭扎進最近的小酒館。從那些火光熊熊的地下室走上大街，感覺十分奇妙。空氣清冽刺目得像北極的夏日；吸慣了汗臭與飯菜味之後，連汽油味聞起來都格外香甜！有時我們在小酒館裡會撞見幾位自家的廚師和侍者，他們態度友善，還會請我們喝酒。進了飯店我們是他們的奴僕，但飯店行裡有條規矩：下班之後人人平等，當班時挨過的痛罵一筆勾銷。"
+        },
+        {
+          "en": "At a quarter to five we went back to the hotel. Till half-past six there were no orders, and we used this time to polish silver, clean out the coffee-urns, and do other odd jobs. Then the grand turmoil of the day started—the dinner hour. I wish I could be Zola for a little while, just to describe that dinner hour. The essence of the situation was that a hundred or two hundred people were demanding individually different meals of five or six courses, and that fifty or sixty people had to cook and serve them and clean up the mess afterwards; anyone with experience of catering will know what that means. And at this time when the work was doubled, the whole staff was tired out, and a number of them were drunk. I could write pages about the scene without giving a true idea of it. The chargings to and fro in the narrow passages, the collisions, the yells, the struggling with crates and trays and blocks of ice, the heat, the darkness, the furious festering quarrels which there was no time to fight out—they pass description. Anyone coming into the basement for the first time would have thought himself in a den of maniacs. It was only later, when I understood the working of a hotel, that I saw order in all this chaos.",
+          "zh": "四點四十五分，我們回到飯店。六點半之前沒有點單，我們就趁這段時間擦銀器、洗刷咖啡壺，再幹些零碎雜活。接著，一整天最盛大的混亂拉開序幕——晚餐時間到了。我真希望自己能借左拉的筆用上一會兒，好把那場晚餐時間描寫出來。事情的本質是這樣的：一兩百位客人各自點了五、六道互不相同的菜色，而五、六十號人得把這些菜燒出來、端上去，事後還得把殘局收拾乾淨；凡是幹過餐飲的人都明白這意味著什麼。偏偏在工作量翻倍的這當口，全體員工早已筋疲力盡，不少人還喝得醉醺醺的。我就是寫上好幾頁，也難以道盡那番景象。在狹窄過道裡來回衝撞、彼此磕碰、高聲怒吼，扛著板條箱、托盤和大塊冰塊苦苦掙扎，酷熱、昏暗，還有那些劍拔弩張卻沒空動手的激烈爭吵——全都難以言傳。初次踏進這座地下室的人，準會以為自己闖進了瘋人院。直到後來摸透了飯店的運作門道，我才在這片混亂中看出秩序來。"
+        },
+        {
+          "en": "At half past eight the work stopped very suddenly. We were not free till nine, but we used to throw ourselves full length on the floor, and lie there resting our legs, too lazy even to go to the ice cupboard for a drink. Sometimes the chef du personnel would come in with bottles of beer, for the hotel stood us an extra beer when we had had a hard day. The food we were given was no more than eatable, but the patron was not mean about drink; he allowed us two litres of wine a day each, knowing that if a plongeur is not given two litres he will steal three. We had the heeltaps of bottles as well, so that we often drank too much—a good thing, for one seemed to work faster when partially drunk.",
+          "zh": "八點半一過，活計戛然而止。我們得到九點才算下班，但大夥兒總會直接四仰八叉躺倒在地上歇腿，懶得連去冷藏庫拿杯喝的都提不起勁。有時人事主管會拎著幾瓶啤酒進來，因為辛苦了一天，飯店會額外犒賞我們一瓶啤酒。飯店給的飯菜頂多勉強能下嚥，但在酒水上老闆倒不吝嗇；他每天配給我們每人兩公升紅酒，因為他心裡清楚，要是不給洗碗工兩公升，他們就會偷喝三公升。我們還能把客人剩的酒底子全收了，因此常常喝過頭——這倒也是好事，微醺的狀態下幹活似乎還快些。"
+        },
+        {
+          "en": "Four days of the week passed like this; of the other two working days, one was better and one worse. After a week of this life I felt in need of a holiday. It was Saturday night, so the people in our bistro were busy getting drunk, and with a free day ahead of me I was ready to join them. We all went to bed, drunk, at two in the morning, meaning to sleep till noon. At half past five I was suddenly awakened. A night-watchman, sent from the hotel, was standing at my bedside. He stripped the clothes back and shook me roughly.",
+          "zh": "一星期裡有四天就這麼過去；其餘兩個工作日，一天好過些，一天更難熬。這樣過了一個禮拜，我覺得自己亟需放個假。那天是星期六晚上，我們常去的小酒館裡人人都在忙著買醉，我想著明天休假，便也樂得加入他們。大夥兒喝得酩酊大醉，凌晨兩點才上床，打算一覺睡到中午。沒想到五點半，我突然被搖醒了。飯店派來的一名守夜人正站在我床邊，一把掀開我的被子，粗暴地晃著我。"
+        },
+        {
+          "en": "'Get up!' he said. 'Tu t'es bien saoulé la gueule, eh? Well, never mind that, the hotel's a man short. You've got to work today.'",
+          "zh": "「起來！」他說，「昨晚灌得不少吧，嗯？別管那些了，飯店少了一個人手。你今天得去上工。」"
+        },
+        {
+          "en": "'Why should I work?' I protested. 'This is my day off.'",
+          "zh": "「憑什麼要我去？」我抗議道，「今天是我公休日。」"
+        },
+        {
+          "en": "'Day off, nothing! The work's got to be done. Get up!'",
+          "zh": "「公休個屁！活兒總得有人幹。起來！」"
+        },
+        {
+          "en": "I got up and went out, feeling as though my back were broken and my skull filled with hot cinders. I did not think that I could possibly do a day's work. And yet, after only an hour in the basement, I found that I was perfectly well. It seemed that in the heat of those cellars, as in a turkish bath, one could sweat out almost any quantity of drink. Plongeurs know this, and count on it. The power of swallowing quarts of wine, and then sweating it out before it can do much damage, is one of the compensations of their life.",
+          "zh": "我爬起來出了門，覺得後背像斷了似的，腦殼裡彷彿塞滿了滾燙的煤渣。我壓根不覺得自己撐得過一整天班。可奇怪的是，在地下室裡才幹了一個鐘頭，我竟然神清氣爽了。那些地下室的暑氣活像土耳其浴，似乎再多的酒都能順著汗毛孔排出去。洗碗工們都深諳此道，也仰仗這一點。能大口灌下好幾夸脫紅酒，又趁它還沒傷身前全數化作汗水逼出來，正是他們這行當裡少有的慰藉之一。"
+        }
+      ]
     },
     {
       "number": 12,
       "roman": "XII",
       "part": "paris",
-      "available": false,
-      "title_en": "The Fourth-Floor Pantry",
-      "title_zh": "四樓配菜間的片刻喘息",
+      "available": true,
+      "title_en": "Behind the Dining-Room Door",
+      "title_zh": "餐廳雙開門的背後",
       "wordCount": 961,
       "readingMinutes": 4,
-      "illustration": null,
-      "vignette": "nib",
-      "paragraphs": []
+      "illustration": {
+        "src": "./illustrations/ch12.jpg",
+        "caption_zh": "四樓配菜間的午後片刻",
+        "caption_en": "A Quiet Lull in the Fourth-Floor Pantry"
+      },
+      "vignette": null,
+      "paragraphs": [
+        {
+          "en": "BY far my best time at the hotel was when I went to help the waiter on the fourth floor. We worked in a small pantry which communicated with the cafeterie by service lifts. It was delightfully cool after the cellars, and the work was chiefly polishing silver and glasses, which is a humane job. Valenti, the waiter, was a decent sort, and treated me almost as an equal when we were alone, though he had to speak roughly when there was anyone else present, for it does not do for a waiter to be friendly with plongeurs. He used sometimes to tip me five francs when he had had a good day. He was a comely youth, aged twenty-four but looking eighteen, and, like most waiters, he carried himself well and knew how to wear his clothes. With his black tail-coat and white tie, fresh face and sleek brown hair, he looked just like an Eton boy; yet he had earned his living since he was twelve, and worked his way up literally from the gutter. Grossing the Italian frontier without a passport, and selling chestnuts from a barrow on the northern boulevards, and being given fifty days' imprisonment in London for working without a permit, and being made love to by a rich old woman in a hotel, who gave him a diamond ring and afterwards accused him of stealing it, were among his experiences. I used to enjoy talking to him, at slack times when we sat smoking down the lift shaft.",
+          "zh": "我在這家飯店過得最舒心的時光，莫過於去四樓幫侍者打下手的那一天。我們在一間小配膳室裡幹活，裡頭有送餐升降機直通咖啡間。剛從地下室上來，這裡涼爽得叫人陶醉，而且活計主要是擦亮銀器和玻璃杯，算得上是份合乎人道的差事。那位叫瓦倫蒂的侍者是個厚道人，只有我們倆在場時，他幾乎把我當平輩看待；不過只要有第三者在，他就得拉下臉來粗聲粗氣地對我說話，因為侍者跟洗碗工稱兄道弟可不成體統。趕上手氣好的日子，他有時還會賞我五法郎小費。他是個眉清目秀的小夥子，年紀二十四歲，看著卻像十八歲，而且跟大多數侍者一樣，舉止挺拔，懂得怎麼穿衣服。一身黑燕尾服配白領結，面龐清俊，棕色頭髮梳得油亮，活脫脫像個伊頓公學的學生；可他從十二歲起就得自食其力，當真是從陰溝裡一步步爬上來的。沒帶護照偷渡義大利邊境、在巴黎北邊的大道上推車賣烤栗子、因為無證打工在倫敦蹲了五十天大牢、在飯店裡被一名闊綽的老婦人追求——對方送了他一枚鑽戒，事後卻誣告他行竊——這些都是他的親身經歷。得空的時候，我們常坐著對升降井抽菸，我挺愛聽他聊天。"
+        },
+        {
+          "en": "My bad day was when I washed up for the dining-room. I had not to wash the plates, which were done in the kitchen, but only the other crockery, silver, knives and glasses; yet, even so, it meant thirteen hours' work, and I used between thirty and forty dishcloths during the day. The antiquated methods used in France double the work of washing up. Plate-racks are unheard-of, and there are no soap-flakes, only the treacly soft soap, which refuses to lather in the hard, Paris water. I worked in a dirty, crowded little den, a pantry and scullery combined, which gave straight on the dining-room. Besides washing up, I had to fetch the waiters' food and serve them at table; most of them were intolerably insolent, and I had to use my fists more than once to get common civility. The person who normally washed up was a woman, and they made her life a misery.",
+          "zh": "我最難熬的日子，是替餐廳洗碗的那一天。盤子歸廚房洗，我不用管，只負責其餘的瓷器、銀器、刀叉和玻璃杯；即便如此，一幹也得十三個小時，一天下來要用掉三、四十條抹布。法國那套老掉牙的洗碗法子讓工作量足足翻了一倍。碗盤瀝水架聞所未聞，也沒有肥皂片，只有黏稠如糖漿的軟肥皂，在巴黎的硬水裡死活搓不出泡沫。我待在一間又髒又擠的小窩裡，集配膳室與洗碗間於一身，推門就直通餐廳。除了洗碗，我還得替侍者們打飯、端菜伺候他們吃飯；這幫人裡大半傲慢得令人髮指，我好幾次不得不揮起拳頭，才換來最起碼的客氣。平常幹這份洗碗活的是個女人，他們把她的日子折騰得苦不堪言。"
+        },
+        {
+          "en": "It was amusing to look round the filthy little scullery and think that only a double door was between us and the dining-room. There sat the customers in all their splendour—spotless table-cloths, bowls of flowers, mirrors and gilt cornices and painted cherubim; and here, just a few feet away, we in our disgusting filth. For it really was disgusting filth. There was no time to sweep the floor till evening, and we slithered about in a compound of soapy water, lettuce-leaves, torn paper and trampled food. A dozen waiters with their coats off, showing their sweaty armpits, sat at the table mixing salads and sticking their thumbs into the cream pots. The room had a dirty, mixed smell of food and sweat. Everywhere in the cupboards, behind the piles of crockery, were squalid stores of food that the waiters had stolen. There were only two sinks, and no washing basin, and it was nothing unusual for a waiter to wash his face in the water in which clean crockery was rinsing. But the customers saw nothing of this. There were a coco-nut mat and a mirror outside the dining-room door, and the waiters used to preen themselves up and go in looking the picture of cleanliness.",
+          "zh": "環顧這間齷齪的小洗碗間，想到我們和餐廳之間竟然只隔著一道雙開門，實在覺得滑稽。門那頭，客人們正置身於一片富麗堂皇之中——一塵不染的桌布、插滿鮮花的花缽、明鏡、鍍金簷飾和彩繪小天使；而門這頭，幾英尺之遙，我們卻浸泡在令人作嘔的汙穢裡。說它令人作嘔，一點也不誇張。不到晚上根本沒空掃地，我們就在肥皂水、生菜葉、碎紙片和踩爛的殘羹剩飯混成的泥漿裡滑來滑去。十幾個侍者脫掉外套，露出汗濕的腋窩，圍坐在桌旁拌沙拉，大拇指直往鮮奶油罐裡伸。屋裡瀰漫著飯菜與汗臭混雜的濁氣。櫥櫃裡到處都是侍者偷藏的邋遢食物，就塞在一摞摞瓷器後面。屋裡只有兩個水槽，連個洗手盆都沒有，侍者直接用涮洗乾淨餐具的水洗臉，根本司空見慣。但客人們對此一無所知。餐廳門外鋪著一塊椰殼纖維地墊，掛著一面鏡子，侍者們出門前總要對鏡整整儀容，走進去時個個看著一塵不染。"
+        },
+        {
+          "en": "It is an instructive sight to see a waiter going into a hotel dining-room. As he passes the door a sudden change comes over him. The set of his shoulders alters; all the dirt and hurry and irritation have dropped off in an instant. He glides over the carpet, with a solemn priest-like air. I remember our assistant maître d'hôtel, a fiery Italian, pausing at the dining-room door to address an apprentice who had broken a bottle of wine. Shaking his fist above his head he yelled (luckily the door was more or less soundproof):",
+          "zh": "瞧著侍者步入飯店餐廳的那一幕，實在發人深省。就在跨過門檻的剎那，他渾身驟然一變。雙肩的姿態改了，一切汙穢、倉促與煩躁瞬間剝落得乾乾淨淨。他滑步走過地毯，神情莊嚴得活像一名神父。我記得我們的副領班——一個脾氣火爆的義大利人——有回在餐廳門口停下腳步，訓斥一個打碎了酒瓶的學徒。他高舉拳頭晃著，扯開嗓子大罵（幸虧那扇門多少還算隔音）："
+        },
+        {
+          "en": "'Tu me fais—Do you call yourself a waiter, you young bastard? You a waiter! You're not fit to scrub floors in the brothel your mother came from. Maquereau!'",
+          "zh": "「你真是氣死我了——你也配叫侍者，你這小雜種？你算哪門子侍者！連去你媽出身的那家妓院擦地板你都不配！拉皮條的！」"
+        },
+        {
+          "en": "Words failing him, he turned to the door; and as he opened it he delivered a final insult in the same manner as Squire Western in Tom Jones.",
+          "zh": "他罵得詞窮，轉身朝門走去；拉開門的一刻，還學著《湯姆・瓊斯》裡的威斯頓鄉紳那副派頭，拋下一句壓軸的粗話。"
+        },
+        {
+          "en": "Then he entered the dining-room and sailed across it dish in hand, graceful as a swan. Ten seconds later he was bowing reverently to a customer. And you could not help thinking, as you saw him bow and smile, with that benign smile of the trained waiter, that the customer was put to shame by having such an aristocrat to serve him.",
+          "zh": "隨即他步入餐廳，托著菜盤翩然滑過大廳，優雅得宛如天鵝。十秒鐘後，他正對著一位客人恭敬地鞠躬致意。望著他躬身微笑，臉上掛著受過嚴格訓練的侍者那副溫厚笑容，你簡直會覺得，讓這樣一位貴族來伺候自己，客人反倒該感到自慚形穢。"
+        },
+        {
+          "en": "This washing up was a thoroughly odious job—not hard, but boring and silly beyond words. It is dreadful to think that some people spend their whole decades at such occupations. The woman whom I replaced was quite sixty years old, and she stood at the sink thirteen hours a day, six days a week, the year round; she was, in addition, horribly bullied by the waiters. She gave out that she had once been an actress—actually, I imagine, a prostitute; most prostitutes end as charwomen. It was strange to see that in spite of her age and her life she still wore a bright blonde wig, and darkened her eyes and painted her face like a girl of twenty. So apparently even a seventy-eight-hour week can leave one with some vitality.",
+          "zh": "這份洗碗差事徹頭徹尾令人厭惡——倒不是繁重，而是枯燥蠢笨得難以言表。想到世上竟有人把幾十年的光陰耗在這種活計上，真教人不寒而慄。我頂班的那位婦人足有六十歲了，一年到頭，每星期六天、每天十三個小時就這麼站在水槽前，此外還受盡侍者們的惡意欺凌。她逢人便說自己從前當過女演員——我猜她實際上是個妓女，大多數妓女老來都淪為打雜女工。奇怪的是，儘管年華老去、境遇如此，她依然戴著一頂亮閃閃的金色假髮，把眼睛描黑，臉上塗脂抹粉，活像個二十歲的姑娘。看來哪怕每週幹上七十八個鐘頭，人身上還是能留存幾分生氣的。"
+        }
+      ]
     },
     {
       "number": 13,
       "roman": "XIII",
       "part": "paris",
-      "available": false,
-      "title_en": "The Hotel Hierarchy",
+      "available": true,
+      "title_en": "The Caste System of the Hotel",
       "title_zh": "大飯店裡的階級秩序",
       "wordCount": 1670,
       "readingMinutes": 8,
       "illustration": null,
-      "vignette": "nib",
-      "paragraphs": []
+      "vignette": "bureau",
+      "paragraphs": [
+        {
+          "en": "ON my third day at the hotel the chef du personnel, who had generally spoken to me in quite a pleasant tone, called me up and said sharply:",
+          "zh": "我在飯店幹活的第三天，平常說話口氣還算和善的人事主管把我叫了過去，嚴厲地說道："
+        },
+        {
+          "en": "'Here, you, shave that moustache off at once! Nom de Dieu, who ever heard of a plongeur with a moustache?'",
+          "zh": "「喂，你，立刻把那撮小鬍子剃掉！天啊，誰聽說過洗碗工還留小鬍子的？」"
+        },
+        {
+          "en": "I began to protest, but he cut me short. 'A plongeur with a moustache —nonsense! Take care I don't see you with it tomorrow.'",
+          "zh": "我剛想爭辯幾句，就被他打斷了。「洗碗工留小鬍子——胡鬧！小心明天別讓我再看見它。」"
+        },
+        {
+          "en": "On the way home I asked Boris what this meant. He shrugged his shoulders. 'You must do what he says, mon ami. No one in the hotel wears a moustache, except the cooks. I should have thought you would have noticed it. Reason? There is no reason. It is the custom.'",
+          "zh": "回家的路上，我問鮑里斯這是什麼意思。他聳了聳肩。「你得照他說的辦，我的朋友。飯店裡除了廚師，誰也不准留鬍子。我還以為你早就注意到了呢。理由？沒有理由，這就是規矩。」"
+        },
+        {
+          "en": "I saw that it was an etiquette, like not wearing a white tie with a dinner-jacket, and shaved off my moustache. Afterwards I found out the explanation of the custom, which is this: waiters in good hotels do not wear moustaches, and to show their superiority they decree that plongeurs shall not wear them either; and the cooks wear their moustaches to show their contempt for the waiters.",
+          "zh": "我這才明白這是一套禮數，就像穿晚禮服夾克時不能打白領結一樣，於是乖乖剃掉了小鬍子。後來我才打聽出這條規矩的由來：高級飯店裡的侍者不留鬍子，為了彰顯自己的優越地位，他們便規定洗碗工同樣不准留；而廚師們則偏要留起鬍子，好向侍者表達他們的輕蔑。"
+        },
+        {
+          "en": "This gives some idea of the elaborate caste system existing in a hotel. Our staff, amounting to about a hundred and ten, had their prestige graded as accurately as that of soldiers, and a cook or waiter was as much above a plongeur as a captain above a private. Highest of all came the manager, who could sack anybody, even the cooks. We never saw the patron, and all we knew of him was that his meals had to be prepared more carefully than that of the customers; all the discipline of the hotel depended on the manager. He was a conscientious man, and always on the lookout for slackness, but we were too clever for him. A system of service bells ran through the hotel, and the whole staff used these for signalling to one another. A long ring and a short ring, followed by two more long rings, meant that the manager was coming, and when we heard it we took care to look busy.",
+          "zh": "從這件事便能略窺一家大飯店裡繁複的階級制度。我們全體員工約莫一百一十人，彼此間的尊卑高低劃分得像軍隊一樣精準；廚師或侍者之於洗碗工，就像上尉之於二等兵。居於最頂端的是經理，他能開除任何人，連廚師也不例外。我們從沒見過老闆本人，只知道給他備的飯菜得比給客人的更用心；整家飯店的紀律全靠經理維繫。他是個一絲不苟的人，總在四處巡視有沒有人偷懶，但我們比他更精明。飯店裡裝有一套貫通各處的服務電鈴，全體員工都用它來互相通風報信。一長一短，再加兩聲長響，就表示經理來了，我們一聽見便立刻裝出忙得不可開交的模樣。"
+        },
+        {
+          "en": "Below the manager came the maître d'hôtel. He did not serve at table, unless to a lord or someone of that kind, but directed the other waiters and helped with the catering. His tips, and his bonus from the champagne companies (it was two francs for each cork he returned to them), came to two hundred francs a day. He was in a position quite apart from the rest of the staff, and took his meals in a private room, with silver on the table and two apprentices in clean white jackets to serve him. A little below the head waiter came the head cook, drawing about five thousand francs a month; he dined in the kitchen, but at a separate table, and one of the apprentice cooks waited on him. Then came the chef du personnel; he drew only fifteen hundred francs a month, but he wore a black coat and did no manual work, and he could sack plongeurs and fine waiters. Then came the other cooks, drawing anything between three thousand and seven hundred and fifty francs a month; then the waiters, making about seventy francs a day in tips, besides a small retaining fee; then the laundresses and sewing women; then the apprentice waiters, who received no tips, but were paid seven hundred and fifty francs a month; then the plongeurs, also at seven hundred and fifty francs; then the chambermaids, at five or six hundred francs a month; and lastly the cafetiers, at five hundred a month. We of the cafeterie were the very dregs of the hotel, despised and tutoied by everyone.",
+          "zh": "經理之下是餐廳領班。除非遇到貴族老爺之類的顯貴，他是不親自端盤子伺候的，平日只負責指揮其他侍者並協助籌辦餐飲。他的小費加上香檳酒商給的回扣（每退回一個軟木塞給兩法郎），加起來每天能進帳兩百法郎。他在員工中地位超然，在獨立包廂裡用餐，桌上擺著銀製餐具，由兩名穿著潔白夾克的學徒侍候。略低於領班的是主廚，月薪約五千法郎；他在廚房裡吃飯，但獨占一張桌子，由一名廚師學徒端菜服侍。再往下是人事主管，月薪雖只有一千五百法郎，卻穿著黑西裝、不用幹體力活，還能開除洗碗工和罰侍者的款。其次是其他廚師，月薪在七百五十到三千法郎之間；接著是侍者，除了微薄的底薪外，每天光靠小費就能賺七十法郎左右；再來是洗衣婦與縫補女工；然後是沒有小費、月薪七百五十法郎的學徒侍者；接著是同樣領七百五十法郎的洗碗工；再往下是月薪五、六百法郎的客房女僕；最後墊底的，則是月薪五百法郎的咖啡工。我們這些待在咖啡間的人，是整家飯店最底層的渣滓，人人都瞧不起我們，開口閉口都拿最輕慢的「你」字呼喝。"
+        },
+        {
+          "en": "There were various others—the office employees, called generally couriers, the storekeeper, the cellarman, some porters and pages, the ice man, the bakers, the night-watchman, the doorkeeper. Different jobs were done by different races. The office employees and the cooks and sewing-women were French, the waiters Italians and Germans (there is hardly such a thing as a French waiter in Paris), the plongeurs of every race in Europe, beside Arabs and Negroes. French was the lingua franca, even the Italians speaking it to one another.",
+          "zh": "此外還有形形色色的人手——統稱為「聯絡員」的辦公室職員、倉管、酒窖管理員、門童與雜役、送冰工、麵包師、守夜人以及看門人。不同的工種由不同國籍的人包辦。辦公室職員、廚師和縫補女工多半是法國人；侍者是義大利人與德國人（巴黎幾乎找不出法國籍的侍者）；洗碗工則囊括了歐洲各國人種，還有阿拉伯人與黑人。法語是大家的共通語，連義大利人彼此交談都講法語。"
+        },
+        {
+          "en": "All the departments had their special perquisites. In all Paris hotels it is the custom to sell the broken bread to bakers for eight sous a pound, and the kitchen scraps to pigkeepers for a trifle, and to divide the proceeds of this among the plongeurs. There was much pilfering, too. The waiters all stole food—in fact, I seldom saw a waiter trouble to eat the rations provided for him by the hotel—and the cooks did it on a larger scale in the kitchen, and we in the cafeterie swilled illicit tea and coffee. The cellarman stole brandy. By a rule of the hotel the waiters were not allowed to keep stores of spirits, but had to go to the cellarman for each drink as it was ordered. As the cellarman poured out the drinks he would set aside perhaps a teaspoonful from each glass, and he amassed quantities in this way. He would sell you the stolen brandy for five sous a swig if he thought he could trust you.",
+          "zh": "每個部門都有各自的油水。巴黎所有飯店的慣例，是把吃剩的碎麵包以每磅八蘇的價錢賣給麵包師，把廚房殘羹賣給養豬戶換點零錢，所得由洗碗工均分。小偷小摸也屢見不鮮。侍者們全都在偷吃食物——事實上，我很少見過哪個侍者肯屈就去吃飯店配給的員工餐——廚師們在廚房裡更是肆無忌憚地大吃大喝，而我們在咖啡間裡也成天偷喝茶和咖啡。酒窖管理員則偷白蘭地。飯店規定侍者不能私自囤放烈酒，每逢客人點酒都得找酒窖管理員現倒。管理員每次倒酒時都會悄悄扣下約莫一茶匙，日積月累便攢出好大一筆私酒。只要他覺得你信得過，花五蘇就能跟他買上一口偷來的白蘭地。"
+        },
+        {
+          "en": "There were thieves among the staff, and if you left money in your coat pockets it was generally taken. The doorkeeper, who paid our wages and searched us for stolen food, was the greatest thief in the hotel. Out of my five hundred francs a month, this man actually managed to cheat me of a hundred and fourteen francs in six weeks. I had asked to be paid daily, so the doorkeeper paid me sixteen francs each evening, and, by not paying for Sundays (for which of course payment was due), pocketed sixty-four francs. Also, I sometimes worked on a Sunday, for which, though I did not know it, I was entitled to an extra twenty-five francs. The doorkeeper never paid me this either, and so made away with another seventy-five francs. I only realized during my last week that I was being cheated, and, as I could prove nothing, only twenty-five francs were refunded. The doorkeeper played similar tricks on any employee who was fool enough to be taken in. He called himself a Greek, but in reality he was an Armenian. After knowing him I saw the force of the proverb 'Trust a snake before a Jew and a Jew before a Greek, but don't trust an Armenian.'",
+          "zh": "員工裡也混著小偷，要是你把錢留在外套口袋裡，多半會不翼而飛。負責發薪水、每天下班還要搜查我們有沒有夾帶食物的看門人，正是整家飯店裡最大的賊。我一個月才五百法郎薪水，這傢伙竟在六個星期裡硬生生坑了我一百一十四法郎。我原先要求按日領薪，於是他每天傍晚給我十六法郎，卻把星期天扣掉不給（星期天原本就該照算工錢的），就這樣私吞了六十四法郎。此外，我偶爾星期天也得加班，按規定本該多拿二十五法郎，當時我並不知情，看門人也從沒給過，又撈走了七十五法郎。直到最後一星期我才發覺受騙，卻拿不出憑據，最後只追回二十五法郎。凡是蠢到容易上當的員工，看門人都用同樣的伎倆坑蒙拐騙。他自稱是希臘人，其實是個亞美尼亞人。認識他以後，我才真正體會到那句俗諺的份量：「寧可信毒蛇也不信猶太人，寧可信猶太人也不信希臘人，但千萬別信亞美尼亞人。」"
+        },
+        {
+          "en": "There were queer characters among the waiters. One was a gentleman—a youth who had been educated at a university, and had had a well-paid job in a business office. He had caught a venereal disease, lost his job, drifted, and now considered himself lucky to be a waiter. Many of the waiters had slipped into France without passports, and one or two of them were spies—it is a common profession for a spy to adopt. One day there was a fearful row in the waiters' dining-room between Morandi, a dangerous-looking man with eyes set too far apart, and another Italian. It appeared that Morandi had taken the other man's mistress. The other man, a weakling and obviously frightened of Morandi, was threatening vaguely.",
+          "zh": "侍者裡頭不乏奇人異士。其中有個出身體面的年輕人，念過大學，從前在商行裡有份高薪差事。後來染了花柳病、丟了飯碗，一路流落至此，如今倒覺得能當上侍者已屬萬幸。許多侍者都是沒帶護照偷渡進法國的，裡頭還藏著一兩個間諜——侍者原本就是間諜最愛掩人耳目的行當。有一天，侍者餐廳裡爆發了一場可怕的爭執，一方是莫蘭迪——一個兩眼分得太開、模樣透著兇相的傢伙——另一方則是個義大利人。原來莫蘭迪搶了對方的情婦。那義大利人顯然是個軟腳蝦，怕莫蘭迪怕得要命，只敢含糊其辭地威脅幾句。"
+        },
+        {
+          "en": "Morandi jeered at him. 'Well, what are you going to do about it? I've slept with your girl, slept with her three times. It was fine. What can you do, eh?'",
+          "zh": "莫蘭迪嗤笑著挑釁他。「好啊，那你打算怎麼辦？我睡了你的女人，整整睡了三次，滋味好極了。你能拿我怎麼樣，嗯？」"
+        },
+        {
+          "en": "'I can denounce you to the secret police. You are an Italian spy.'",
+          "zh": "「我可以向秘密警察舉報你！你是個義大利間諜！」"
+        },
+        {
+          "en": "Morandi did not deny it. He simply produced a razor from his tail pocket and made two swift strokes in the air, as though slashing a man's cheeks open. Whereat the other waiter took it back.",
+          "zh": "莫蘭迪連否認都懶得否認。他只是從燕尾服後袋裡摸出一把剃刀，在空中俐落地虛劃了兩下，彷彿要把人的臉頰割開一般。那名侍者當場嚇得收回了剛才的話。"
+        },
+        {
+          "en": "The queerest type I ever saw in the hotel was an 'extra'. He had been engaged at twenty-five francs for the day to replace the Magyar, who was ill. He was a Serbian, a thick-set nimble fellow of about twenty-five, speaking six languages, including English. He seemed to know all about hotel work, and up till midday he worked like a slave. Then, as soon as it had struck twelve, he turned sulky, shirked his work, stole wine, and finally crowned all by loafing about openly with a pipe in his mouth. Smoking, of course, was forbidden under severe penalties. The manager himself heard of it and came down to interview the Serbian, fuming with rage.",
+          "zh": "我在飯店裡見過最古怪的人物，是一名臨時工。那天匈牙利人生病，飯店花二十五法郎請他來代班一天。他是個塞爾維亞人，約莫二十五歲，身材敦實俐落，會講六國語言，包括英語。他對飯店的活計顯然駕輕就熟，中午前幹得像頭任勞任怨的苦力。然而鐘聲剛敲過十二點，他立刻拉下臉來，偷懶磨洋工、偷喝酒，最後乾脆大搖大擺叼著菸斗四處晃蕩。飯店裡當然嚴禁抽菸，違者重罰。經理聽聞此事，氣沖沖地親自下樓來找這位塞爾維亞人算帳。"
+        },
+        {
+          "en": "'What the devil do you mean by smoking here?' he cried.",
+          "zh": "「你他媽的居然敢在這裡抽菸，是什麼意思？」經理怒吼道。"
+        },
+        {
+          "en": "'What the devil do you mean by having a face like that?' answered the Serbian, calmly.",
+          "zh": "「那你他媽的長著這麼一張臉，又是什麼意思？」塞爾維亞人慢條斯理地頂了回去。"
+        },
+        {
+          "en": "I cannot convey the blasphemy of such a remark. The head cook, if a plongeur had spoken to him like that, would have thrown a saucepan of hot soup in his face. The manager said instantly, 'You're sacked!' and at two o'clock the Serbian was given his twenty-five francs and duly sacked. Before he went out Boris asked him in Russian what game he was playing. He said the Serbian answered:",
+          "zh": "我簡直無法形容這句話在飯店裡有多麼大逆不道。要是有洗碗工敢這樣對主廚說話，主廚肯定會把一整鍋滾燙的湯直接潑到他臉上。經理當場喝道：「你被開除了！」到了兩點鐘，這名塞爾維亞人領了二十五法郎，如願以償地捲鋪蓋走人。臨出門前，鮑里斯用俄語問他到底在耍什麼花招。據鮑里斯轉述，塞爾維亞人是這麼答的："
+        },
+        {
+          "en": "'Look here, mon vieux, they've got to pay me a day's wages if I work up to midday, haven't they? That's the law. And where's the sense of working after I get my wages? So I'll tell you what I do. I go to a hotel and get a job as an extra, and up to midday I work hard. Then, the moment it's struck twelve, I start raising such hell that they've no choice but to sack me. Neat, eh? Most days I'm sacked by half past twelve; today it was two o'clock; but I don't care, I've saved four hours' work. The only trouble is, one can't do it at the same hotel twice.'",
+          "zh": "「聽著，老兄，只要我幹到中午十二點，他們就得付我一整天的工錢，對不對？法律就是這麼規定的。既然工錢到手了，下午還賣命幹活有什麼意義？所以我告訴你我是怎麼幹的：我到一家飯店應徵臨時工，中午前拼命幹活；鐘一敲十二點，我就開始大鬧特鬧，鬧到他們非開除我不可。高明吧？平常大多十二點半就被炒了，今天拖到兩點；不過無所謂，我白白省下四個鐘頭的工。唯一的麻煩，就是同一家飯店不能耍第二次。」"
+        },
+        {
+          "en": "It appeared that he had played this game at half the hotels and restaurants in Paris. It is probably quite an easy game to play during the summer, though the hotels protect themselves against it as well as they can by means of a black list.",
+          "zh": "看來巴黎半數以上的飯店和餐廳都吃過他的虧。夏天時這套把戲大概還挺容易得手，儘管各大飯店都會互相傳閱黑名單，盡可能防著這類人物。"
+        }
+      ]
     },
     {
       "number": 14,
       "roman": "XIV",
       "part": "paris",
-      "available": false,
-      "title_en": "Behind the Luxury",
-      "title_zh": "奢華餐廳的幕後真相",
+      "available": true,
+      "title_en": "The Secret Vein of Dirt",
+      "title_zh": "光鮮背後的污穢與自尊",
       "wordCount": 2692,
       "readingMinutes": 12,
-      "illustration": null,
-      "vignette": "nib",
-      "paragraphs": []
+      "illustration": {
+        "src": "./illustrations/ch14.jpg",
+        "caption_zh": "一門之隔：水晶吊燈與蒸氣走廊",
+        "caption_en": "Two Worlds Divided by Swinging Doors"
+      },
+      "vignette": null,
+      "paragraphs": [
+        {
+          "en": "IN a few days I had grasped the main principles on which the hotel was run. The thing that would astonish anyone coming for the first time into the service quarters of a hotel would be the fearful noise and disorder during the rush hours. It is something so different from the steady work in a shop or a factory that it looks at first sight like mere bad management. But it is really quite unavoidable, and for this reason. Hotel work is not particularly hard, but by its nature it comes in rushes and cannot be economized. You cannot, for instance, grill a steak two hours before it is wanted; you have to wait till the last moment, by which time a mass of other work has accumulated, and then do it all together, in frantic haste. The result is that at mealtimes everyone is doing two men's work, which is impossible without noise and quarrelling. Indeed the quarrels are a necessary part of the process, for the pace would never be kept up if everyone did not accuse everyone else of idling. It was for this reason that during the rush hours the whole staff raged and cursed like demons. At those times there was scarcely a verb in the hotel except foutre. A girl in the bakery, aged sixteen, used oaths that would have defeated a cabman. (Did not Hamlet say 'cursing like a scullion'? No doubt Shakespeare had watched scullions at work.) But we are not losing our heads and wasting time; we were just stimulating one another for the effort of packing four hours' work into two hours.",
+          "zh": "沒過幾天，我便摸清了這家飯店運作的基本門道。任何人頭一回踏進飯店的後場工作區，最震驚的恐怕莫過於尖峰時段那種駭人的喧囂與混亂。這與商店或工廠裡平穩有序的節奏截然不同，乍看之下簡直像是管理不善。但這其實完全無可避免，道理很簡單：飯店的工作本身並不算特別繁重，但按其性質，工作總是一陣一陣湧來，沒法事先省下力氣。比方說，你不能提前兩個小時就把牛排煎好；你必須等到最後一刻，而那時早已堆積了一大堆別的活兒，於是只好手忙腳亂地一併趕出來。結果到了用餐時間，每個人都得幹兩個人的活，不吵不鬧、不互相叫罵根本辦不到。事實上，爭吵本身就是流程中不可或缺的一環，因為要是大家不互相指責偷懶，這股衝勁根本維持不下去。正因如此，每逢尖峰時段，全體員工都像群魔亂舞般咆哮咒罵。在那些時刻，飯店裡除了「他媽的」之外幾乎聽不見別的動詞。麵包房裡一個年僅十六歲的女孩，罵起髒話來連馬車夫都要甘拜下風。哈姆雷特不也曾說過「像洗碗工一樣破口大罵」嗎？莎士比亞想必親眼見過洗碗工幹活的模樣。不過，我們並非失去理智、白白浪費時間；我們只是在互相打氣，好咬緊牙關把四小時的活兒硬塞進兩小時裡幹完。"
+        },
+        {
+          "en": "What keeps a hotel going is the fact that the employees take a genuine pride in their work, beastly and silly though it is. If a man idles, the others soon find him out, and conspire against him to get him sacked. Cooks, waiters and plongeurs differ greatly in outlook, but they are all alike in being proud of their efficiency.",
+          "zh": "支撐一家飯店運轉下去的，是員工們對自身工作懷有一種真誠的自豪感，哪怕這工作既卑賤又愚蠢。如果有人偷懶，其他人很快就會察覺，並聯手設法把他趕走。廚師、侍者和洗碗工的眼界大不相同，但他們都同樣以自己的效率為榮。"
+        },
+        {
+          "en": "Undoubtedly the most workmanlike class, and the least servile, are the cooks. They do not earn quite so much as waiters, but their prestige is higher and their employment steadier. The cook does not look upon himself as a servant, but as a skilled workman; he is generally called 'un ouvrier' which a waiter never is. He knows his power—knows that he alone makes or mars a restaurant, and that if he is five minutes late everything is out of gear. He despises the whole non-cooking staff, and makes it a point of honour to insult everyone below the head waiter. And he takes a genuine artistic pride in his work, which demands very great skill. It is not the cooking that is so difficult, but the doing everything to time. Between breakfast and luncheon the head cook at the Hôtel X would receive orders for several hundred dishes, all to be served at different times; he cooked few of them himself, but he gave instructions about all of them and inspected them before they were sent up. His memory was wonderful. The vouchers were pinned on a board, but the head cook seldom looked at them; everything was stored in his mind, and exactly to the minute, as each dish fell due, he would call out, 'Faites marcher une côtelette de veau' (or whatever it was) unfailingly. He was an insufferable bully, but he was also an artist. It is for their punctuality, and not for any superiority in technique, that men cooks are preferred to women.",
+          "zh": "最有工匠精神、也最少奴性的，無疑是廚師。他們賺得不如侍者多，但地位更高，飯碗也更穩當。廚師不把自己當成僕役，而是視為技術工人；人們通常稱廚師為「工匠」，卻絕不會這麼稱呼侍者。他清楚自己的權威——知道一家餐廳的成敗全繫於他一人之手，只要他遲到五分鐘，整套機器就會陷入癱瘓。他鄙視所有不掌勺的員工，並把羞辱領班以下的所有人當成維護尊嚴的本分。同時，他對自己的手藝懷有真正的藝術家式的自豪，這份工作也的確需要高超的技藝。難的其實不是烹調本身，而是分秒不差地掌控火候與時間。從早餐到午餐之間，X 大飯店的主廚會接到好幾百道菜的點單，每道菜的上菜時間各不相同；他自己動手做的沒幾道，但每一道都由他發號施令，出菜前也都要經他檢視。他的記憶力驚人。點菜單都釘在木板上，但主廚幾乎不看一眼；所有單子全存在他腦子裡，每當某道菜到了該下鍋的鐘點，他總會分秒不差地喊一聲：「走一道小牛排！」——或是別的什麼菜——從不出錯。他是個令人無法忍受的惡霸，但同時也是一位藝術家。人們之所以偏愛男廚師而非女廚師，看重的正是他們的準時，而非廚藝高下。"
+        },
+        {
+          "en": "The waiter's outlook is quite different. He too is proud in a way of his skill, but his skill is chiefly in being servile. His work gives him the mentality, not of a workman, but of a snob. He lives perpetually in sight of rich people, stands at their tables, listens to their conversation, sucks up to them with smiles and discreet little jokes. He has the pleasure of spending money by proxy. Moreover, there is always the chance that he may become rich himself, for, though most waiters die poor, they have long runs of luck occasionally. At some cafés on the Grand Boulevard there is so much money to be made that the waiters actually pay the patron for their employment. The result is that between constantly seeing money, and hoping to get it, the waiter comes to identify himself to some extent with his employers. He will take pains to serve a meal in style, because he feels that he is participating in the meal himself.",
+          "zh": "侍者的心態則截然不同。他在某種程度上也為自己的本事感到自豪，但他的本事主要在於伺候人的奴性。他的工作賦予他的不是工匠的心智，而是勢利眼的心態。他終日活在富人的視線裡，侍立在他們桌旁，傾聽他們的談話，用微笑和得體的小笑話討好他們。他享受著替人花錢的間接快感。況且，他自己也總有機會發財，因為儘管大多數侍者終老時仍一貧如洗，但偶爾也能走上一段好運。在大林蔭大道的某些咖啡館裡，油水豐厚到侍者甚至得倒貼錢給老闆才能換得一份差事。結果，在日復一日見識金錢、又期盼得到金錢的過程中，侍者在某種程度上開始認同起自己的雇主與貴客。他會煞費苦心地把一頓飯伺候得體面風光，因為他覺得自己也參與了這場盛宴。"
+        },
+        {
+          "en": "I remember Valenti telling me of some banquet at Nice at which he had once served, and of how it cost two hundred thousand francs and was talked of for months afterwards. 'It was splendid, mon p'tit, mais magnifique! Jesus Christ! The champagne, the silver, the orchids—I have never seen anything like them, and I have seen some things. Ah, it was glorious!'",
+          "zh": "我記得瓦倫蒂曾跟我講起他從前在尼斯伺候過的一場宴會，說那場宴會花了二十萬法郎，事後人們津津樂道了好幾個月。「那真是氣派極了，小老弟，簡直華麗非凡！我的天哪！那香檳、那銀器、那蘭花——我這輩子見過的世面也不少了，卻從沒見過那樣的排場。啊，真是輝煌啊！」"
+        },
+        {
+          "en": "'But,' I said, 'you were only there to wait?'",
+          "zh": "「可是，」我說，「你去那裡只是當侍者伺候人呀？」"
+        },
+        {
+          "en": "'Oh, of course. But still, it was splendid.'",
+          "zh": "「哦，那當然。可它還是氣派極了。」"
+        },
+        {
+          "en": "The moral is, never be sorry for a waiter. Sometimes when you sit in a restaurant, still stuffing yourself half an hour after closing time, you feel that the tired waiter at your side must surely be despising you. But he is not. He is not thinking as he looks at you, 'What an overfed lout'; he is thinking, 'One day, when I have saved enough money, I shall be able to imitate that man.' He is ministering to a kind of pleasure he thoroughly understands and admires. And that is why waiters are seldom Socialists, have no effective trade union, and will work twelve hours a day—they work fifteen hours, seven days a week, in many cafés. They are snobs, and they find the servile nature of their work rather congenial.",
+          "zh": "這件事的教訓就是：千萬別同情侍者。有時候，你在餐廳裡過了打烊時間半小時還在埋頭大嚼，心裡難免覺得身旁疲憊的侍者一定正鄙視著你。但他並沒有。他看著你時心裡想的不是「好個吃撐了的蠢貨」，而是「有朝一日，等我攢夠了錢，也能像這位老爺一樣派頭十足。」他所侍奉的，正是一種他深諳其味、由衷欽羨的享樂。這就是為什麼侍者很少成為社會主義者，沒有像樣的工會，而且甘願每天工作十二小時——在許多咖啡館裡，他們甚至一週七天、每天幹上十五個小時。他們是勢利眼，反而覺得工作裡那股卑躬屈膝的性質挺合自己胃口。"
+        },
+        {
+          "en": "The plongeurs, again, have a different outlook. Theirs is a job which offers no prospects, is intensely exhausting, and at the same time has not a trace of skill or interest; the sort of job that would always be done by women if women were strong enough. All that is required of them is to be constantly on the run, and to put up with long hours and a stuffy atmosphere. They have no way of escaping from this life, for they cannot save a penny from their wages, and working from sixty to a hundred hours a week leaves them no time to train for anything else. The best they can hope for is to find a slightly softer job as night-watchman or lavatory attendant.",
+          "zh": "至於洗碗工，心態又自不同。他們幹的這份活兒毫無前途，累得要命，同時又沒有半點技術含量或樂趣可言；要不是女人體力吃不消，這種活原本全都會交給女人去幹。對他們唯一的要求，就是不停地奔走忙碌，忍受漫長的工時與悶熱的空氣。他們根本無從逃離這種生活，因為那點工資一分錢也攢不下，而每週六十到一百小時的工作，更讓他們沒有時間去學別的謀生技能。他們所能指望的最好出路，頂多是找份稍微輕鬆點的差事，去當守夜人或廁所管理員。"
+        },
+        {
+          "en": "And yet the plongeurs, low as they are, also have a kind of pride. It is the pride of the drudge—the man who is equal to no matter what quantity of work. At that level, the mere power to go on working like an ox is about the only virtue attainable. Débrouillard is what every plongeur wants to be called. A débrouillard is a man who, even when he is told to do the impossible, will se débrouiller—get it done somehow. One of the kitchen plongeurs at the Hôtel X, a German, was well known as a débrouillard. One night an English lord came to the hotel, and the waiters were in despair, for the lord had asked for peaches, and there were none in stock; it was late at night, and the shops would be shut. 'Leave it to me,' said the German. He went out, and in ten minutes he was back with four peaches. He had gone into a neighbouring restaurant and stolen them. That is what is meant by a débrouillard. The English lord paid for the peaches at twenty francs each.",
+          "zh": "然而，洗碗工即便地位如此低微，也自有其一套尊嚴。那是苦力的尊嚴——無論壓來多少活兒都能扛下來的硬漢氣魄。到了那個層級，像牛馬一樣永無止境地幹活的能力，幾乎是唯一觸手可及的美德。「能耐人」是每個洗碗工都渴望贏得的稱號。所謂能耐人，就是哪怕被派去辦不可能的差事，也能想方設法把事情擺平的人。X 大飯店廚房裡有個德國籍洗碗工，就是出了名的能耐人。有天晚上，一位英國貴族來到飯店，要吃桃子，侍者們急得團團轉，因為庫存裡早就沒貨了，夜又深了，外頭的商店全關了門。「交給我吧，」那德國人說。他出了門，十分鐘後便帶著四顆桃子回來了。他溜進隔壁一家餐廳把它們偷了出來。這就是所謂的「能耐人」。那位英國貴族為這四顆桃子付了每顆二十法郎的高價。"
+        },
+        {
+          "en": "Mario, who was in charge of the cafeterie, had the typical drudge mentality. All he thought of was getting through the 'boulot', and he defied you to give him too much of it. Fourteen years underground had left him with about as much natural laziness as a piston rod. 'Faut être dur,' he used to say when anyone complained. You will often hear plongeurs boast, 'Je suis dur'—as though they were soldiers, not male charwomen.",
+          "zh": "掌管茶水間的馬里奧，就懷著典型的苦力心態。他腦子裡想的只有把「活兒」幹完，彷彿在向你叫陣，看你能不能給他派來多到幹不完的差事。十四年的地下室生涯，已經把他身上殘存的天然惰性磨得像活塞連桿一樣一乾二淨。「做人得硬氣，」每當有人抱怨時，他總是這麼說。你常常會聽見洗碗工誇口「我這人硬氣得很」——說得彷彿他們是沙場老兵，而不是打雜的男傭似的。"
+        },
+        {
+          "en": "Thus everyone in the hotel had his sense of honour, and when the press of work came we were all ready for a grand concerted effort to get through it. The constant war between the different departments also made for efficiency, for everyone clung to his own privileges and tried to stop the others idling and pilfering.",
+          "zh": "就這樣，飯店裡人人都有自己的榮譽感，一旦工作潮水般湧來，大家便齊心協力，準備打一場漂亮的硬仗。各部門之間沒完沒了的明爭暗鬥也有助於提高效率，因為每個人都緊緊守著自己的地盤與特權，處處盯著別人不准偷懶或順手牽羊。"
+        },
+        {
+          "en": "This is the good side of hotel work. In a hotel a huge and complicated machine is kept running by an inadequate staff, because every man has a well-defined job and does it scrupulously. But there is a weak point, and it is this—that the job the staff are doing is not necessarily what the customer pays for. The customer pays, as he sees it, for good service; the employee is paid, as he sees it, for the boulot—meaning, as a rule, an imitation of good service. The result is that, though hotels are miracles of punctuality, they are worse than the worst private houses in the things that matter.",
+          "zh": "這是飯店工作好的一面。在飯店裡，一座龐大複雜的機器得以靠著捉襟見肘的人手持續運轉，正是因為每個人都有明確的分工，並且一絲不苟地執行。然而，這套體系有一個致命的弱點——員工們正在幹的活，未必就是客人花錢想買的東西。在客人眼裡，他花錢買的是優質服務；在員工眼裡，他拿薪水幹的是「活兒」——通常意味著把優質服務的表面功夫做足。結果便是，雖然飯店在準時方面堪稱奇蹟，但在真正要緊的事情上，卻比最糟糕的尋常人家還要不堪。"
+        },
+        {
+          "en": "Take cleanliness, for example. The dirt in the Hôtel X, as soon as one penetrated into the service quarters, was revolting. Our cafeterie had year-old filth in all the dark corners, and the bread-bin was infested with cockroaches. Once I suggested killing these beasts to Mario. 'Why kill the poor animals?' he said reproachfully. The others laughed when I wanted to wash my hands before touching the butter. Yet we were clean where we recognized cleanliness as part of the boulot. We scrubbed the tables and polished the brasswork regularly, because we had orders to do that; but we had no orders to be genuinely clean, and in any case we had no time for it. We were simply carrying out our duties; and as our first duty was punctuality, we saved time by being dirty.",
+          "zh": "就拿清潔衛生來說吧。只要一腳踏進 X 大飯店的後場工作區，裡頭的髒亂便令人作嘔。我們茶水間所有陰暗的角落裡都積著陳年污垢，麵包箱裡爬滿了蟑螂。有一次我向馬里奧提議把這些害蟲消滅掉。「幹嘛殺死這些可憐的小動物？」他責備地說。我想在碰奶油前先洗洗手，旁人全都笑了起來。話說回來，凡是我們認定屬於「活兒」一部分的清潔工作，我們倒也做得一絲不苟。我們定期刷洗桌子、擦亮黃銅器皿，因為上頭下了命令要這麼做；但沒人命令我們講究真正的乾淨，況且我們也根本沒時間。我們只是在履行職責；既然首要職責是準時，我們便只好靠不講衛生來省時間。"
+        },
+        {
+          "en": "In the kitchen the dirt was worse. It is not a figure of speech, it is a mere statement of fact to say that a French cook will spit in the soup— that is, if he is not going to drink it himself. He is an artist, but his art is not cleanliness. To a certain extent he is even dirty because he is an artist, for food, to look smart, needs dirty treatment. When a steak, for instance, is brought up for the head cook's inspection, he does not handle it with a fork. He picks it up in his fingers and slaps it down, runs his thumb round the dish and licks it to taste the gravy, runs it round and licks again, then steps back and contemplates the piece of meat like an artist judging a picture, then presses it lovingly into place with his fat, pink fingers, every one of which he has licked a hundred times that morning. When he is satisfied, he takes a cloth and wipes his fingerprints from the dish, and hands it to the waiter. And the waiter, of course, dips his fingers into the gravy—his nasty, greasy fingers which he is for ever running through his brilliantined hair. Whenever one pays more than, say, ten francs for a dish of meat in Paris, one may be certain that it has been fingered in this manner. In very cheap restaurants it is different; there, the same trouble is not taken over the food, and it is just forked out of the pan and flung on to a plate, without handling. Roughly speaking, the more one pays for food, the more sweat and spittle one is obliged to eat with it.",
+          "zh": "廚房裡的污穢更甚一籌。說法國廚師會往湯裡吐口水，這絕非誇張的修辭，而是不折不扣的事實——當然，前提是他自己不打算喝那碗湯。他是藝術家，但他的藝術與清潔無關。在某種程度上，他之所以骯髒，恰恰因為他是藝術家，因為食物要擺得體面誘人，就少不了髒手的伺候。比方說，當一塊牛排端到主廚面前接受檢視時，他可不會用叉子去撥弄。他直接伸出手指把肉捏起來往盤子裡一拍，用大拇指沿著盤邊抹一圈，放進嘴裡舔一舔嚐嚐肉汁，再抹一圈、再舔一口，接著退後一步，像畫家端詳畫作似的審視那塊肉，然後用他那幾根胖乎乎、粉紅色的手指——整個上午每根手指都已經舔過上百遍了——深情地把肉按到妥貼的位置。滿意之後，他扯過一塊抹布擦掉盤邊的指印，交給侍者。而侍者自然也會把手指探進肉汁裡——那雙油膩噁心、整天往抹了髮油的頭髮裡抓來抓去的手指。在巴黎，只要你花超過十法郎點一道肉菜，大可確信它肯定被人這樣摸過。在極廉價的小館子裡倒不一樣；那裡沒工夫對食物如此精雕細琢，只是直接用叉子從平底鍋裡叉出來往盤子裡一甩，根本不經手。粗略來說，你在食物上花的錢越多，被迫吞下肚的汗水與口水也就越多。"
+        },
+        {
+          "en": "Dirtiness is inherent in hotels and restaurants, because sound food is sacrificed to punctuality and smartness. The hotel employee is too busy getting food ready to remember that it is meant to be eaten. A meal is simply 'une commande' to him, just as a man dying of cancer is simply 'a case' to the doctor. A customer orders, for example, a piece of toast. Somebody, pressed with work in a cellar deep underground, has to prepare it. How can he stop and say to himself, 'This toast is to be eaten—I must make it eatable'? All he knows is that it must look right and must be ready in three minutes. Some large drops of sweat fall from his forehead on to the toast. Why should he worry? Presently the toast falls among the filthy sawdust on the floor. Why trouble to make a new piece? It is much quicker to wipe the sawdust off. On the way upstairs the toast falls again, butter side down. Another wipe is all it needs. And so with everything. The only food at the Hôtel X which was ever prepared cleanly was the staff's, and the patron's. The maxim, repeated by everyone, was: 'Look out for the patron, and as for the clients, s'en f—pas mal!' Everywhere in the service quarters dirt festered—a secret vein of dirt, running through the great garish hotel like the intestines through a man's body.",
+          "zh": "骯髒是飯店和餐廳與生俱來的毛病，因為食物本身的妥當與衛生，總是被犧牲來換取準時與體面。飯店的員工忙著把食物備妥，根本無暇記起那是給人吃的。對他來說，一頓飯不過是「一張點單」，就像垂死的癌症病人對醫生來說不過是「一樁病例」。舉例來說，客人點了一片烤吐司。深處地下室、忙得不可開交的某個人必須把它做出來。他哪有工夫停下來暗忖：「這片吐司是要進人肚子的，我得把它做得能吃才行」？他只知道它必須看起來像樣，而且三分鐘內就得端出去。幾大滴汗珠從他額頭滾落到吐司上。他幹嘛操這份心？轉眼間吐司掉進了地板上污穢的木屑裡。何必費事重烤一片呢？把木屑擦掉快得多。端上樓的途中，吐司又掉了一次，抹了奶油的那一面朝下。再擦一下就完事了。樣樣東西皆是如此。在 X 大飯店裡，唯一稱得上乾淨製作的食物，只有員工餐和老闆的飯菜。人人都掛在嘴邊的格言是：「老闆的菜得留神，至於客人的嘛，管他娘的！」後場工作區裡處處滋生著污垢——一條隱秘的污穢脈絡，宛如人體內的腸道一般，貫穿在這座富麗堂皇的大飯店之中。"
+        },
+        {
+          "en": "Apart from the dirt, the patron swindled the customers wholeheartedly. For the most part the materials of the food were very bad, though the cooks knew how to serve it up in style. The meat was at best ordinary, and as to the vegetables, no good housekeeper would have looked at them in the market. The cream, by a standing order, was diluted with milk. The tea and coffee were of inferior sorts, and the jam was synthetic stuff out of vast, unlabelled tins. All the cheaper wines, according to Boris, were corked vin ordinaire. There was a rule that employees must pay for anything they spoiled, and in consequence damaged things were seldom thrown away. Once the waiter on the third floor dropped a roast chicken down the shaft of our service lift, where it fell into a litter of broken bread, torn paper and so forth at the bottom. We simply wiped it with a cloth and sent it up again. Upstairs there were dirty tales of once-used sheets not being washed, but simply damped, ironed and put back on the beds. The patron was as mean to us as to the customers. Throughout the vast hotel there was not, for instance, such a thing as a brush and pan; one had to manage with a broom and a piece of cardboard. And the staff lavatory was worthy of Central Asia, and there was no place to wash one's hands, except the sinks used for washing crockery.",
+          "zh": "除了骯髒之外，老闆還肆無忌憚地坑騙客人。大部分食材的品質都很低劣，只不過廚師們懂得如何把它們裝點得氣派體面。肉類充其量只是尋常貨色，至於蔬菜，換作任何一位稱職的主婦，在菜市場裡連看都不會多看一眼。按照常年不變的規定，鮮奶油一律要摻牛奶稀釋。茶葉和咖啡全是劣質貨，果醬則是從沒有標籤的大鐵罐裡挖出來的人造製品。據鮑里斯說，所有較便宜的酒全都是帶著軟木塞霉味的劣質餐酒。飯店裡還有一條規定：員工弄壞什麼就得自己賠錢，結果摔壞的東西很少被扔掉。有一次，三樓的侍者不小心把一隻烤雞掉進了我們配膳電梯的井道裡，正好摔在底部的碎麵包、廢紙團等垃圾堆上。我們不過拿布把它擦了擦，便又送了上去。樓上還流傳著不少齷齪的傳聞，說用過一次的床單根本不洗，只是噴點水燙平了再鋪回床上。老闆對待我們和對待客人一樣吝嗇刻薄。好比說，偌大一座飯店裡居然連一把簸箕和掃帚的成套工具都沒有，大家只能拿把掃帚配一塊硬紙板湊合。員工廁所簡直堪比中亞的茅坑，而且全飯店上下除了洗碗盤的水槽之外，根本沒有給員工洗手的地方。"
+        },
+        {
+          "en": "In spite of all this the Hôtel X was one of the dozen most expensive hotels in Paris, and the customers paid startling prices. The ordinary charge for a night's lodging, not including breakfast, was two hundred francs. All wine and tobacco were sold at exactly double shop prices, though of course the patron bought at the wholesale price. If a customer had a title, or was reputed to be a millionaire, all his charges went up automatically. One morning on the fourth floor an American who was on diet wanted only salt and hot water for his breakfast. Valenti was furious. 'Jesus Christ!' he said, 'what about my ten per cent? Ten per cent of salt and water!' And he charged twenty-five francs for the breakfast. The customer paid without a murmur.",
+          "zh": "儘管如此，X 大飯店仍是巴黎最昂貴的十幾家飯店之一，客人付出的價碼高得驚人。不含早餐的普通住宿費每晚就要兩百法郎。所有的酒水和菸草一律按市價的整整兩倍出售，而老闆當然是以批發價進貨的。要是客人帶有貴族頭銜，或者傳聞是個百萬富翁，他名下的一切收費都會自動水漲船高。有天早上，四樓一位正在節食的美國客人早餐只要了鹽和熱水。瓦倫蒂氣急敗壞。「我的天哪！」他說，「那我那一成服務費怎麼辦？鹽和開水的一成！」於是他為這頓早餐開了二十五法郎的帳單。那位客人二話不說就付了錢。"
+        },
+        {
+          "en": "According to Boris, the same kind of thing went on in all Paris hotels, or at least in all the big, expensive ones. But I imagine that the customers at the Hôtel X were especially easy to swindle, for they were mostly Americans, with a sprinkling of English—no French—and seemed to know nothing whatever about good food. They would stuff themselves with disgusting American 'cereals', and eat marmalade at tea, and drink vermouth after dinner, and order a poulet à la reine at a hundred francs and then souse it in Worcester sauce. One customer, from Pittsburg, dined every night in his bedroom on grape-nuts, scrambled eggs and cocoa. Perhaps it hardly matters whether such people are swindled or not.",
+          "zh": "據鮑里斯說，巴黎所有飯店——至少所有大型的高級飯店——裡頭上演的都是同一套把戲。不過我想，X 大飯店的客人大概特別好騙，因為他們大多是美國人，夾雜著少數英國人，一個法國人也沒有，看來對美食根本一竅不通。他們會往肚子裡猛塞噁心的美國「穀物麥片」，喝下午茶時配橘子果醬，晚飯後喝苦艾酒，花一百法郎點一道法式奶油雞，然後往上面澆滿伍斯特醬。有位來自匹茲堡的客人，每天晚上都在臥室裡吃葡萄堅果麥片、炒蛋配可可當晚餐。像這樣的人，被騙與否，大概也無關緊要了吧。"
+        }
+      ]
     },
     {
       "number": 15,
       "roman": "XV",
       "part": "paris",
-      "available": false,
-      "title_en": "Queer Tales of the Hotel",
-      "title_zh": "飯店裡的奇聞軼事",
+      "available": true,
+      "title_en": "Valenti's Prayer to Sainte Éloise",
+      "title_zh": "瓦倫蒂向聖埃洛伊絲禱告",
       "wordCount": 1764,
       "readingMinutes": 8,
       "illustration": null,
       "vignette": "nib",
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "en": "I HEARD queer tales in the hotel. There were tales of dope fiends, of old debauchees who frequented hotels in search of pretty page boys, of thefts and blackmail. Mario told me of a hotel in which he had been, where a chambermaid stole a priceless diamond ring from an American lady. For days the staff were searched as they left work, and two detectives searched the hotel from top to bottom, but the ring was never found. The chambermaid had a lover in the bakery, and he had baked the ring into a roll, where it lay unsuspected until the search was over.",
+          "zh": "我在飯店裡聽過不少稀奇古怪的故事。有吸毒成癮的癮君子，有老是流連各大飯店、專找俊俏小門童的風流老浪子，還有竊盜與勒索的勾當。馬里奧曾告訴我他以前待過的一家飯店，裡頭有個女房務員偷了一位美國女士價值連城的鑽戒。一連好幾天，員工下班都得接受搜身，還有兩名警探把飯店從上到下翻了個底朝天，卻始終沒找到那枚戒指。原來那名女房務員在麵包房有個情夫，他把戒指揉進一隻小圓麵包裡烤了起來，就這麼安安穩穩地藏著，直到搜查風波過去都沒人起疑。"
+        },
+        {
+          "en": "Once Valenti, at a slack time, told me a story about himself.",
+          "zh": "有一次趁著空閒，瓦倫蒂跟我講了一段他自己的往事。"
+        },
+        {
+          "en": "'You know, mon p'tit, this hotel life is all very well, but it's the devil when you're out of work. I expect you know what it is to go without eating, eh? Forcément, otherwise you wouldn't be scrubbing dishes. Well, I'm not a poor devil of a plongeur; I'm a waiter, and I went five days without eating, once. Five days without even a crust of bread—Jesus Christ!",
+          "zh": "「你知道嗎，小兄弟，在飯店裡討生活平常倒也還好，可一旦失業，那就真是要命了。我想你肯定知道挨餓是什麼滋味吧？那是自然的，不然你也不會來這兒洗盤子。瞧，我可不是什麼可憐巴巴的洗碗工，我是個堂堂侍者，可我也有過一連五天粒米未進的時候。整整五天，連塊麵包皮都沒沾著——老天爺呀！"
+        },
+        {
+          "en": "'I tell you, those five days were the devil. The only good thing was, I had my rent paid in advance. I was living in a dirty, cheap little hotel in the Rue Sainte Éloise up in the Latin quarter. It was called the Hotel Suzanne May, after some famous prostitute of the time of the Empire. I was starving, and there was nothing I could do; I couldn't even go to the cafés where the hotel proprietors come to engage waiters, because I hadn't the price of a drink. All I could do was to lie in bed getting weaker and weaker, and watching the bugs running about the ceiling. I don't want to go through that again, I can tell you.",
+          "zh": "「我跟你說，那五天簡直跟下地獄沒兩樣。唯一慶幸的是，我房租早就預付了。那會兒我住在拉丁區聖埃洛伊絲街上一家又髒又便宜的小旅館，叫蘇珊・梅旅館，是拿帝國時代某位名妓的名字命名的。我餓得要命，卻毫無辦法；我甚至連飯店老闆常去招侍者的那些咖啡館都去不了，因為我連買一杯飲料的錢都沒有。我能做的只有躺在床上，感覺身子一天比一天虛弱，兩眼盯著天花板上爬來爬去的臭蟲。那種滋味，我這輩子可不想再嘗第二遍。"
+        },
+        {
+          "en": "'In the afternoon of the fifth day I went half mad; at least, that's how it seems to me now. There was an old faded print of a woman's head hanging on the wall of my room, and I took to wondering who it could be; and after about an hour I realized that it must be Sainte Éloise, who was the patron saint of the quarter. I had never taken any notice of the thing before, but now, as I lay staring at it, a most extraordinary idea came into my head.",
+          "zh": "「到了第五天下午，我簡直快發瘋了——至少現在回想起來是那樣。我房間牆上掛著一幅老舊褪色的女人頭像版畫，我開始胡思亂想，琢磨畫裡的人究竟是誰；大概過了一個鐘頭，我恍然大悟，那肯定是聖埃洛伊絲，這一帶的主保聖人。以前我從來沒留意過這幅畫，可這會兒我躺在床上直勾勾地盯著它，腦子裡忽然冒出一個再荒唐不過的念頭。"
+        },
+        {
+          "en": "'\"Écoute, mon cher,\" I said to myself, \"you'll be starving to death if this goes on much longer. You've got to do something. Why not try a prayer to Sainte Éloise? Go down on your knees and ask her to send you some money. After all, it can't do any harm. Try it!\"",
+          "zh": "「『聽著，老兄，』我對自己說，『再這樣下去你非餓死不可。你得想點法子。何不試著向聖埃洛伊絲禱告看看？跪下來求她賜你一點錢。反正這也沒什麼壞處。試試吧！』"
+        },
+        {
+          "en": "'Mad, eh? Still, a man will do anything when he's hungry. Besides, as I said, it couldn't do any harm. I got out of bed and began praying. I said:",
+          "zh": "「瘋了，對吧？不過，人一餓起來什麼事都幹得出來。再說了，就像我講的，試試又沒損失。於是我爬下床，開始禱告起來。我說："
+        },
+        {
+          "en": "'\"Dear Sainte Éloise, if you exist, please send me some money. I don't ask for much—just enough to buy some bread and a bottle of wine and get my strength back. Three or four francs would do. You don't know how grateful I'll be, Sainte Éloise, if you help me this once. And be sure, if you send me anything, the first thing I'll do will be to go and bum a candle for you, at your church down the street. Amen.\"",
+          "zh": "「『親愛的聖埃洛伊絲，要是您真的存在，請賜給我一點錢吧。我不敢奢求太多——只要夠買點麵包和一瓶葡萄酒、讓我恢復點體力就行了。三四個法郎就夠。聖埃洛伊絲，您要是這回肯拉我一把，我真是感激不盡。而且您放心，只要您賜給我一點錢，我頭一件事就是上街頭您的教堂，為您點上一根蠟燭。阿門。』"
+        },
+        {
+          "en": "'I put in that about the candle, because I had heard that saints like having candles burnt in their honour. I meant to keep my promise, of course. But I am an atheist and I didn't really believe that anything would come of it.",
+          "zh": "「我特地加上點蠟燭那一段，是因為我聽說聖徒都喜歡別人為他們點蠟燭致敬。我當然是真心打算履約的。不過我是個無神論者，心裡壓根不信這會管用。"
+        },
+        {
+          "en": "'Well, I got into bed again, and five minutes later there came a bang at the door. It was a girl called Maria, a big fat peasant girl who lived at our hotel. She was a very stupid girl, but a good sort, and I didn't much care for her to see me in the state I was in.",
+          "zh": "「總之，我又爬回床上，結果才過了五分鐘，門就砰砰響了起來。來的是個叫瑪麗亞的姑娘，住在我們旅館裡，是個又高又胖的鄉下丫頭。這姑娘腦筋笨得很，人倒挺善良，只是我不太情願讓她瞧見我那副落魄樣子。"
+        },
+        {
+          "en": "'She cried out at the sight of me. \"Nom de Dieu!\" she said, \"what's the matter with you? What are you doing in bed at this time of day? Quelle mine que tu as! You look more like a corpse than a man.\"",
+          "zh": "「她一看到我便驚叫起來。『老天爺呀！』她說，『你這是怎麼了？大白天的怎麼還躺在床上？你瞧瞧你這副模樣！簡直不像活人，倒像具屍體。』"
+        },
+        {
+          "en": "'Probably I did look a sight. I had been five days without food, most of the time in bed, and it was three days since I had had a wash or a shave. The room was a regular pigsty, too.",
+          "zh": "「我那時候八成確實慘不忍睹。我已經五天沒吃東西，大半時間都窩在床上，整整三天沒洗臉也沒刮鬍子。房間裡也是亂得跟豬窩一樣。"
+        },
+        {
+          "en": "'\"What's the matter?\" said Maria again.",
+          "zh": "「『到底怎麼回事？』瑪麗亞又問了一遍。"
+        },
+        {
+          "en": "'\"The matter!\" I said; \"Jesus Christ! I'm starving. I haven't eaten for five days. That's what's the matter.\"",
+          "zh": "「『怎麼回事！』我說，『老天爺呀！我快餓死了。我都五天沒吃飯了。這就是怎麼回事。』"
+        },
+        {
+          "en": "'Maria was horrified. \"Not eaten for five days?\" she said. \"But why? Haven't you any money, then?\"",
+          "zh": "「瑪麗亞嚇了一跳。『五天沒吃飯？』她說，『可這是為什麼呀？難道你身上一點錢都沒有了嗎？』"
+        },
+        {
+          "en": "'\"Money!\" I said. \"Do you suppose I should be starving if I had money? I've got just five sous in the world, and I've pawned everything. Look round the room and see if there's anything more I can sell or pawn. If you can find anything that will fetch fifty centimes, you're cleverer than I am.\"",
+          "zh": "「『錢！』我說，『我要是有錢，還會在這兒挨餓嗎？我全身上下就剩五個蘇，能當的東西全當光了。你瞧瞧這屋裡，看看還有沒有什麼能賣或能當的。你要是能找出一件值五十生丁的東西，那你可比我聰明多了。』"
+        },
+        {
+          "en": "'Maria began looking round the room. She poked here and there among a lot of rubbish that was lying about, and then suddenly she got quite excited. Her great thick mouth fell open with astonishment.",
+          "zh": "「瑪麗亞便開始在屋裡四處張望。她在散落滿地的破爛堆裡翻了又翻，忽然間變得激動無比。她那張又大又厚的嘴驚訝得合不攏來。"
+        },
+        {
+          "en": "'\"You idiot!\" she cried out. \"Imbecile! What's this, then?\"",
+          "zh": "「『你這笨蛋！』她大叫起來，『蠢貨！那這是什麼？』"
+        },
+        {
+          "en": "'I saw that she had picked up an empty oil bidon that had been lying in the corner. I had bought it weeks before, for an oil lamp I had before I sold my things.",
+          "zh": "「我一看，原來她從牆角拎起了一個空油桶。那是我好幾週前買的，當時還沒把東西賣光，買來給油燈裝油用的。"
+        },
+        {
+          "en": "\"That?\" I said. \"That's an oil bidon. What about it?\"",
+          "zh": "「『那個？』我說，『那是個油桶。怎麼了？』"
+        },
+        {
+          "en": "'\"Imbecile! Didn't you pay three francs fifty deposit on it?\"",
+          "zh": "「『蠢貨！你買的時候不是付了三法郎五十生丁的押金嗎？』"
+        },
+        {
+          "en": "'Now, of course I had paid the three francs fifty. They always make you pay a deposit on the bidon, and you get it back when the bidon is returned. But I'd forgotten all about it.",
+          "zh": "「這麼一說，我當然付過三法郎五十生丁。買油桶總得先交押金，等把空桶退回去就能拿回來。可我早就忘得一乾二淨了。"
+        },
+        {
+          "en": "'\"Yes—\" I began.",
+          "zh": "「『是啊——』我剛開口。"
+        },
+        {
+          "en": "'\"Idiot!\" shouted Maria again. She got so excited that she began to dance about until I thought her sabots would go through the floor, \"Idiot! T'es fou! T'es fou! What have you got to do but take it back to the shop and get your deposit back? Starving, with three francs fifty staring you in the face! Imbecile!\"",
+          "zh": "「『笨蛋！』瑪麗亞又嚷了起來。她激動得在屋裡手舞足蹈，我真怕她的木鞋會把地板踩穿，『笨蛋！你瘋啦！你真是瘋啦！把它拿回店裡退押金不就得了？明明有三法郎五十生丁擺在眼前，還在這兒活活挨餓！蠢貨！』"
+        },
+        {
+          "en": "'I can hardly believe now that in all those five days I had never once thought of taking the bidon back to the shop. As good as three francs fifty in hard cash, and it had never occurred to me! I sat up in bed. \"Quick!\" I shouted to Maria, \"you take it for me. Take it to the grocer's at the corner—run like the devil. And bring back food!\"",
+          "zh": "「我到現在都幾乎不敢相信，那整整五天裡，我竟然一次都沒想過把油桶拿回店裡退掉。那簡直就是白花花的三法郎五十生丁現金，我卻壓根沒動過這念頭！我猛地從床上坐起來。『快！』我朝瑪麗亞大喊，『你替我拿去。拿到街角雜貨店去——拚命跑啊。再帶點吃的回來！』"
+        },
+        {
+          "en": "'Maria didn't need to be told. She grabbed the bidon and went clattering down the stairs like a herd of elephants and in three minutes she was back with two pounds of bread under one arm and a half-litre bottle of wine under the other. I didn't stop to thank her; I just seized the bread and sank my teeth in it. Have you noticed how bread tastes when you have been hungry for a long time? Cold, wet, doughy—like putty almost. But, Jesus Christ, how good it was! As for the wine, I sucked it all down in one draught, and it seemed to go straight into my veins and flow round my body like new blood. Ah, that made a difference!",
+          "zh": "「瑪麗亞根本不用我催。她一把抓起油桶，像一群大象似的咚咚咚衝下樓去，不到三分鐘就跑了回來，一隻胳膊下夾著兩磅麵包，另一隻胳膊下夾著半公升裝的葡萄酒。我連道謝都顧不上，一把搶過麵包就狠狠咬下去。你有沒有注意過，餓了很久之後吃麵包是什麼味道？又冷、又濕、黏糊糊的——簡直跟油灰差不多。可是，老天爺呀，那滋味真是人間美味！至於那瓶酒，我一口氣全灌了下去，只覺得酒液直接流進血管，像新鮮血液一樣在全身奔流。啊，那感覺真是天壤之別！"
+        },
+        {
+          "en": "'I wolfed the whole two pounds of bread without stopping to take breath. Maria stood with her hands on her hips, watching me eat. \"Well, you feel better, eh?\" she said when I had finished.",
+          "zh": "「我一口氣沒歇，把整整兩磅麵包狼吞虎嚥地全吃光了。瑪麗亞雙手叉腰站在旁邊看著我吃。『怎麼樣，好受多了吧？』我吃完後她問道。"
+        },
+        {
+          "en": "'\"Better!\" I said. \"I feel perfect! I'm not the same man as I was five minutes ago. There's only one thing in the world I need now—a cigarette.\"",
+          "zh": "「『好受多了！』我說，『我感覺棒極了！跟五分鐘前簡直判若兩人。現在這世上我就只差一樣東西——一根香菸。』"
+        },
+        {
+          "en": "'Maria put her hand in her apron pocket. \"You can't have it,\" she said. \"I've no money. This is all I had left out of your three francs fifty —seven sous. It's no good; the cheapest cigarettes are twelve sous a packet.\"",
+          "zh": "「瑪麗亞把手伸進圍裙口袋裡。『你抽不上了，』她說，『我沒錢。你的三法郎五十生丁就只剩這麼點——七個蘇。沒辦法，最便宜的香菸也得十二個蘇一包。』"
+        },
+        {
+          "en": "'\"Then I can have them!\" I said. \"Jesus Christ, what a piece of luck! I've got five sous—it's just enough.\"",
+          "zh": "「『那我就抽得上了！』我說，『老天爺呀，運氣真好！我正好還有五個蘇——不多不少剛剛好。』"
+        },
+        {
+          "en": "'Maria took the twelve sous and was starting out to the tobacconist's. And then something I had forgotten all this time came into my head. There was that cursed Sainte Éloise! I had promised her a candle if she sent me money; and really, who could say that the prayer hadn't come true? \"Three or four francs,\" I had said; and the next moment along came three francs fifty. There was no getting away from it. I should have to spend my twelve sous on a candle.",
+          "zh": "「瑪麗亞拿了那十二個蘇，正準備出門去菸草店。就在這時，一件我一直拋在腦後的事突然閃進了心頭。還有那個該死的聖埃洛伊絲呢！我答應過她，只要她賜錢給我，我就替她點一根蠟燭；說真的，誰敢說那個禱告沒靈驗呢？我說的是『三四個法郎』，下一刻就來了三法郎五十生丁。這事躲不掉了。我只好把這十二個蘇拿去買蠟燭。"
+        },
+        {
+          "en": "'I called Maria back. \"It's no use,\" I said; \"there is Sainte Éloise —I have promised her a candle. The twelve sous will have to go on that. Silly, isn't it? I can't have my cigarettes after all.\"",
+          "zh": "「我把瑪麗亞叫了回來。『算了，』我說，『還有聖埃洛伊絲呢——我答應過要給她點根蠟燭。這十二個蘇得花在那上頭。挺傻的，對吧？結果我還是抽不成香菸了。』"
+        },
+        {
+          "en": "'\"Sainte Éloise?\" said Maria. \"What about Sainte Éloise?\"",
+          "zh": "「『聖埃洛伊絲？』瑪麗亞說，『聖埃洛伊絲怎麼了？』"
+        },
+        {
+          "en": "'\"I prayed to her for money and promised her a candle,\" I said. \"She answered the prayer—at any rate, the money turned up. I shall have to buy that candle. It's a nuisance, but it seems to me I must keep my promise.\"",
+          "zh": "「『我向她禱告求錢，還答應給她點根蠟燭，』我說，『她應驗了我的禱告——不管怎麼說，錢總算來了。我得去買那根蠟燭。雖然挺煩人的，但我覺得我必須信守承諾。』"
+        },
+        {
+          "en": "'\"But what put Sainte Éloise into your head?\" said Maria.",
+          "zh": "「『可你怎麼會突然想到聖埃洛伊絲的？』瑪麗亞問。"
+        },
+        {
+          "en": "'\"It was her picture,\" I said, and I explained the whole thing. \"There she is, you see,\" I said, and I pointed to the picture on the wall.",
+          "zh": "「『是因為她的畫像啊，』我說著，把前因後果全解釋了一遍，『你看，她就在那兒呢。』我指著牆上的畫說。"
+        },
+        {
+          "en": "'Maria looked at the picture, and then to my surprise she burst into shouts of laughter. She laughed more and more, stamping about the room and holding her fat sides as though they would burst. I thought she had gone mad. It was two minutes before she could speak.",
+          "zh": "「瑪麗亞朝畫像看了一眼，接著出乎我意料，她竟然放聲大笑起來。她越笑越厲害，在屋裡直跺腳，雙手捂著肥胖的腰側，彷彿快要笑破肚皮似的。我還以為她發瘋了。足足過了兩分鐘，她才笑得說出話來。"
+        },
+        {
+          "en": "'\"Idiot!\" she cried at last. \"T'es fou! T'es fou! Do you mean to tell me you really knelt down and prayed to that picture? Who told you it was Sainte Éloise?\"",
+          "zh": "「『笨蛋！』她終於喊了出來，『你瘋啦！你真是瘋啦！你是說，你真的跪下來對著那幅畫禱告了？是誰告訴你那是聖埃洛伊絲的？』"
+        },
+        {
+          "en": "'\"But I made sure it was Sainte Éloise!\" I said.",
+          "zh": "「『可我認定那就是聖埃洛伊絲呀！』我說。"
+        },
+        {
+          "en": "'\"Imbecile! It isn't Sainte Éloise at all. Who do you think it is?\"",
+          "zh": "「『蠢貨！那根本不是聖埃洛伊絲。你以為她是誰？』"
+        },
+        {
+          "en": "'\"Who?\" I said.",
+          "zh": "「『誰？』我問。"
+        },
+        {
+          "en": "'\"It is Suzanne May, the woman this hotel is called after.\"",
+          "zh": "「『她是蘇珊・梅，就是咱們這家旅館取名由來的那個女人。』"
+        },
+        {
+          "en": "'I had been praying to Suzanne May, the famous prostitute of the Empire...",
+          "zh": "「原來我一直在向帝國時代的名妓蘇珊・梅禱告……"
+        },
+        {
+          "en": "'But, after all, I wasn't sorry. Maria and I had a good laugh, and then we talked it over, and we made out that I didn't owe Sainte Éloise anything. Clearly it wasn't she who had answered the prayer, and there was no need to buy her a candle. So I had my packet of cigarettes after all.'",
+          "zh": "「不過，說到底，我倒也沒覺得懊惱。瑪麗亞和我痛快地大笑了一場，接著商量了一下，一致認為我並不欠聖埃洛伊絲什麼。顯然應驗禱告的並不是她，也就沒必要給她買蠟燭了。結果，我到底還是抽上了我的那包香菸。」"
+        }
+      ]
     },
     {
       "number": 16,
       "roman": "XVI",
       "part": "paris",
-      "available": false,
-      "title_en": "Waiting for the Auberge",
-      "title_zh": "等待新餐館開業",
+      "available": true,
+      "title_en": "The Rhythm of a Plongeur's Life",
+      "title_zh": "洗碗工的日常節奏",
       "wordCount": 1127,
       "readingMinutes": 5,
       "illustration": null,
-      "vignette": "nib",
-      "paragraphs": []
+      "vignette": "pawnshop",
+      "paragraphs": [
+        {
+          "en": "TIME went on and the Auberge de Jehan Cottard showed no signs of opening. Boris and I went down there one day during our afternoon interval and found that none of the alterations had been done, except the indecent pictures, and there were three duns instead of two. The patron greeted us with his usual blandness, and the next instant turned to me (his prospective dishwasher) and borrowed five francs. After that I felt certain that the restaurant would never get beyond talk. The patron, however, again named the opening for 'exactly a fortnight from today', and introduced us to the woman who was to do the cooking, a Baltic Russian five feet tall and a yard across the hips. She told us that she had been a singer before she came down to cooking, and that she was very artistic and adored English literature, especially La Case de l'Oncle Tom.",
+          "zh": "日子一天天過去，約翰・科塔德客棧卻毫無開張的跡象。有一天下午休息時，鮑里斯和我跑去瞧了瞧，發現店裡除了那幾幅淫穢畫之外，原本說好的改裝工程一處也沒動工，討債的倒是從兩個變成了三個。老闆一如既往地和顏悅色地招呼我們，下一秒就轉向我這個未來的洗碗工，開口借了五個法郎。那之後我便篤定，這家餐廳永遠只會停留在嘴上談兵。不過老闆依然信誓旦旦地把開張日定在「從今天算起正好兩個星期後」，還把將來負責掌廚的女廚師介紹給我們。她是個波羅的海俄國人，身高五英尺，臀寬卻有一碼。她告訴我們，在屈就當廚師之前她原本是名歌手，而且極具藝術氣質，尤其熱愛英國文學，特別是《湯姆叔叔的小屋》。"
+        },
+        {
+          "en": "In a fortnight I had got so used to the routine of a plongeur's life that I could hardly imagine anything different. It was a life without much variation. At a quarter to six one woke with a sudden start, tumbled into grease-stiffened clothes, and hurried out with dirty face and protesting muscles. It was dawn, and the windows were dark except for the workmen's cafés. The sky was like a vast flat wall of cobalt, with roofs and spires of black paper pasted upon it. Drowsy men were sweeping the pavements with ten-foot besoms, and ragged families picking over the dustbins. Workmen, and girls with a piece of chocolate in one hand and a croissant in the other, were pouring into the Métro stations. Trams, filled with more workmen, boomed gloomily past. One hastened down to the station, fought for a place—one does literally have to fight on the Paris Métro at six in the morning—and stood jammed in the swaying mass of passengers, nose to nose with some hideous French face, breathing sour wine and garlic. And then one descended into the labyrinth of the hotel basement, and forgot daylight till two o'clock, when the sun was hot and the town black with people and cars.",
+          "zh": "不出兩個星期，我就徹底習慣了洗碗工的日常作息，幾乎難以想像還有別樣的生活。那是一種沒什麼變化的日子。每天五點三刻猛地驚醒，手忙腳亂地套上被油漬漿得硬邦邦的衣服，頂著一張髒臉、拖著痠痛抗議的筋骨匆忙出門。此時天色微明，除了工人光顧的小咖啡館，沿街窗戶全都漆黑一片。天空像一面廣闊平坦的鈷藍色高牆，上面貼著黑紙剪出的屋頂與尖塔。睡眼惺忪的清潔工揮舞著十英尺長的大掃帚清掃人行道，衣衫襤褸的一家人翻檢著垃圾桶。工人們，還有左手拿著一塊巧克力、右手拿著一隻可頌麵包的姑娘們，紛紛湧進地鐵站。擠滿更多工人的電車轟隆隆地沉鬱駛過。你也急忙衝進地鐵站，拚命搶個立錐之地——早上六點的巴黎地鐵確實名副其實得靠肉搏——然後被緊緊夾在搖晃的人潮中，與某張醜陋的法國面孔鼻尖對著鼻尖，呼吸著酸腐的葡萄酒味與大蒜味。接著便一頭扎進飯店地下室的迷宮，直到下午兩點才重新想起天日，那時烈日正毒，整座城市黑壓壓地擠滿了人流與車輛。"
+        },
+        {
+          "en": "After my first week at the hotel I always spent the afternoon interval in sleeping, or, when I had money, in a bistro. Except for a few ambitious waiters who went to English classes, the whole staff wasted their leisure in this way; one seemed too lazy after the morning's work to do anything better. Sometimes half a dozen plongeurs would make up a party and go to an abominable brothel in the Rue de Sieyes, where the charge was only five francs twenty-five centimes—tenpence half-penny. It was nicknamed 'le prix fixe', and they used to describe their experiences there as a great joke. It was a favourite rendezvous of hotel workers. The plongeurs' wages did not allow them to marry, and no doubt work in the basement does not encourage fastidious feelings.",
+          "zh": "在飯店待過頭一個星期之後，我下午的休息時間總是用來睡覺，手頭寬裕時就泡在小酒館裡。除了少數有上進心的侍者去上英文課，全體員工都這麼打發空閒時間；忙完一整個上午，人似乎就懶得再做任何更有意義的事了。有時五六個洗碗工會湊成一夥，去西耶斯街上一家不堪入目的妓院，那裡只收五法郎二十五生丁——合十便士半。它綽號叫「一口價」，他們總是把在那裡的經歷當成天大的笑話來講。那是飯店工人最愛光顧的去處。洗碗工的薪水根本養不起家，而地下室裡的工作顯然也培養不出什麼講究體面的情操。"
+        },
+        {
+          "en": "For another four hours one was in the cellars, and then one emerged, sweating, into the cool street. It was lamplight—that strange purplish gleam of the Paris lamps—and beyond the river the Eiffel Tower flashed from top to bottom with zigzag skysigns, like enormous snakes of fire. Streams of cars glided silently to and fro, and women, exquisite-looking in the dim light, strolled up and down the arcade. Sometimes a woman would glance at Boris or me, and then, noticing our greasy clothes, look hastily away again. One fought another battle in the Métro and was home by ten. Generally from ten to midnight I went to a little bistro in our street, an underground place frequented by Arab navvies. It was a bad place for fights, and I sometimes saw bottles thrown, once with fearful effect, but as a rule the Arabs fought among themselves and let Christians alone. Raki, the Arab drink, was very cheap, and the bistro was open at all hours, for the Arabs—lucky men—had the power of working all day and drinking all night.",
+          "zh": "又在地窖裡熬過四個小時，這才滿身大汗地鑽進涼爽的街道。此時已是華燈初上——巴黎街燈泛著那股奇異的淡紫色微光——塞納河對岸的艾菲爾鐵塔從塔頂到塔底閃爍著鋸齒狀的霓虹廣告，宛如一條條巨大的火蛇。成串的汽車悄無聲息地穿梭往來，在昏暗燈色下顯得嬌豔動人的女人沿著拱廊緩步漫行。偶爾會有女人瞥鮑里斯或我一眼，旋即注意到我們沾滿油污的衣裳，又急忙移開視線。在地鐵裡再經歷一場惡戰，十點前便回到住處。通常從十點到午夜，我會去我們街上一家小酒館，那是個地下室酒館，常客全是阿拉伯苦力。那裡很愛打架，我時常看見有人扔酒瓶，有一次還鬧出駭人的慘狀，但阿拉伯人通常只跟自己人幹架，不太去招惹基督徒。阿拉伯烈酒拉基十分便宜，酒館又通宵營業，因為這群幸運的阿拉伯人天生就有本事白天幹一整天活，晚上喝一整夜酒。"
+        },
+        {
+          "en": "It was the typical life of a plongeur, and it did not seem a bad life at the time. I had no sensation of poverty, for even after paying my rent and setting aside enough for tobacco and journeys and my food on Sundays, I still had four francs a day for drinks, and four francs was wealth. There was—it is hard to express it—a sort of heavy contentment, the contentment a well-fed beast might feel, in a life which had become so simple. For nothing could be simpler than the life of a plongeur. He lives in a rhythm between work and sleep, without time to think, hardly conscious of the exterior world; his Paris has shrunk to the hotel, the Métro, a few bistros and his bed. If he goes afield, it is only a few streets away, on a trip with some servant-girl who sits on his knee swallowing oysters and beer. On his free day he lies in bed till noon, puts on a clean shirt, throws dice for drinks, and after lunch goes back to bed again. Nothing is quite real to him but the boulot, drinks and sleep; and of these sleep is the most important.",
+          "zh": "這便是洗碗工典型的生活，當時倒也不覺得有多糟。我並沒有貧窮的感覺，因為扣掉房租，再留出菸草錢、車資和星期天的飯錢，我每天還能剩下四個法郎買酒喝，而四個法郎簡直就是一筆財富。這般單純的生活裡，有一種——很難形容——沉甸甸的滿足感，就像一頭吃飽喝足的牲畜會感受到的滿足。因為世上沒有什麼比洗碗工的生活更單純的了。他活在幹活與睡覺交替的節奏裡，無暇思考，對外面的世界幾乎毫無知覺；他的巴黎已經縮小成飯店、地鐵、幾家小酒館，以及他自己的床。就算偶爾出門散心，也只是走到幾條街外，帶個女僕出去玩，讓她坐在自己膝蓋上大啖生蠔、暢飲啤酒。到了休假日，他一路睡到中午，換上乾淨襯衫，擲骰子賭酒喝，吃完午飯又回去接著睡。對他而言，除了幹活、喝酒和睡覺，世上沒什麼是真正實在的；而在這三樣裡頭，睡覺最為要緊。"
+        },
+        {
+          "en": "One night, in the small hours, there was a murder just beneath my window. I was woken by a fearful uproar, and, going to the window, saw a man lying flat on the stones below; I could see the murderers, three of them, flitting away at the end of the street. Some of us went down and found that the man was quite dead, his skull cracked with a piece of lead piping. I remember the colour of his blood, curiously purple, like wine; it was still on the cobbles when I came home that evening, and they said the school-children had come from miles round to see it. But the thing that strikes me in looking back is that I was in bed and asleep within three minutes of the murder. So were most of the people in the street; we just made sure that the man was done for, and went straight back to bed. We were working people, and where was the sense of wasting sleep over a murder?",
+          "zh": "有一晚凌晨時分，就在我窗戶底下發生了一起謀殺案。我被一陣可怕的騷動驚醒，走到窗邊，看見一個男人直挺挺地倒在底下的石板路上；還能瞧見三個兇手正沿著街尾飛快逃竄。我們幾個人下樓一看，那人已經斷了氣，頭骨被一根鉛管砸裂了。我還記得他流出的血呈一種奇特的紫紅色，像葡萄酒一樣；當天傍晚我回家時，血跡還留在鵝卵石上，聽說方圓幾英里的學童都跑來看熱鬧。但如今回想起來，最令我震驚的是，那場謀殺案發生後不到三分鐘，我已經重新躺回床上睡著了。街上大多數人也是如此；我們只是確認那人確實沒救了，便立刻回房倒頭大睡。我們是做苦工的人，為了一起謀殺案浪費睡眠，又有什麼意義呢？"
+        },
+        {
+          "en": "Work in the hotel taught me the true value of sleep, just as being hungry had taught me the true value of food. Sleep had ceased to be a mere physical necessity; it was something voluptuous, a debauch more than a relief. I had no more trouble with the bugs. Mario had told me of a sure remedy for them, namely pepper, strewed thick over the bedclothes. It made me sneeze, but the bugs all hated it, and emigrated to other rooms.",
+          "zh": "在飯店裡幹活讓我懂得了睡眠的真正價值，就像挨餓讓我懂得了食物的真正價值一樣。睡眠不再只是單純的生理需求；它成了一種銷魂的享受，與其說是解乏，不如說是一場縱情放縱。我也再沒受過臭蟲的苦。馬里奧教了我一個萬無一失的偏方，就是在被褥上厚厚撒一層胡椒粉。那害得我直打噴嚏，可臭蟲全都恨透了這味兒，統統搬去別的房間了。"
+        }
+      ]
     },
     {
       "number": 17,
       "roman": "XVII",
       "part": "paris",
-      "available": false,
-      "title_en": "Saturday Nights in the Quarter",
-      "title_zh": "拉丁區週六夜的小酒館",
+      "available": true,
+      "title_en": "Saturday Night at the Bistro",
+      "title_zh": "小酒館的週六夜",
       "wordCount": 1386,
       "readingMinutes": 6,
-      "illustration": null,
-      "vignette": "nib",
-      "paragraphs": []
+      "illustration": {
+        "src": "./illustrations/ch17.jpg",
+        "caption_zh": "拉丁區週六夜的小酒館",
+        "caption_en": "Saturday Night in the Latin Quarter Bistro"
+      },
+      "vignette": null,
+      "paragraphs": [
+        {
+          "en": "WITH thirty francs a week to spend on drinks I could take part in the social life of the quarter. We had some jolly evenings, on Saturdays, in the little bistro at the foot of the Hôtel des Trois Moineaux.",
+          "zh": "每週有三十法郎可以花在喝酒上，我就能融入街區的社交生活了。每逢週六，我們都會在三隻麻雀旅館樓下的小酒館裡度過幾個痛快的夜晚。"
+        },
+        {
+          "en": "The brick-floored room, fifteen feet square, was packed with twenty people, and the air dim with smoke. The noise was deafening, for everyone was either talking at the top of his voice or singing. Sometimes it was just a confused din of voices; sometimes everyone would burst out together in the same song—the 'Marseillaise', or the 'Internationale', or 'Madelon', or 'Les Fraises et les Framboises'. Azaya, a great clumping peasant girl who worked fourteen hours a day in a glass factory, sang a song about, 'Il a perdu ses pantalons, tout en dansant le Charleston.' Her friend Marinette, a thin, dark Corsican girl of obstinate virtue, tied her knees together and danced the danse du ventre. The old Rougiers wandered in and out, cadging drinks and trying to tell a long, involved story about someone who had once cheated them over a bedstead. R., cadaverous and silent, sat in his corner quietly boozing. Charlie, drunk, half danced, half staggered to and fro with a glass of sham absinthe balanced in one fat hand, pinching the women's breasts and declaiming poetry. People played darts and diced for drinks. Manuel, a Spaniard, dragged the girls to the bar and shook the dice-box against their bellies, for luck. Madame F. stood at the bar rapidly pouring chopines of wine through the pewter funnel, with a wet dishcloth always handy, because every man in the room tried to make love to her. Two children, bastards of big Louis the bricklayer, sat in a corner sharing a glass of sirop. Everyone was very happy, overwhelmingly certain that the world was a good place and we a notable set of people.",
+          "zh": "這間鋪著紅磚地板的屋子不過十五英尺見方，卻擠了二十來號人，空氣裡煙霧瀰漫。屋裡吵得震耳欲聾，每個人不是扯著嗓子說話，就是放聲高歌。有時是亂成一團的人聲鼎沸，有時大夥兒會不約而同地齊聲唱起同一首歌——《馬賽曲》、《國際歌》、《瑪德龍》，或是《草莓與覆盆子》。阿扎雅是個腳步沉重的高大鄉下姑娘，每天在玻璃廠做十四個鐘頭的工，她唱著一首歌詞是「他跳著查爾斯頓舞，把褲子都跳掉了」的歌。她的朋友瑪麗內特是個瘦削、皮膚黝黑的科西嘉姑娘，骨子裡守著頑固的貞潔，這會兒卻把雙膝綁在一起跳起了肚皮舞。老魯吉埃夫婦進進出出，到處蹭酒喝，逢人便試圖講起一段冗長曲折的陳年舊事，說某人從前怎樣在一張床架上騙了他們。面如死灰、沉默寡言的R.坐在角落裡獨自默默灌酒。查理喝得醉醺醺的，肥厚的手掌裡穩穩端著一杯假苦艾酒，半跳半晃地走來走去，一邊伸手捏女人們的胸脯，一邊朗誦詩句。人們玩著飛鏢，擲骰子賭酒喝。西班牙人曼努埃爾把姑娘們拉到吧台前，拿著骰盅在她們肚子上搖晃，說是討個好彩頭。F夫人站在吧台後面，透過錫製漏斗飛快地倒出一杯杯半升裝的葡萄酒，手邊總備著一條濕抹布，因為屋裡每個男人都想佔她便宜。泥瓦匠大塊頭路易的兩個私生子坐在角落裡，合喝著一杯糖漿水。每個人都快活極了，深信不疑這個世界美好無比，而我們這幫人真是了不起。"
+        },
+        {
+          "en": "For an hour the noise scarcely slackened. Then about midnight there was a piercing shout of 'Citoyens!' and the sound of a chair falling over. A blond, red-faced workman had risen to his feet and was banging a bottle on the table. Everyone stopped singing; the word went round, 'Sh! Furex is starting!' Furex was a strange creature, a Limousin stonemason who worked steadily all the week and drank himself into a kind of paroxysm on Saturdays. He had lost his memory and could not remember anything before the war, and he would have gone to pieces through drink if Madame F. had not taken care of him. On Saturday evenings at about five o'clock she would say to someone, 'Catch Furex before he spends his wages,' and when he had been caught she would take away his money, leaving him enough for one good drink. One week he escaped, and, rolling blind drunk in the Place Monge, was run over by a car and badly hurt.",
+          "zh": "整整一個鐘頭，喧鬧聲幾乎沒有停歇。接著大約在午夜時分，忽聽一聲尖厲的「公民們！」，伴隨著椅子翻倒的聲響。一個金髮、滿臉通紅的工人站了起來，拿酒瓶猛敲桌面。所有人立刻停止了歌唱，彼此低聲傳話：「噓！菲雷克斯要開始了！」菲雷克斯是個古怪的傢伙，原是利穆贊來的石匠，平日裡踏實做工，一到週六就把自己灌到幾近發狂的地步。他失憶了，記不得大戰以前的任何事；要不是F夫人照應著他，他早就毀在酒裡了。每逢週六傍晚五點左右，F夫人就會吩咐人：「快去截住菲雷克斯，別讓他把工錢全花光了。」抓到他後，她便把他的錢收起來，只留夠他痛飲一場的份額。有一週他溜掉了，在蒙日廣場醉得不省人事、滿地打滾，結果被汽車軋了過去，傷得不輕。"
+        },
+        {
+          "en": "The queer thing about Furex was that, though he was a Communist when sober, he turned violently patriotic when drunk. He started the evening with good Communist principles, but after four or five litres he was a rampant Chauvinist, denouncing spies, challenging all foreigners to fight, and, if he was not prevented, throwing bottles. It was at this stage that he made his speech—for he made a patriotic speech every Saturday night. The speech was always the same, word for word. It ran:",
+          "zh": "菲雷克斯的奇特之處在於，他清醒時是個共產主義者，喝醉了卻變成狂熱的愛國分子。夜晚剛開始時，他還秉持著純正的共產主義原則，可四五公升酒下肚，他就成了囂張的沙文主義者，痛斥間諜，向所有外國人挑釁打架，若沒人攔著，還會亂扔酒瓶。就在這個節骨眼上，他會發表他的演說——因為每逢週六夜裡，他都要發表一番愛國演說。這篇演說每次都一字不差，內容如下："
+        },
+        {
+          "en": "'Citizens of the Republic, are there any Frenchmen here? If there are any Frenchmen here, I rise to remind them—to remind them in effect, of the glorious days of the war. When one looks back upon that time of comradeship and heroism—one looks back, in effect, upon that time of comradeship and heroism. When one remembers the heroes who are dead—one remembers, in effect, the heroes who are dead. Citizens of the Republic, I was wounded at Verdun—'",
+          "zh": "「共和國的公民們，這裡有法國人嗎？如果這裡有法國人，我站起來是為了提醒他們——事實上，是為了提醒他們大戰中那些光輝的歲月。當一個人回首那段同袍情誼與英雄氣概的時光——事實上，就是回首那段同袍情誼與英雄氣概的時光。當一個人緬懷那些逝去的英雄——事實上，就是緬懷那些逝去的英雄。共和國的公民們，我在凡爾登負過傷——」"
+        },
+        {
+          "en": "Here he partially undressed and showed the wound he had received at Verdun. There were shouts of applause. We thought nothing in the world could be funnier than this speech of Furex's. He was a well-known spectacle in the quarter; people used to come in from other bistros to watch him when his fit started.",
+          "zh": "說到這裡，他扯開半邊衣裳，亮出自己在凡爾登留下的傷疤。四下爆發出陣陣喝彩。我們覺得世上沒有比菲雷克斯這場演說更滑稽的事了。他是這街區出了名的一景，每當他發作起來，常有人從別的小酒館特意跑來看熱鬧。"
+        },
+        {
+          "en": "The word was passed round to bait Furex. With a wink to the others someone called for silence, and asked him to sing the 'Marseillaise'. He sang it well, in a fine bass voice, with patriotic gurgling noises deep down in his chest when he came to 'Aux arrmes, citoyens! Forrmez vos bataillons!' Veritable tears rolled down his cheeks; he was too drunk to see that everyone was laughing at him. Then, before he had finished, two strong workmen seized him by either arm and held him down, while Azaya shouted, 'Vive l'Allemagne!' just out of his reach. Furex's face went purple at such infamy. Everyone in the bistro began shouting together, 'Vive l'Allemagne! À bas la France!' while Furex struggled to get at them. But suddenly he spoiled the fun. His face turned pale and doleful, his limbs went limp, and before anyone could stop him he was sick on the table. Then Madame F. hoisted him like a sack and carried him up to bed. In the morning he reappeared quiet and civil, and bought a copy of L'Humanité.",
+          "zh": "大家悄悄使了個眼色，準備逗弄菲雷克斯。有人朝旁人擠擠眼，高聲要大家安靜，請他唱一曲《馬賽曲》。他唱得確實不賴，一副渾厚的男低音，唱到「拿起武器，公民們！組成你們的隊伍！」時，胸腔深處甚至發出帶著愛國熱忱的喉音。貨真價實的淚水順著他的臉頰滾落，他早已醉得看不出滿屋子人都在笑他。接著，不等他唱完，兩個壯實的工人一左一右架住他的胳膊將他按住，阿扎雅則站在他夠不著的地方高喊：「德國萬歲！」聽見如此大逆不道的話，菲雷克斯氣得臉色發紫。小酒館裡所有人頓時齊聲高喊：「德國萬歲！打倒法蘭西！」菲雷克斯拚命掙扎著要撲過去。可突然間，他把這場樂子給掃了興。他的臉刷地變得蒼白而淒苦，四肢一軟，還沒等誰反應過來，就吐了一桌子。於是F夫人像扛麻袋似的將他扛上樓去睡覺。到了隔天早上，他又會安靜斯文地現身，順手買一份《人道報》。"
+        },
+        {
+          "en": "The table was wiped with a cloth, Madame F. brought more litre bottles and loaves of bread, and we Settled down to serious drinking. There were more songs. An itinerant singer came in with his banjo and performed for five-sou pieces. An Arab and a girl from the bistro down the street did a dance, the man wielding a painted wooden phallus the size of a rolling-pin. There were gaps in the noise now. People had begun to talk about their love-affairs, and the war, and the barbel fishing in the Seine, and the best way to faire la révolution, and to tell stories. Charlie, grown sober again, captured the conversation and talked about his soul for five minutes. The doors and windows were opened to cool the room. The street was emptying, and in the distance one could hear the lonely milk train thundering down the Boulevard St Michel. The air blew cold on our foreheads, and the coarse African wine still tasted good: we were still happy, but meditatively, with the shouting and hilarious mood finished.",
+          "zh": "桌子用抹布擦淨，F夫人又端來幾公升裝的酒瓶和幾條麵包，我們便坐定下來，開始認真喝起酒來。歌聲又起。一個流浪歌手抱著斑鳩琴走進來，為了幾枚五蘇硬幣獻唱。一個阿拉伯人和街那頭小酒館來的姑娘跳起舞來，男人手裡揮舞著一根擀麵杖大小、塗了彩漆的木製陽具。這會兒喧鬧聲裡有了些許間隙。人們開始聊起各自的情史、戰爭、在塞納河釣魮魚的趣事，還有搞革命的最佳法子，也講起各種故事。查理又醒了幾分酒，搶過話頭，大談了五分鐘關於他靈魂的話題。門窗都打開了，好讓屋裡涼快些。街上漸漸空蕩下來，遠處傳來孤零零的運奶火車轟隆駛過聖米歇爾大道的聲音。冷風吹拂著我們的額頭，粗糙的非洲葡萄酒依然順口：我們還是很快活，只是轉為沉思的快活，那股叫嚷嬉鬧的狂歡勁頭已經過去了。"
+        },
+        {
+          "en": "By one o'clock we were not happy any longer. We felt the joy of the evening wearing thin, and called hastily for more bottles, but Madame F. was watering the wine now, and it did not taste the same. Men grew quarrelsome. The girls were violently kissed and hands thrust into their bosoms and they made off lest worse should happen. Big Louis, the bricklayer, was drunk, and crawled about the floor barking and pretending to be a dog. The others grew tired of him and kicked at him as he went past. People seized each other by the arm and began long rambling confessions, and were angry when these were not listened to. The crowd thinned. Manuel and another man, both gamblers, went across to the Arab bistro, where card-playing went on till daylight. Charlie suddenly borrowed thirty francs from Madame F. and disappeared, probably to a brothel. Men began to empty their glasses, call briefly, ''Sieurs, Dames!' and go off to bed.",
+          "zh": "到了凌晨一點，我們不再快活了。我們察覺今晚的歡愉正在消散，便急忙又叫了幾瓶酒，但F夫人這會兒已經在酒裡兌了水，喝起來早就不是那個味了。男人們開始愛找碴吵架。姑娘們被粗魯地強吻，一雙雙手往她們胸口亂摸，她們生怕出更糟的事，紛紛抽身溜走了。泥瓦匠大塊頭路易徹底醉倒，在地板上爬來爬去，學狗叫著裝狗。旁人看煩了，趁他爬過身邊時朝他踢上幾腳。人們互相抓著胳膊，開始絮絮叨叨地吐露心事，一旦沒人聽就惱火起來。人群漸漸散了。曼努埃爾和另一個賭徒穿過馬路去了阿拉伯人開的小酒館，那裡的牌局會一直打到天亮。查理忽然向F夫人借了三十法郎便不見了蹤影，多半是上妓院去了。男人們陸續喝乾杯底，簡短地打聲招呼「各位先生、女士！」，各自回房睡覺。"
+        },
+        {
+          "en": "By half past one the last drop of pleasure had evaporated, leaving nothing but headaches. We perceived that we were not splendid inhabitants of a splendid world, but a crew of underpaid workmen grown squalidly and dismally drunk. We went on swallowing the wine, but it was only from habit, and the stuff seemed suddenly nauseating. One's head had swollen up like a balloon, the floor rocked, one's tongue and lips were stained purple. At last it was no use keeping it up any longer. Several men went out into the yard behind the bistro and were sick. We crawled up to bed, tumbled down half dressed, and stayed there ten hours.",
+          "zh": "到了凌晨一點半，最後一滴歡愉也揮發殆盡，只剩下滿腦袋的頭痛。我們這才看清，自己並不是什麼美好世界裡光彩照人的居民，不過是一群薪水微薄、醉得齷齪又淒涼的苦力罷了。我們還在往嘴裡灌酒，卻純粹出於習慣，那東西突然變得令人作嘔。腦袋脹得像個氣球，地板搖搖晃晃，舌頭和嘴唇都染成了紫色。終於，再也撐不下去了。幾個男人走到小酒館後面的院子裡嘔吐。我們爬上樓去，衣裳脫了一半就倒在床上，一覺睡上十個鐘頭。"
+        },
+        {
+          "en": "Most of my Saturday nights went in this way. On the whole, the two hours when one was perfectly and wildly happy seemed worth the subsequent headache. For many men in the quarter, unmarried and with no future to think of, the weekly drinking-bout was the one thing that made life worth living.",
+          "zh": "我的大多數週六之夜都是這樣度過的。總的說來，那兩個鐘頭純粹而狂放的快樂，似乎足以抵消隨之而來的頭痛。對於這街區許多未婚、也沒有前途可想的男人來說，每週一次的豪飲，就是讓生活還值得過下去的唯一理由。"
+        }
+      ]
     },
     {
       "number": 18,
       "roman": "XVIII",
       "part": "paris",
-      "available": false,
-      "title_en": "Charlie's Story",
-      "title_zh": "查理的醉後長談",
+      "available": true,
+      "title_en": "Charlie's Tale of the Maternity Hospital",
+      "title_zh": "查理的產院奇談",
       "wordCount": 821,
       "readingMinutes": 4,
       "illustration": null,
-      "vignette": "nib",
-      "paragraphs": []
+      "vignette": "emigre",
+      "paragraphs": [
+        {
+          "en": "CHARLIE told us a good story one Saturday night in the bistro. Try and picture him—drunk, but sober enough to talk consecutively. He bangs on the zinc bar and yells for silence:",
+          "zh": "有個週六夜裡，查理在小酒館給我們講了一個精彩的故事。試著想像一下他的模樣——喝醉了，但還夠清醒，能有條不紊地說下去。他拍打著鋅皮吧台，高聲要大家安靜："
+        },
+        {
+          "en": "'Silence, messieurs et dames—silence, I implore you! Listen to this story, that I am about to tell you. A memorable story, an instructive story, one of the souvenirs of a refined and civilized life. Silence, messieurs et dames!",
+          "zh": "「安靜，各位先生女士——安靜，我懇求你們！聽聽我接下來要講的這個故事。一個令人難忘的故事，一個發人深省的故事，一段高雅文明生活的珍貴回憶。安靜，各位先生女士！"
+        },
+        {
+          "en": "'It happened at a time when I was hard up. You know what that is like —how damnable, that a man of refinement should ever be in such a condition. My money had not come from home; I had pawned everything, and there was nothing open to me except to work, which is a thing I will not do. I was living with a girl at the time—Yvonne her name was—a great half-witted peasant girl like Azaya there, with yellow hair and fat legs. The two of us had eaten nothing in three days. Mon Dieu, what sufferings! The girl used to walk up and down the room with her hands on her belly, howling like a dog that she was dying of starvation. It was terrible.",
+          "zh": "「這事發生在我手頭拮据的時候。你們都知道那是什麼滋味——一個有教養的人竟然淪落到這步田地，多麼可惡。家裡寄的錢還沒到；我把能當的東西全當光了，除了去幹活以外別無出路，而幹活這檔子事我可是絕不幹的。當時我正和一個姑娘同居——她叫伊馮娜——就像那邊的阿扎雅一樣，是個蠢笨高大的鄉下丫頭，一頭黃髮，兩條粗腿。我們倆已經整整三天沒吃過東西了。我的天啊，那真是受罪！那丫頭總在屋裡踱來踱去，雙手捧著肚子，像狗一樣嚎叫著說自己快餓死了。簡直慘不忍睹。"
+        },
+        {
+          "en": "'But to a man of intelligence nothing is impossible. I propounded to myself the question, \"What is the easiest way to get money without working?\" And immediately the answer came: \"To get money easily one must be a woman. Has not every woman something to sell?\" And then, as I lay reflecting upon the things I should do if I were a woman, an idea came into my head. I remembered the Government maternity hospitals—you know the Government maternity hospitals? They are places where women who are enceinte are given meals free and no questions are asked. It is done to encourage childbearing. Any woman can go there and demand a meal, and she is given it immediately.",
+          "zh": "「不過，對有頭腦的人來說，沒有什麼是不可能的。我向自己提出了一個問題：『不幹活又能輕鬆弄到錢的最簡單辦法是什麼？』答案立刻浮現：『想輕鬆弄到錢，就得當女人。哪個女人身上沒有點東西可賣呢？』接著，我躺著琢磨如果自己是女人該做些什麼，腦子裡忽然靈光一閃。我想起了政府辦的產科醫院——你們知道政府辦的產科醫院吧？那些地方免費給懷有身孕的婦女提供飯菜，而且什麼也不問。這是為了鼓勵生育。任何女人都可以走進去討飯吃，立刻就能端上來。"
+        },
+        {
+          "en": "'\"Mon Dieu!\" I thought, \"if only I were a woman! I would eat at one of those places every day. Who can tell whether a woman is enceinte or not, without an examination?\"",
+          "zh": "「『我的天啊！』我心想，『要是我也是個女人就好了！我肯定天天上那兒吃飯去。不經過檢查，誰看得出來一個女人到底懷沒懷孕？』"
+        },
+        {
+          "en": "'I turned to Yvonne. \"Stop that insufferable bawling.\" I said, \"I have thought of a way to get food.\"",
+          "zh": "「我轉身對伊馮娜說：『別再那樣鬼哭狼嚎了，真叫人受不了。我想出弄吃的辦法了。』"
+        },
+        {
+          "en": "'\"How?\" she said.",
+          "zh": "「『什麼辦法？』她問。"
+        },
+        {
+          "en": "'\"It is simple,\" I said. \"Go to the Government maternity hospital. Tell them you are enceinte and ask for food. They will give you a good meal and ask no questions.\"",
+          "zh": "「『很簡單，』我說，『你去政府辦的產科醫院。告訴他們你懷有身孕，跟他們要飯吃。他們會給你一頓好飯，而且什麼也不多問。』"
+        },
+        {
+          "en": "'Yvonne was appalled. \"Mais mon Dieu,\" she cried, \"I am not enceinte!\"",
+          "zh": "「伊馮娜大驚失色。『可天哪，』她叫道，『我又沒懷孕！』"
+        },
+        {
+          "en": "'\"Who cares?\" I said. \"That is easily remedied. What do you need except a cushion—two cushions if necessary? It is an inspiration from heaven, ma chère. Don't waste it.\"",
+          "zh": "「『誰在乎呢？』我說，『這很容易解決。除了塞一個靠墊——必要時塞兩個——還需要什麼？這是上天賜予的靈感，親愛的。別浪費了。』"
+        },
+        {
+          "en": "'Well, in the end I persuaded her, and then we borrowed a cushion and I got her ready and took her to the maternity hospital. They received her with open arms. They gave her cabbage soup, a ragout of beef, a puree of potatoes, bread and cheese and beer, and all kinds of advice about her baby. Yvonne gorged till she almost burst her skin, and managed to slip some of the bread and cheese into her pocket for me. I took her there every day until I had money again. My intelligence had saved us.",
+          "zh": "「總之，最後我說服了她，接著我們借來一個靠墊，我替她打扮妥當，帶她去了產科醫院。他們張開雙臂歡迎她。他們給她端上捲心菜湯、燉牛肉、馬鈴薯泥、麵包、乳酪和啤酒，還叮囑了各種關於肚裡寶寶的注意事項。伊馮娜狼吞虎嚥，差點把肚皮撐破，還設法偷偷往口袋裡塞了些麵包和乳酪帶給我。我天天帶她去那兒吃，直到我手頭又寬裕起來。是我的聰明才智救了我們倆。"
+        },
+        {
+          "en": "'Everything went well until a year later. I was with Yvonne again, and one day we were walking down the Boulevard Port Royal, near the barracks. Suddenly Yvonne's mouth fell open, and she began turning red and white, and red again.",
+          "zh": "「一切順風順水，直到一年以後。我又和伊馮娜在一起，有一天我們正沿著軍營附近的皇家港大道散步。突然間，伊馮娜張大了嘴，臉色一陣紅一陣白，接著又漲得通紅。"
+        },
+        {
+          "en": "'\"Mon Dieu!\" she cried, \"look at that who is coming! It is the nurse who was in charge at the maternity hospital. I am ruined!\"",
+          "zh": "「『我的天啊！』她驚呼道，『瞧那邊走過來的是誰！是產科醫院負責管事的那位護士。我完了！』"
+        },
+        {
+          "en": "'\"Quick!\" I said, \"run!\" But it was too late. The nurse had recognized Yvonne, and she came straight up to us, smiling. She was a big fat woman with a gold pince-nez and red cheeks like the cheeks of an apple. A motherly, interfering kind of woman.",
+          "zh": "「『快！』我說，『快跑！』可已經太遲了。那位護士認出了伊馮娜，面帶微笑徑直朝我們走來。她是個高大肥胖的婦人，架著一副金邊夾鼻眼鏡，兩頰紅撲撲的像蘋果。那種充滿母愛又愛管閒事的婦人。"
+        },
+        {
+          "en": "'\"I hope you are well, ma petite?\" she said kindly. \"And your baby, is he well too? Was it a boy, as you were hoping?\"",
+          "zh": "「『希望你一切都好呀，小姑娘？』她親切地說，『你的寶寶也好嗎？是如你所願生了個男孩嗎？』"
+        },
+        {
+          "en": "'Yvonne had begun trembling so hard that I had to grip her arm. \"No,\" she said at last.",
+          "zh": "「伊馮娜已經抖得厲害，我不得不緊緊抓住她的胳膊。『不是，』她好不容易擠出這句話。"
+        },
+        {
+          "en": "'\"Ah, then, évidemment, it was a girl?\"",
+          "zh": "「『啊，那麼顯然是個女孩囉？』"
+        },
+        {
+          "en": "'Thereupon Yvonne, the idiot, lost her head completely. \"No,\" she actually said again!",
+          "zh": "「就在這時，伊馮娜這個蠢貨徹底亂了方寸。『不是，』她居然又說了一遍！"
+        },
+        {
+          "en": "'The nurse was taken aback. \"Comment!\" she exclaimed, \"neither a boy nor a girl! But how can that be?\"",
+          "zh": "「護士愣住了。『什麼！』她驚呼道，『既不是男孩，也不是女孩！這怎麼可能呢？』"
+        },
+        {
+          "en": "'Figure to yourselves, messieurs et dames, it was a dangerous moment. Yvonne had turned the colour of a beetroot and she looked ready to burst into tears; another second and she would have confessed everything. Heaven knows what might have happened. But as for me, I had kept my head; I stepped in and saved the situation.",
+          "zh": "「各位先生女士，你們想像一下，那是何等危急的關頭。伊馮娜的臉紅得像顆甜菜根，眼看就要放聲大哭；再過一秒鐘，她就會全盤招認。天曉得會鬧出什麼亂子來。至於我，我始終保持冷靜；我走上前去，挽救了局面。"
+        },
+        {
+          "en": "'\"It was twins,\" I said calmly.",
+          "zh": "「『是雙胞胎，』我鎮定地說。"
+        },
+        {
+          "en": "'\"Twins!\" exclaimed the nurse. And she was so pleased that she took Yvonne by the shoulders and embraced her on both cheeks, publicly.",
+          "zh": "「『雙胞胎！』護士驚喜地喊道。她高興極了，當街扶住伊馮娜的雙肩，在她左右臉頰上各親了一口。"
+        },
+        {
+          "en": "'Yes, twins...'",
+          "zh": "「是啊，雙胞胎……」"
+        }
+      ]
     },
     {
       "number": 19,
       "roman": "XIX",
       "part": "paris",
-      "available": false,
-      "title_en": "Boris Disappears",
-      "title_zh": "鮑里斯不告而別",
+      "available": true,
+      "title_en": "Opening the Auberge",
+      "title_zh": "客棧開張",
       "wordCount": 1856,
       "readingMinutes": 8,
       "illustration": null,
-      "vignette": "nib",
-      "paragraphs": []
+      "vignette": "bureau",
+      "paragraphs": [
+        {
+          "en": "ONE day, when we had been at the Hôtel X five or six weeks, Boris disappeared without notice. In the evening I found him waiting for me in the Rue de Rivoli. He slapped me gaily on the shoulder.",
+          "zh": "我們在 X 大飯店待了五、六個星期後，有一天，鮑里斯不告而別。到了晚上，我在里沃利街發現他正等著我。他興高采烈地拍了拍我的肩膀。"
+        },
+        {
+          "en": "'Free at last, mon ami! You can give notice in the morning. The Auberge opens tomorrow.'",
+          "zh": "「終於自由了，老朋友！你明早就可以辭職了。客棧明天開張。」"
+        },
+        {
+          "en": "'Tomorrow?'",
+          "zh": "「明天？」"
+        },
+        {
+          "en": "'Well, possibly we shall need a day or two to arrange things. But, at any rate, no more cafeteria! Nous sommes lancés, mon ami! My tail coat is out of pawn already.'",
+          "zh": "「嗯，也許我們還需要一兩天收拾一下。但不管怎麼說，再也不用待在自助餐廳了！我們總算時來運轉了，老朋友！我的燕尾服已經從當鋪贖出來了。」"
+        },
+        {
+          "en": "His manner was so hearty that I felt sure there was something wrong, and I did not at all want to leave my safe and comfortable job at the hotel. However, I had promised Boris, so I gave notice, and the next morning at seven went down to the Auberge de Jehan Cottard. It was locked, and I went in search of Boris, who had once more bolted from his lodgings and taken a room in the rue de la Croix Nivert. I found him asleep, together with a girl whom he had picked up the night before, and who he told me was 'of a very sympathetic temperament.' As to the restaurant, he said that it was all arranged; there were only a few little things to be seen to before we opened.",
+          "zh": "他這副熱絡勁兒反而讓我覺得肯定出了什麼岔子，我其實一點也不想辭掉飯店裡那份安穩又舒坦的差事。不過既然答應了鮑里斯，我還是辭了職，第二天早上七點便前往約翰・科塔德客棧。店門鎖著，我只好去找鮑里斯；他又一次從原本的住處溜之大吉，在克魯瓦・尼維爾街租了間房。我找到他時，他還在睡覺，身邊躺著個前一天晚上搭訕回來的姑娘，他說這姑娘「性情非常溫柔體貼」。至於餐廳的事，他說一切都安排妥當了，開張前只剩幾件小事要處理一下。"
+        },
+        {
+          "en": "At ten I managed to get Boris out of bed, and we unlocked the restaurant. At a glance I saw what the 'few little things' amounted to. It was briefly this: that the alterations had not been touched since our last visit. The stoves for the kitchen had not arrived, the water and electricity had not been laid on, and there was all manner of painting, polishing and carpentering to be done. Nothing short of a miracle could open the restaurant within ten days, and by the look of things it might collapse without even opening. It was obvious what had happened. The patron was short of money, and he had engaged the staff (there were four of us) in order to use us instead of workmen. He would be getting our services almost free, for waiters are paid no wages, and though he would have to pay me, he would not be feeding me till the restaurant opened. In effect, he had swindled us of several hundred francs by sending for us before the restaurant was open. We had thrown up a good job for nothing.",
+          "zh": "到了十點，我總算把鮑里斯從床上拉起來，兩人一起打開了餐廳的門。我只看了一眼，就明白所謂的「幾件小事」是怎麼回事了。簡單說就是：自從我們上次來過之後，裝修壓根兒沒動過。廚房的爐灶還沒送到，水電也沒接通，刷漆、打蠟、木工活更是樣樣等著做。除非天降奇蹟，否則這家餐廳十天之內根本開不了張；照這光景看來，說不定還沒開張就先倒閉了。事情顯而易見：老闆手頭拮据，就把我們四個員工提前招來，拿我們當免費裝修工使喚。他用我們幾乎不花錢，因為侍者本來就沒有底薪，而他雖然得付我工錢，在餐廳開張之前卻不用管我的飯。實際上，他提前把我們叫來，等於騙走了我們好幾百法郎。我們白白丟了一份好差事。"
+        },
+        {
+          "en": "Boris, however, was full of hope. He had only one idea in his head, namely, that here at last was a chance of being a waiter and wearing a tail coat once more. For this he was quite willing to do ten days' work unpaid, with the chance of being left jobless in the end. 'Patience!' he kept saying. 'That will arrange itself. Wait till the restaurant opens, and we'll get it all back. Patience, mon ami!'",
+          "zh": "然而鮑里斯卻滿懷希望。他腦子裡只有一個念頭：終於有機會再次當上侍者、穿上燕尾服了。為了這個，他情願白幹十天活，哪怕最後落得失業也無所謂。「耐心點！」他嘴裡不停地說，「事情自然會安排妥當的。等餐廳一開張，這些全都賺回來了。耐心點，老朋友！」"
+        },
+        {
+          "en": "We needed patience, for days passed and the restaurant did not even progress towards opening. We cleaned out the cellars, fixed the shelves, distempered the walls, polished the woodwork, whitewashed the ceiling, stained the floor; but the main work, the plumbing and gas-fitting and electricity, was still not done, because the patron could not pay the bills. Evidently he was almost penniless, for he refused the smallest charges, and he had a trick of swiftly disappearing when asked for money. His blend of shiftiness and aristocratic manners made him very hard to deal with. Melancholy duns came looking for him at all hours, and by instruction we always told them that he was at Fontainebleau, or Saint Cloud, or some other place that was safely distant. Meanwhile, I was getting hungrier and hungrier. I had left the hotel with thirty francs, and I had to go back immediately to a diet of dry bread. Boris had managed in the beginning to extract an advance of sixty francs from the patron, but he had spent half of it, in redeeming his waiter's clothes, and half on the girl of sympathetic temperament. He borrowed three francs a day from Jules, the second waiter, and spent it on bread. Some days we had not even money for tobacco.",
+          "zh": "我們的確需要耐心，因為一天天過去，餐廳連開張的邊兒都沒沾上。我們清理了地窖、修好架子、刷了牆、擦亮木器、粉刷了天花板、給地板上了色；可最關鍵的水管、煤氣和電線還是沒動靜，因為老闆付不起帳單。他顯然已經身無分文，連最小筆的開銷都拒付，而且練就了一套絕活，只要有人來要錢，他便迅速溜之大吉。他那種油滑狡黠又帶著貴族派頭的做派，讓人極難應付。神情憂鬱的債主們隨時上門找他，而我們奉命一律回答說他去了楓丹白露、聖克盧，或是某個遠得安全的地方。與此同時，我的肚子越來越餓。我離開飯店時身上只有三十法郎，立刻又得回到啃乾麵包的日子。鮑里斯起初設法從老闆那裡預支了六十法郎，但一半拿去贖回侍者制服，另一半花在了那位性情溫柔體貼的姑娘身上。他每天向二號侍者儒勒借三個法郎買麵包吃。有好幾天，我們連買菸草的錢都沒有。"
+        },
+        {
+          "en": "Sometimes the cook came to see how things were getting on, and when she saw that the kitchen was still bare of pots and pans she usually wept. Jules, the second waiter, refused steadily to help with the work. He was a Magyar, a little dark, sharp-featured fellow in spectacles, and very talkative; he had been a medical student, but had abandoned his training for lack of money. He had a taste for talking while other people were working, and he told me all about himself and his ideas. It appeared that he was a Communist, and had various strange theories (he could prove to you by figures that it was wrong to work), and he was also, like most Magyars, passionately proud. Proud and lazy men do not make good waiters. It was Jules's dearest boast that once when a customer in a restaurant had insulted him, he had poured a plate of hot soup down the customer's neck, and then walked straight out without even waiting to be sacked.",
+          "zh": "廚娘偶爾會過來看看進度，每回見廚房裡依然連個鍋碗瓢盆都沒有，她通常都會掉下眼淚。二號侍者儒勒則始終拒絕幫忙幹活。他是個馬札爾人，個子矮小、膚色黝黑、五官銳利，戴著一副眼鏡，極愛說話；他原本是醫學院學生，後來因為沒錢而輟學。他最喜歡在別人幹活的時候高談闊論，把自己的身世和想法全告訴了我。原來他是個共產黨員，滿腦子古怪理論——他能用數字向你證明幹活是不對的——同時他也像大多數馬札爾人一樣，有著近乎偏執的自尊心。驕傲又懶惰的人當不了好侍者。儒勒最引以為豪的事蹟，是有一次在餐廳裡被顧客羞辱，他直接把一盤熱湯扣在人家脖子上，連等著被開除都懶得等，轉身揚長而去。"
+        },
+        {
+          "en": "As each day went by Jules grew more and more enraged at the trick the patron had played on us. He had a spluttering, oratorical way of talking. He used to walk up and down shaking his fist, and trying to incite me not to work:",
+          "zh": "日子一天天過去，儒勒對老闆耍的這套花招越發憤怒。他說起話來唾沫橫飛，宛如演說家。他常一邊來回踱步、揮舞拳頭，一邊企圖煽動我罷工："
+        },
+        {
+          "en": "'Put that brush down, you fool! You and I belong to proud races; we don't work for nothing, like these damned Russian serfs. I tell you, to be cheated like this is torture to me. There have been times in my life, when someone has cheated me even of five sous, when I have vomited—yes, vomited with rage.",
+          "zh": "「把刷子放下，你這個傻瓜！你我都是高傲民族的子孫，咱們可不白幹活，不像這些該死的俄國農奴。我告訴你，被人這麼騙，對我來說簡直是酷刑。我這輩子有過幾次，哪怕只被人騙了五個蘇，都能氣得嘔吐——沒錯，氣得直吐！」"
+        },
+        {
+          "en": "'Besides, mon vieux, don't forget that I'm a Communist. À bas la bourgeoisie! Did any man alive ever see me working when I could avoid it? No. And not only I don't wear myself out working, like you other fools, but I steal, just to show my independence. Once I was in a restaurant where the patron thought he could treat me like a dog. Well, in revenge I found out a way to steal milk from the milk-cans and seal them up again so that no one should know. I tell you I just swilled that milk down night and morning. Every day I drank four litres of milk, besides half a litre of cream. The patron was at his wits' end to know where the milk was going. It wasn't that I wanted milk, you understand, because I hate the stuff; it was principle, just principle.",
+          "zh": "「再說了，老兄，別忘了我是共產黨員。打倒資產階級！這世上有誰見過我能躲懶的時候還去幹活？沒有。我不但不像你們這些傻瓜一樣累死累活，我還偷東西，就為了彰顯我的獨立人格。有一次我在一家餐廳，老闆以為可以把我當狗使喚。好啊，為了報復，我摸出了從牛奶桶裡偷奶的法子，偷完還能原封不動封回去，誰都看不出來。我告訴你，我早晚就那麼大口猛灌，每天喝四公升牛奶，外加半公升鮮奶油。老闆急得團團轉，怎麼也想不通牛奶都去哪兒了。你明白，我並不是想喝奶，我其實討厭這玩意兒；這是原則問題，純粹是原則問題。"
+        },
+        {
+          "en": "'Well, after three days I began to get dreadful pains in my belly, and I went to the doctor. \"What have you been eating?\" he said. I said: \"I drink four litres of milk a day, and half a litre of cream.\" \"Four litres!\" he said. \"Then stop it at once. You'll burst if you go on.\" \"What do I care?\" I said. \"With me principle is everything. I shall go on drinking that milk, even if I do burst.\"",
+          "zh": "「結果三天後，我肚子劇痛難忍，只好去看醫生。『你都吃了什麼？』醫生問。我說：『我每天喝四公升牛奶，外加半公升鮮奶油。』『四公升！』他叫道，『立刻給我停下來，再這麼喝下去你會撐爆的。』『我才不在乎！』我說，『對我而言，原則高於一切。就算撐爆，我也要繼續喝下去。』"
+        },
+        {
+          "en": "'Well, the next day the patron caught me stealing milk. \"You're sacked,\" he said; \"you leave at the end of the week.\" \"Pardon, monsieur,\" I said, \"I shall leave this morning.\" \"No, you won't,\" he said, \"I can't spare you till Saturday.\" \"Very well, mon patron,\" I thought to myself, \"we'll see who gets tired of it first.\" And then I set to work to smash the crockery. I broke nine plates the first day and thirteen the second; after that the patron was glad to see the last of me.",
+          "zh": "「到了第二天，老闆當場抓到我偷牛奶。『你被開除了，』他說，『這個週末就走人。』『對不起，先生，』我說，『我今天上午就走。』『不行，』他說，『星期六之前我離不開你。』『好極了，老闆大人，』我心想，『咱們走著瞧，看誰先受不了。』接著我就開始砸盤子。第一天砸了九個，第二天砸了十三個；這下老闆可巴不得我趕緊滾蛋了。"
+        },
+        {
+          "en": "'Ah, I'm not one of your Russian moujiks...'",
+          "zh": "「哼，我可不是你們這些任人擺布的俄國農奴……」"
+        },
+        {
+          "en": "Ten days passed. It was a bad time. I was absolutely at the end of my money, and my rent was several days overdue. We loafed about the dismal empty restaurant, too hungry even to get on with the work that remained. Only Boris now believed that the restaurant would open. He had set his heart on being maître d'hôtel, and he invented a theory that the patron's money was tied up in shares and he was waiting a favourable moment for selling. On the tenth day I had nothing to eat or smoke, and I told the patron that I could not continue working without an advance on my wages. As blandly as usual, the patron promised the advance, and then, according to his custom, vanished. I walked part of the way home, but I did not feel equal to a scene with Madame F. over the rent, so I passed the night on a bench on the boulevard. It was very uncomfortable—the arm of the seat cuts into your back—and much colder than I had expected. There was plenty of time, in the long boring hours between dawn and work, to think what a fool I had been to deliver myself into the hands of these Russians.",
+          "zh": "十天過去了。那段日子真難熬。我已經徹底山窮水盡，房租也拖欠了好幾天。我們在這間陰冷空蕩的餐廳裡無所事事地晃蕩，餓得連剩下那點活兒都沒力氣幹了。這時候，只剩下鮑里斯還相信餐廳開得成。他一門心思想當餐廳領班，還編出一套說法，稱老闆的錢都壓在股票裡，正等著合適的時機拋售。到了第十天，我沒東西吃也沒菸抽，便告訴老闆，不預支工錢我就幹不下去了。老闆依舊溫文爾雅地一口答應，然後照例人間蒸發。我往回走了一段路，實在沒精力去應付 F 太太催房租的場面，只好在林蔭大道的長椅上過了一夜。那椅子極不舒服——扶手硌得後背生疼——而且夜裡比我想像的冷得多。在黎明到上工之間那段漫長乏味的鐘點裡，我有的是時間反省自己有多愚蠢，竟然把自己交到這幫俄國人手裡。"
+        },
+        {
+          "en": "Then, in the morning, the luck changed. Evidently the patron had come to an understanding with his creditors, for he arrived with money in his pockets, set the alterations going, and gave me my advance. Boris and I bought macaroni and a piece of horse's liver, and had our first hot meal in ten days.",
+          "zh": "然而到了早晨，運氣突然轉好了。老闆顯然跟債主達成了某種協議，兜裡揣著錢來了，讓裝修動起了工，還給了我預支的工錢。鮑里斯和我買了通心粉和一塊馬肝，吃上了十天以來的第一頓熱飯。"
+        },
+        {
+          "en": "The workmen were brought in and the alterations made, hastily and with incredible shoddiness. The tables, for instance, were to be covered with baize, but when the patron found that baize was expensive he bought instead disused army blankets, smelling incorrigibly of sweat. The table cloths (they were check, to go with the 'Norman' decorations) would cover them, of course. On the last night we were at work till two in the morning, getting things ready. The crockery did not arrive till eight, and, being new, had all to be washed. The cutlery did not arrive till the next morning, nor the linen either, so that we had to dry the crockery with a shirt of the patron's and an old pillowslip belonging to the concierge. Boris and I did all the work. Jules was skulking, and the patron and his wife sat in the bar with a dun and some Russian friends, drinking success to the restaurant. The cook was in the kitchen with her head on the table, crying, because she was expected to cook for fifty people, and there were not pots and pans enough for ten. About midnight there was a fearful interview with some duns, who came intending to seize eight copper saucepans which the patron had obtained on credit. They were bought off with half a bottle of brandy.",
+          "zh": "工人們進場後，倉促而極其草率地完成了裝修。比方說，餐桌原本應該鋪上厚呢絨，可老闆發現呢絨太貴，便改買了一批廢棄的軍毯，上面散發著無論如何也散不掉的汗臭味。當然，鋪上格子桌布（用來配「諾曼第」風格的裝潢）就能遮住了。開張前夜，我們忙到凌晨兩點才把一切準備妥當。餐具晚上八點才送到，全是新的，得一一清洗。刀叉和桌布直到第二天早上才到，於是我們只好拿老闆的一件襯衫和門房的一個舊枕套來擦乾盤子。所有的活全是鮑里斯和我幹的。儒勒躲著偷懶，老闆夫婦則和一個債主以及幾位俄國朋友坐在吧檯裡，舉杯祝賀餐廳生意興隆。廚娘趴在廚房桌子上哭，因為她要準備五十人份的飯菜，廚房裡的鍋具卻連十人份都不夠。午夜時分，還有一場驚心動魄的談判：幾個債主找上門來，打算扣押老闆賒帳買來的八口銅平底鍋。最後用半瓶白蘭地才把他們打發走了。"
+        },
+        {
+          "en": "Jules and I missed the last Métro home and had to sleep on the floor of the restaurant. The first thing we saw in the morning were two large rats sitting on the kitchen table, eating from a ham that stood there. It seemed a bad omen, and I was surer than ever that the Auberge de Jehan Cottard would turn out a failure.",
+          "zh": "儒勒和我錯過了末班地鐵，只好睡在餐廳地板上。第二天早上我們睜眼看到的第一幅景象，就是兩隻碩大的老鼠蹲在廚房餐桌上，啃食著擺在那裡的一塊火腿。這似乎是個不祥之兆，我比以往任何時候都更確信，約翰・科塔德客棧注定要一敗塗地。"
+        }
+      ]
     },
     {
       "number": 20,
       "roman": "XX",
       "part": "paris",
-      "available": false,
-      "title_en": "The Auberge de Jehan Cottard",
-      "title_zh": "約翰・科塔德客棧的廚房",
+      "available": true,
+      "title_en": "Seventeen Hours a Day",
+      "title_zh": "日工十七小時",
       "wordCount": 2141,
       "readingMinutes": 10,
-      "illustration": null,
-      "vignette": "nib",
-      "paragraphs": []
+      "illustration": {
+        "src": "./illustrations/ch20.jpg",
+        "caption_zh": "約翰・科塔德客棧的午夜廚房",
+        "caption_en": "Midnight in the Auberge Kitchen"
+      },
+      "vignette": null,
+      "paragraphs": [
+        {
+          "en": "THE patron had engaged me as kitchen plongeur; that is, my job was to wash up, keep the kitchen clean, prepare vegetables, make tea, coffee and sandwiches, do the simpler cooking, and run errands. The terms were, as usual, five hundred francs a month and food, but I had no free day and no fixed working hours. At the Hôtel X I had seen catering at its best, with unlimited money and good organization. Now, at the Auberge, I learned how things are done in a thoroughly bad restaurant. It is worth describing, for there are hundreds of similar restaurants in Paris, and every visitor feeds in one of them occasionally.",
+          "zh": "老闆僱我當廚房洗碗工；也就是說，我的工作是洗碗、打掃廚房、處理蔬菜、泡茶煮咖啡、做三明治、做些簡單的烹飪，外加跑腿。待遇跟往常一樣，月薪五百法郎外加包吃，但沒有休假日，也沒有固定的工時。在 X 大飯店，我見識過餐飲業最講究的一面——資金充裕、組織井然。如今在這家客棧，我又見識了一家徹頭徹尾的蹩腳餐廳是怎麼運作的。這很值得記上一筆，因為巴黎有幾百家類似的餐廳，每個遊客都難免偶爾會光顧其中一家。"
+        },
+        {
+          "en": "I should add, by the way, that the Auberge was not the ordinary cheap eating-house frequented by students and workmen. We did not provide an adequate meal at less than twenty-five francs, and we were picturesque and artistic, which sent up our social standing. There were the indecent pictures in the bar, and the Norman decorations—sham beams on the walls, electric lights done up as candlesticks, 'peasant' pottery, even a mounting-block at the door—and the patron and the head waiter were Russian officers, and many of the customers tided Russian refugees. In short, we were decidedly chic.",
+          "zh": "順帶一提，這家客棧並不是學生和工人常去的那種普通廉價小飯館。在我們這兒，沒花上二十五法郎是吃不飽一頓像樣的飯的；況且我們裝潢別緻、富有藝術氣息，這大大抬高了餐廳的格調。吧檯掛著香豔的畫作，店裡是諾曼第風格的布置——牆上有假木梁、電燈做成燭台的模樣，擺著「農舍風」陶器，門口甚至還放了塊上馬石——老闆和領班都是俄國軍官，顧客裡也有不少有頭銜的俄國流亡貴族。總而言之，我們這家店顯得相當時髦雅致。"
+        },
+        {
+          "en": "Nevertheless, the conditions behind the kitchen door were suitable for a pigsty. For this is what our service arrangements were like.",
+          "zh": "然而，廚房門後的環境卻只配拿來當豬圈。我們的後廚設備就是這副模樣："
+        },
+        {
+          "en": "The kitchen measured fifteen feet long by eight broad, and half this space was taken up by the stoves and tables. All the pots had to be kept on shelves out of reach, and there was only room for one dustbin. This dustbin used to be crammed full by midday, and the floor was normally an inch deep in a compost of trampled food.",
+          "zh": "廚房長十五英尺，寬八英尺，其中一半空間還被爐灶和桌子佔滿了。所有的鍋子都得塞在伸手夠不著的高架子上，地上只擺得下一個垃圾桶。這垃圾桶不到中午就會塞得滿滿當當，地板上平常總鋪著一英寸厚被踩爛的食物殘渣。"
+        },
+        {
+          "en": "For firing we had nothing but three gas-stoves, without ovens, and all joints had to be sent out to the bakery.",
+          "zh": "爐火只有三個沒有烤箱的煤氣灶，所有大塊烤肉都得送到外頭的麵包房去烤。"
+        },
+        {
+          "en": "There was no larder. Our substitute for one was a half-roofed shed in the yard, with a tree growing in the middle of it. The meat, vegetables and so forth lay there on the bare earth, raided by rats and cats.",
+          "zh": "廚房裡沒有儲藏室，用來湊合的是院子裡一個只有半邊屋頂的棚子，棚子正中央還長著一棵樹。肉類、蔬菜之類的食材就直接攤在泥地上，任憑老鼠和野貓光顧。"
+        },
+        {
+          "en": "There was no hot water laid on. Water for washing up had to be heated in pans, and, as there was no room for these on the stoves when meals were cooking, most of the plates had to be washed in cold water. This, with soft soap and the hard Paris water, meant scraping the grease off with bits of newspaper.",
+          "zh": "這裡沒有接通熱水。洗碗水得用平底鍋燒，可做飯的時候灶上根本騰不出地方放水鍋，所以大部分盤子只能用冷水洗。配上軟肥皂和巴黎的硬水，想把油膩弄掉，就得拿廢報紙去刮。"
+        },
+        {
+          "en": "We were so short of saucepans that I had to wash each one as soon as it was done with, instead of leaving them till the evening. This alone wasted probably an hour a day.",
+          "zh": "我們的平底鍋少得可憐，每用完一口我就得立刻洗出來，沒法留到晚上一起洗。光這一項，每天恐怕就要白白耗掉一個鐘頭。"
+        },
+        {
+          "en": "Owing to some scamping of expense in the installation, the electric light usually fused at eight in the evening. The patron would only allow us three candles in the kitchen, and the cook said three were unlucky, so we had only two.",
+          "zh": "由於裝電線時偷工減料，電燈通常到了晚上八點就會燒斷保險絲。老闆只肯給廚房發三根蠟燭，廚娘又說三根不吉利，於是我們就只點兩根。"
+        },
+        {
+          "en": "Our coffee-grinder was borrowed from a bistro near by, and our dustbin and brooms from the concierge. After the first week a quantity of linen did not come back from the wash, as the bill was not paid. We were in trouble with the inspector of labour, who had discovered that the staff included no Frenchmen; he had several private interviews with the patron, who, I believe, was obliged to bribe him. The electric company was still dunning us, and when the duns found that we would buy them off with apéritifs, they came every morning. We were in debt at the grocery, and credit would have been stopped, only the grocer's wife (a moustachio'd woman of sixty) had taken a fancy to Jules, who was sent every morning to cajole her. Similarly I had to waste an hour every day haggling over vegetables in the rue du Commerce, to save a few centimes.",
+          "zh": "我們的咖啡磨豆機是向附近一家小酒館借的，垃圾桶和掃帚則是向門房借的。過了第一週，因為沒付洗衣費，一大批桌布餐巾就沒從洗衣房送回來。勞工檢查員也找上了門，因為他發現店裡竟然沒有一個法國員工；他跟老闆私下談了好幾回，我想老闆八成是塞了賄賂才擺平。電力公司還在不停催債，債主們發現我們會用開胃酒打發他們後，便天天早上來報到。我們還欠著雜貨店的帳，對方早就該停止賒帳了，全靠六十歲、長著一撮小鬍子的雜貨店老闆娘看上了儒勒，於是每天早上都派儒勒去哄她開心。同樣的，為了省幾個生丁，我每天也得在商業街上花一個鐘頭跟菜販討價還價。"
+        },
+        {
+          "en": "These are the results of starting a restaurant on insufficient capital. And in these conditions the cook and I were expected to serve thirty or forty meals a day, and would later on be serving a hundred. From the first day it was too much for us. The cook's working hours were from eight in the morning till midnight, and mine from seven in the morning till half past twelve the next morning—seventeen and a half hours, almost without a break. We never had time to sit down till five in the afternoon, and even then there was no seat except the top of the dustbin. Boris, who lived near by and had not to catch the last Métro home, worked from eight in the morning till two the next morning—eighteen hours a day, seven days a week. Such hours, though not usual, are nothing extraordinary in Paris.",
+          "zh": "這就是資本不足硬開餐廳的下場。而在這樣的條件下，廚娘和我每天要應付三四十份餐點，將來還要應付一百份。從第一天起，這工作量就壓得我們喘不過氣。廚娘的工時是早上八點到午夜十二點，我則是從早上七點做到次日凌晨十二點半——整整十七個半小時，幾乎連軸轉。下午五點之前我們從沒空坐下來，就算到了五點，除了垃圾桶蓋子之外也沒有別的座位。鮑里斯住得近，不用趕末班地鐵，他從早上八點幹到凌晨兩點——每天十八個小時，一週七天無休。這樣的工時在巴黎雖不算常態，但也絕非稀奇事。"
+        },
+        {
+          "en": "Life settled at once into a routine that made the Hôtel X seem like a holiday. Every morning at six I drove myself out of bed, did not shave, sometimes washed, hurried up to the Place d'ltalie and fought for a place on the Métro. By seven I was in the desolation of the cold, filthy kitchen, with the potato skins and bones and fishtails littered on the floor, and a pile of plates, stuck together in their grease, waiting from overnight. I could not start on the plates yet, because the water was cold, and I had to fetch milk and make coffee, for the others arrived at eight and expected to find coffee ready. Also, there were always several copper saucepans to clean. Those copper saucepans are the bane of a plongeur's life. They have to be scoured with sand and bunches of chain, ten minutes to each one, and then polished on the outside with Brasso. Fortunately, the art of making them has been lost and they are gradually vanishing from French kitchens, though one can still buy them second-hand.",
+          "zh": "生活立刻陷入了一種令人麻木的常規，相較之下，X 大飯店簡直像是去度假。每天早上六點，我強迫自己從床上爬起來，不刮鬍子，有時洗把臉，匆匆趕到義大利廣場去擠地鐵。七點整，我已經置身於那間陰冷、骯髒、滿目瘡痍的廚房裡，地上散落著馬鈴薯皮、骨頭和魚尾，還有一大摞隔夜的盤子，靠著凝固的油脂黏成一團等著我。我還不能立刻洗盤子，因為水是涼的，而且我得去取牛奶、煮咖啡，因為其他人八點到店時都指望有現成的咖啡喝。此外，總有好幾口銅平底鍋要擦洗。這些銅鍋簡直是洗碗工的夢魘，得用沙子和一捆鐵鍊子用力刷洗，每口鍋要花十分鐘，外面還得用擦銅水拋光。幸好鑄造這種鍋子的手藝已經失傳，它們正漸漸從法國廚房裡消失，雖然二手市場上還是買得到。"
+        },
+        {
+          "en": "When I had begun on the plates the cook would take me away from the plates to begin skinning onions, and when I had begun on the onions the patron would arrive and send me out to buy cabbages. When I came back with the cabbages the patron's wife would tell me to go to some shop half a mile away and buy a pot of rouge; by the time I came back there would be more vegetables waiting, and the plates were still not done. In this way our incompetence piled one job on another throughout the day, everything in arrears.",
+          "zh": "等我好不容易開始洗盤子，廚娘又會把我叫去剝洋蔥；剛開始剝洋蔥，老闆就來了，打發我出去買高麗菜。等我買回高麗菜，老闆娘又叫我跑半英里外的一家店去買盒胭脂；等我買回來，又有更多蔬菜等著處理，而盤子依然還沒洗。就這樣，在我們一片混亂的低效運作下，活兒一件壓一件，從早到晚什麼事都積壓著。"
+        },
+        {
+          "en": "Till ten, things went comparatively easily, though we were working fast, and no one lost his temper. The cook would find time to talk about her artistic nature, and say did I not think Tolstoy was épatant, and sing in a fine soprano voice as she minced beef on the board. But at ten the waiters began clamouring for their lunch, which they had early, and at eleven the first customers would be arriving. Suddenly everything became hurry and bad temper. There was not the same furious rushing and yelling as at the Hôtel X, but an atmosphere of muddle, petty spite and exasperation. Discomfort was at the bottom of it. It was unbearably cramped in the kitchen, and dishes had to be put on the floor, and one had to be thinking constantly about not stepping on them. The cook's vast buttocks banged against me as she moved to and fro. A ceaseless, nagging chorus of orders streamed from her:",
+          "zh": "十點以前，氣氛還算輕鬆，雖然手腳忙個不停，倒沒人發脾氣。廚娘還有閒情逸致談談自己的藝術氣質，問我難道不覺得托爾斯泰真了不起，一邊在砧板上剁牛肉，一邊用優美的女高音唱著歌。可一到十點，侍者們便開始嚷著要吃早午餐，十一點第一批客人就會上門。氣氛驟然一變，到處都是急躁與怒火。這裡不像 X 大飯店那樣狂奔怒吼，而是瀰漫著一團混亂、刻薄的惡意與焦躁不安。歸根結底，是因為環境實在太難受了。廚房擠得令人發瘋，菜盤只好擺在地上，人得時時刻刻提防別踩上去。廚娘來回走動時，她那寬大的臀部不停撞在我身上，嘴裡連珠炮似地吐出一連串尖酸的指令："
+        },
+        {
+          "en": "'Unspeakable idiot! How many times have I told you not to bleed the beetroots? Quick, let me get to the sink! Put those knives away; get on with the potatoes. What have you done with my strainer? Oh, leave those potatoes alone. Didn't I tell you to skim the bouillon? Take that can of water off the stove. Never mind the washing up, chop this celery. No, not like that, you fool, like this. There! Look at you letting those peas boil over! Now get to work and scale these herrings. Look, do you call this plate clean? Wipe it on your apron. Put that salad on the floor. That's right, put it where I'm bound to step in it! Look out, that pot's boiling over! Get me down that saucepan. No, the other one. Put this on the grill. Throw those potatoes away. Don't waste time, throw them on the floor. Tread them in. Now throw down some sawdust; this floor's like a skating-rink. Look, you fool, that steak's burning! Mon Dieu, why did they send me an idiot for a plongeur? Who are you talking to? Do you realize that my aunt was a Russian countess?' etc. etc. etc.",
+          "zh": "「無可救藥的白痴！我告訴過你多少遍，別把甜菜根切破流汁！快讓開，讓我到水槽邊去！把那些刀收起來，快去削馬鈴薯。你把我的濾網弄哪兒去了？噢，別管那些馬鈴薯了。我不是叫你撇掉清湯上的浮油嗎？把那壺水從灶上拿下來。先別洗碗了，快把這芹菜切了。不，不是那樣切，笨蛋，要這樣！瞧！你把豌豆煮溢出來了！現在快去刮這些鯡魚的鱗。你看看，這盤子也算洗乾淨了嗎？拿你圍裙擦一擦。把那盤沙拉放地上。對，就放在我肯定會一腳踩進去的地方！小心，那鍋湯要溢出來了！把那口平底鍋給我拿下來。不是那個，是另一個。把這個放烤架上。那些馬鈴薯扔了。別浪費時間，直接扔地上，踩進地板裡算了。現在撒點木屑，這地板滑得像溜冰場！瞧，你這蠢貨，牛排都烤焦了！天哪，他們幹嘛派這麼個白痴來當我的洗碗工？你在跟誰說話呢？你知不知道我姑媽可是俄國伯爵夫人？」如此這般，沒完沒了。"
+        },
+        {
+          "en": "This went on till three o'clock without much variation, except that about eleven the cook usually had a crise de nerfs and a flood of tears. From three to five was a fairly slack time for the waiters, but the cook was still busy, and I was working my fastest, for there was a pile of dirty plates waiting, and it was a race to get them done, or partly done, before dinner began. The washing up was doubled by the primitive conditions—a cramped draining-board, tepid water, sodden cloths, and a sink that got blocked once in an hour. By five the cook and I were feeling unsteady on our feet, not having eaten or sat down since seven. We used to collapse, she on the dustbin and I on the floor, drink a bottle of beer, and apologize for some of the things we had said in the morning. Tea was what kept us going. We took care to have a pot always stewing, and drank pints during the day.",
+          "zh": "這種場面一路持續到下午三點，幾乎沒有變化，只除了十一點左右廚娘通常會歇斯底里發作一次，痛哭流涕。三點到五點對侍者來說比較清閒，但廚娘依然忙碌，我也得拼命趕工，因為堆成山的髒盤子正等著我，必須在晚餐開始前盡量洗完，至少洗掉一部分。簡陋的條件讓洗碗的工作量翻了一倍——窄小的瀝水板、溫吞的水、溼透的抹布，還有每小時就堵一次的水槽。到了五點，廚娘和我從早上七點起就沒吃過飯也沒坐過，站都站不穩了。我們倆常常就這麼癱倒下來，她坐在垃圾桶上，我坐在地板上，喝上一瓶啤酒，互相為上午說過的難聽話道個歉。撐著我們挺過來的全靠茶水。我們總在灶上溫著一壺濃茶，一整天下來要灌掉好幾品脫。"
+        },
+        {
+          "en": "At half-past five the hurry and quarrelling began again, and now worse than before, because everyone was tired out. The cook had a crise de nerfs at six and another at nine; they came on so regularly that one could have told the time by them. She would flop down on the dustbin, begin weeping hysterically, and cry out that never, no, never had she thought to come to such a life as this; her nerves would not stand it; she had studied music at Vienna; she had a bedridden husband to support, etc. etc. At another time one would have been sorry for her, but, tired as we all were, her whimpering voice merely infuriated us. Jules used to stand in the doorway and mimic her weeping. The patron's wife nagged, and Boris and Jules quarrelled all day, because Jules shirked his work, and Boris, as head waiter, claimed the larger share of the tips. Only the second day after the restaurant opened, they came to blows in the kitchen over a two-franc tip, and the cook and I had to separate them. The only person who never forgot his manners was the patron. He kept the same hours as the rest of us, but he had no work to do, for it was his wife who really managed things. His sole job, besides ordering the supplies, was to stand in the bar smoking cigarettes and looking gentlemanly, and he did that to perfection.",
+          "zh": "五點半一到，匆忙與爭吵又捲土重來，而且比上午更糟，因為每個人都累壞了。廚娘在六點會歇斯底里發作一次，九點又會發作一次，準時得幾乎可以拿來對錶。她會一屁股癱在垃圾桶上，歇斯底里地號啕大哭，喊著自己做夢也沒想到會落到這步田地；她的神經受不了了；她曾在維也納學過音樂；她還有個臥病在床的丈夫要養活，諸如此類。換作平時，旁人或許會同情她，可大家都累成這樣，她那抽抽噎噎的哭腔只讓人火冒三丈。儒勒常站在門口學她哭泣的模樣。老闆娘在一旁嘮叨不休，鮑里斯和儒勒則從早吵到晚，因為儒勒總是偷懶，而鮑里斯仗著自己是領班，硬要分走大部分小費。開張才第二天，兩人就為了一筆兩法郎的小費在廚房裡大打出手，廚娘和我好不容易才把他們拉開。唯一從不失風度的人就是老闆。他跟我們一樣從早待到晚，卻什麼活也不幹，因為真正管事的是他太太。他唯一的差事，除了訂貨之外，就是站在吧檯裡抽著菸，擺出一副紳士模樣，而這一點他確實做得無可挑剔。"
+        },
+        {
+          "en": "The cook and I generally found time to eat our dinner between ten and eleven o'clock. At midnight the cook would steal a packet of food for her husband, stow it under her clothes, and make off, whimpering that these hours would kill her and she would give notice in the morning. Jules also left at midnight, usually after a dispute with Boris, who had to look after the bar till two. Between twelve and half past I did what I could to finish the washing up. There was no time to attempt doing the work properly, and I used simply to rub the grease off the plates with table-napkins. As for the dirt on the floor, I let it lie, or swept the worst of it out of sight under the stoves.",
+          "zh": "廚娘和我通常在十點到十一點之間抽空吃晚飯。到了午夜，廚娘會偷包一份食物帶給丈夫，塞在衣服底下，嘴裡抽噎著說這工時會要了她的命、明早一定要辭職，然後溜之大吉。儒勒也是午夜下班，走前照例要跟鮑里斯吵上一架，因為鮑里斯得看吧檯看到凌晨兩點。十二點到十二點半之間，我盡力把剩下的碗洗完。根本沒時間好好洗，我通常只是拿餐巾把盤子上的油漬抹掉罷了。至於地板上的污垢，我就任它留在那兒，或者把最礙眼的部分掃到爐灶底下眼不見為淨。"
+        },
+        {
+          "en": "At half past twelve I would put on my coat and hurry out. The patron, bland as ever, would stop me as I went down the alley-way past the bar. 'Mais, mon cher monsieur, how tired you look! Please do me the favour of accepting this glass of brandy.'",
+          "zh": "十二點半，我穿上外套匆匆往外走。經過吧檯旁的過道時，老闆總會像往常一樣溫文爾雅地攔住我：「哎呀，親愛的先生，您看上去多疲憊啊！請務必賞光喝下這杯白蘭地。」"
+        },
+        {
+          "en": "He would hand me the glass of brandy as courteously as though I had been a Russian duke instead of a plongeur. He treated all of us like this. It was our compensation for working seventeen hours a day.",
+          "zh": "他把白蘭地遞給我時，那副彬彬有禮的模樣，彷彿我不是個洗碗工，而是位俄國公爵。他對我們每個人都是如此。這就是我們每天工作十七個小時所得到的補償。"
+        },
+        {
+          "en": "As a rule the last Métro was almost empty—a great advantage, for one could sit down and sleep for a quarter of an hour. Generally I was in bed by half past one. Sometimes I missed the train and had to sleep on the floor of the restaurant, but it hardly mattered, for I could have slept on cobblestones at that time.",
+          "zh": "末班地鐵通常幾乎空無一人——這是一大好處，因為我可以坐下來睡上一刻鐘。一般來說，我凌晨一點半就能躺上床。有時錯過了末班車，就得睡在餐廳的地板上，不過這也無所謂了，那時候的我就算睡在鵝卵石上照樣能入睡。"
+        }
+      ]
     },
     {
       "number": 21,
       "roman": "XXI",
       "part": "paris",
-      "available": false,
-      "title_en": "Seventeen Hours a Day",
-      "title_zh": "日復一日的十七小時工時",
+      "available": true,
+      "title_en": "Kitchen Warfare and Escape",
+      "title_zh": "廚房混戰與脫身",
       "wordCount": 1257,
       "readingMinutes": 6,
       "illustration": null,
       "vignette": "nib",
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "en": "THIS life went on for about a fortnight, with a slight increase of work as more customers came to the restaurant. I could have saved an hour a day by taking a room near the restaurant, but it seemed impossible to find time to change lodgings—or, for that matter, to get my hair cut, look at a newspaper, or even undress completely. After ten days I managed to find a free quarter of an hour, and wrote to my friend B. in London asking him if he could get me a job of some sort—anything, so long as it allowed more than five hours sleep. I was simply not equal to going on with a seventeen-hour day, though there are plenty of people who think nothing of it. When one is overworked, it is a good cure for self-pity to think of the thousands of people in Paris restaurants who work such hours, and will go on doing it, not for a few weeks, but for years. There was a girl in a bistro near my hotel who worked from seven in the morning till midnight for a whole year, only sitting down to her meals. I remember once asking her to come to a dance, and she laughed and said that she had not been farther than the street corner for several months. She was consumptive, and died about the time I left Paris.",
+          "zh": "這樣的日子過了大約兩個星期，隨著餐館裡的客人越來越多，工作量也略微增加。要是我在餐館附近租個房間，每天本來可以省下一個小時，但我似乎連搬家的時間都擠不出來——說起來，我連理髮、看報紙，甚至好好把衣服脫光睡覺的時間也沒有。過了十天，我總算抽出一刻鐘的空檔，寫信給倫敦的朋友B，問他能不能幫我找份差事——什麼工作都行，只要每天能讓我睡上超過五個小時。每天工作十七個小時，我實在吃不消了，儘管世上大有人對此不以為意。當一個人過度勞累時，想想巴黎各家餐館裡成千上萬同樣如此賣命的人，倒是治癒自憐的良方；他們這樣做不是為了幾個星期，而是為了好幾年。我旅館附近有家小酒館，裡面有個女孩整整一年從早上七點做到午夜，只有吃飯時才能坐下。我記得有一次邀她去跳舞，她笑著說自己已經好幾個月沒走得比街角更遠了。她染上了肺癆，在我離開巴黎前後就過世了。"
+        },
+        {
+          "en": "After only a week we were all neurasthenic with fatigue, except Jules, who skulked persistently. The quarrels, intermittent at first, had now become continuous. For hours' one would keep up a drizzle of useless nagging, rising into storms of abuse every few minutes. 'Get me down that saucepan, idiot!' the cook would cry (she was not tall enough to reach the shelves where the saucepans were kept). 'Get it down yourself, you old whore,' I would answer. Such remarks seemed to be generated spontaneously from the air of the kitchen.",
+          "zh": "才過了一個星期，除了始終偷懶躲清閒的儒勒之外，我們全都累得神經衰弱。爭吵起初還只是斷斷續續，如今卻成了家常便飯。一連好幾個小時，廚房裡總飄著綿綿不絕的無謂嘮叨，每隔幾分鐘就升級成狂風暴雨般的咒罵。「把那個平底鍋給我拿下來，白痴！」廚娘會喊道（她個子不夠高，夠不著放平底鍋的架子）。「妳自己拿吧，老婊子。」我會頂回去。這類話語彷彿是從廚房的空氣裡自然而然滋生出來的。"
+        },
+        {
+          "en": "We quarrelled over things of inconceivable pettiness. The dustbin, for instance, was an unending source of quarrels—whether it should be put where I wanted it, which was in the cook's way, or where she wanted it, which was between me and the sink. Once she nagged and nagged until at last, in pure spite, I lifted the dustbin up and put it out in the middle of the floor, where she was bound to trip over it.",
+          "zh": "我們爭吵的事情往往瑣碎得難以想像。比方說，垃圾桶就是個沒完沒了的爭端——到底該放在我想放的地方，也就是擋在廚娘路上的位置，還是放在她想放的地方，也就是卡在我和水槽中間。有一次她不停地唸叨，最後我純粹出於惡意，拎起垃圾桶往地板正中央一放，讓她走過去準會絆倒。"
+        },
+        {
+          "en": "'Now, you cow,' I said, 'move it yourself.'",
+          "zh": "「好了，妳這頭母牛，」我說，「自己把它搬走吧。」"
+        },
+        {
+          "en": "Poor old woman, it was too heavy for her to lift, and she sat down, put her head on the table and burst out crying. And I jeered at her. This is the kind of effect that fatigue has upon one's manners.",
+          "zh": "可憐的老婦人，垃圾桶太重了，她根本拎不動，只好坐下來，把頭埋在桌上放聲大哭。而我還在一旁嘲笑她。疲勞對一個人的教養，就是會產生這樣的影響。"
+        },
+        {
+          "en": "After a few days the cook had ceased talking about Tolstoy and her artistic nature, and she and I were not on speaking terms, except for the purposes of work, and Boris and Jules were not on speaking terms, and neither of them was on speaking terms with the cook. Even Boris and I were barely on speaking terms. We had agreed beforehand that the engueulades of working hours did not count between times; but we had called each other things too bad to be forgotten—and besides, there were no between times. Jules grew lazier and lazier, and he stole food constantly—from a sense of duty, he said. He called the rest of us jaune—blackleg—when we would not join with him in stealing. He had a curious, malignant spirit. He told me, as a matter of pride, that he had sometimes wrung a dirty dishcloth into a customer's soup before taking it in, just to be revenged upon a member of the bourgeoisie.",
+          "zh": "沒過幾天，廚娘就不再談論托爾斯泰和她的藝術天性了。她和我除了工作需要以外不再交談，鮑里斯和儒勒彼此也不說話，他們倆跟廚娘也都不來往。就連鮑里斯和我，也幾乎不再交談了。我們事先明明說好，工作時間的破口大罵下班後一筆勾銷；但我們罵出口的話實在太難聽，根本忘不掉——更何況，我們壓根就沒有下班後的閒暇時間。儒勒變得越來越懶，而且動不動就偷食物，他還說這是出於責任感。我們其餘的人不肯跟他同流合污去偷，他就罵我們是「工賊」。他有一種古怪而陰暗的性情。他曾頗為得意地告訴我，有時候在端湯給客人之前，他會把髒抹布擰幾滴水進湯裡，只為了報復資產階級。"
+        },
+        {
+          "en": "The kitchen grew dirtier and the rats bolder, though we trapped a few of them. Looking round that filthy room, with raw meat lying among refuse on the floor, and cold, clotted saucepans sprawling everywhere, and the sink blocked and coated with grease, I used to wonder whether there could be a restaurant in the world as bad as ours. But the other three all said that they had been in dirtier places. Jules took a positive pleasure in seeing things dirty. In the afternoon, when he had not much to do, he used to stand in the kitchen doorway jeering at us for working too hard:",
+          "zh": "廚房越來越髒，老鼠也越來越猖狂，雖然我們也捕到了幾隻。環顧這間污穢不堪的屋子，生肉掉在地板的垃圾堆裡，冰冷結塊的平底鍋扔得滿地都是，水槽堵住了，糊著一層厚厚的油垢，我常忍不住納悶，這世上還有沒有比我們這裡更糟糕的餐館。可另外三個人都說，他們待過更髒的地方。儒勒看到東西髒亂，簡直有種發自內心的快感。下午沒什麼事的時候，他常靠在廚房門口，嘲笑我們幹活太賣力："
+        },
+        {
+          "en": "'Fool! Why do you wash that plate? Wipe it on your trousers. Who cares about the customers? They don't know what's going on. What is restaurant work? You are carving a chicken and it falls on the floor. You apologize, you bow, you go out; and in five minutes you come back by another door—with the same chicken. That is restaurant work,' etc.",
+          "zh": "「傻瓜！你洗那個盤子幹嘛？在褲子上擦擦就行了。誰管客人死活？他們又不知道廚房裡發生了什麼。餐館這行是怎麼回事？你切雞的時候雞掉在地上，你道歉、鞠躬、退下去；五分鐘後你從另一扇門再端出來——還是同一隻雞。這就是餐館這行。」諸如此類的話不絕於耳。"
+        },
+        {
+          "en": "And, strange to say, in spite of all this filth and incompetence, the Auberge de Jehan Cottard was actually a success. For the first few days all our customers were Russians, friends of the patron, and these were followed by Americans and other foreigners—no Frenchmen. Then one night there was tremendous excitement, because our first Frenchman had arrived. For a moment our quarrels were forgotten and we all united in the effort to serve a good dinner. Boris tiptoed into the kitchen, jerked his thumb over his shoulder and whispered conspiratorially:",
+          "zh": "說來奇怪，儘管如此骯髒又毫無章法，約翰・科塔德客棧竟然生意興隆。頭幾天來的客人全是俄國人，都是老闆的朋友，接著是美國人和其他外國人——一個法國人都沒有。後來有一天晚上，店裡突然一陣轟動，因為我們的第一位法國客人上門了。那一瞬間，我們把所有爭吵都拋諸腦後，齊心協力要端出一頓好菜。鮑里斯躡手躡腳走進廚房，大拇指往身後一指，神祕兮兮地低聲說："
+        },
+        {
+          "en": "'Sh! Attention, un Français!'",
+          "zh": "「噓！小心，來了一個法國人！」"
+        },
+        {
+          "en": "A moment later the patron's wife came and whispered:",
+          "zh": "過了一會兒，老闆娘也進來低聲說："
+        },
+        {
+          "en": "'Attention, un Français! See that he gets a double portion of all vegetables.'",
+          "zh": "「小心，來了一個法國人！所有的蔬菜都要給他雙倍份量。」"
+        },
+        {
+          "en": "While the Frenchman ate, the patron's wife stood behind the grille of the kitchen door and watched the expression of his face. Next night the Frenchman came back with two other Frenchmen. This meant that we were earning a good name; the surest sign of a bad restaurant is to be frequented only by foreigners. Probably part of the reason for our success was that the patron, with the sole gleam of sense he had shown in fitting out the restaurant, had bought very sharp table-knives. Sharp knives, of course, are the secret of a successful restaurant. I am glad that this happened, for it destroyed one of my illusions, namely, the idea that Frenchmen know good food when they see it. Or perhaps we were a fairly good restaurant by Paris standards; in which case the bad ones must be past imagining.",
+          "zh": "那位法國人用餐時，老闆娘就站在廚房門的鐵柵欄後面，緊盯著他臉上的表情。隔天晚上，那位法國人又帶了另外兩個法國人回來。這意味著我們打響了名號；一家爛餐館最明顯的標誌，就是只有外國人光顧。我們之所以能成功，大概有一部分要歸功於老闆在置辦餐館用品時唯一一次閃現的精明——他買了非常鋒利的餐刀。鋒利的刀子，當然是餐館成功的秘訣。我很高興遇上這件事，因為它打破了我的一個幻想，也就是以為法國人一看就知道什麼是美食。又或者，以巴黎的標準來看，我們還算是一家相當不錯的餐館；如果真是那樣，那些糟糕的餐館肯定不堪設想。"
+        },
+        {
+          "en": "In a very few days after I had written to B he replied to say that there was a job he could get for me. It was to look after a congenital imbecile, which sounded a splendid rest cure after the Auberge de Jehan Cottard. I pictured myself loafing in the country lanes, knocking thistle-heads off with my stick, feeding on roast lamb and treacle tart, and sleeping ten hours a night in sheets smelling of lavender. B sent me a fiver to pay my passage and get my clothes out of the pawn, and as soon as the money arrived I gave one day's notice and left the restaurant. My leaving so suddenly embarrassed the patron, for as usual he was penniless, and he had to pay my wages thirty francs short. However he stood me a glass of Courvoisier '48 brandy, and I think he felt that this made up the difference. They engaged a Czech, a thoroughly competent plongeur, in my place, and the poor old cook was sacked a few weeks later. Afterwards I heard that, with two first-rate people in the kitchen, the plongeur's work had been cut down to fifteen hours a day. Below that no one could have cut it, short of modernizing the kitchen.",
+          "zh": "我寫信給B沒過幾天，他就回信說可以幫我找到一份差事，是照看一個天生癡呆的病人。在待過約翰・科塔德客棧之後，這聽起來簡直像是一趟美妙的療養假期。我想像著自己漫步在鄉間小路上，用手杖敲掉薊草的花頭，吃著烤羊肉和糖漿餡餅，每晚在散發著薰衣草香氣的床單裡睡上十個小時。B寄給我五英鎊，讓我買船票並把衣服從當鋪贖出來。錢一到，我提前一天打了招呼，便離開了餐館。我走得這麼突然，讓老闆很是窘迫，因為他照例身無分文，結果少付了我三十法郎工錢。不過他請我喝了一杯一八四八年份的拿破崙白蘭地，我想他覺得這足以彌補差額了。他們雇了一名捷克人頂替我，那是個極為能幹的洗碗工；可憐的老廚娘則在幾個星期後被解僱了。後來我聽說，廚房裡換了兩個一流的好手之後，洗碗工的工時縮短到了每天十五個小時。除非把廚房徹底現代化，否則誰也不可能再壓得更短了。"
+        }
+      ]
     },
     {
       "number": 22,
       "roman": "XXII",
       "part": "paris",
-      "available": false,
-      "title_en": "Reflections on the Plongeur",
-      "title_zh": "關於巴黎洗碗工的隨想",
+      "available": true,
+      "title_en": "The Slave of the Modern World",
+      "title_zh": "現代世界的奴隸",
       "wordCount": 1919,
       "readingMinutes": 9,
-      "illustration": null,
-      "vignette": "nib",
-      "paragraphs": []
+      "illustration": {
+        "src": "./illustrations/ch22.jpg",
+        "caption_zh": "午夜歸途上的巴黎屋頂",
+        "caption_en": "Walking Home Under Midnight Paris Roofs"
+      },
+      "vignette": null,
+      "paragraphs": [
+        {
+          "en": "FOR what they are worth I want to give my opinions about the life of a Paris plongeur. When one comes to think of it, it is strange that thousands of people in a great modern city should spend their waking hours swabbing dishes in hot dens underground. The question I am raising is why this life goes on—what purpose it serves, and who wants it to continue, and why I am not taking the merely rebellious, fainéant attitude. I am trying to consider the social significance of a plongeur's life.",
+          "zh": "不管我的看法值不值一提，我都想談談對巴黎洗碗工生涯的感想。仔細一想，在一座現代大都市裡，竟然有成千上萬的人，把醒著的時光全都耗在悶熱的地下室裡刷洗碗盤，這實在令人費解。我要提出的問題是：這樣的生活為何會延續下去？它有什麼用處？是誰希望它繼續存在？以及為什麼我並不是出於單純的叛逆或好吃懶做的態度才提出質疑。我試圖探討的，是洗碗工生涯背後的社會意義。"
+        },
+        {
+          "en": "I think one should start by saying that a plongeur is one of the slaves of the modern world. Not that there is any need to whine over him, for he is better off than many manual workers, but still, he is no freer than if he were bought and sold. His work is servile and without art; he is paid just enough to keep him alive; his only holiday is the sack. He is cut off from marriage, or, if he marries, his wife must work too. Except by a lucky chance, he has no escape from this life, save into prison. At this moment there are men with university degrees scrubbing dishes in Paris for ten or fifteen hours a day. One cannot say that it is mere idleness on their part, for an idle man cannot be a plongeur; they have simply been trapped by a routine which makes thought impossible. If plongeurs thought at all, they would long ago have formed a union and gone on strike for better treatment. But they do not think, because they have no leisure for it; their life has made slaves of them.",
+          "zh": "我想首先應該指出，洗碗工是現代世界的奴隸之一。倒不是說有必要替他哭天搶地，畢竟他的處境比許多體力勞動者還要好些；但即便如此，他並不比被人買賣的奴隸自由多少。他的工作卑微而毫無技藝可言；他領的薪水只夠勉強糊口；他唯一的假期就是被解僱。他無緣成家，就算結了婚，妻子也必須出去工作。除非走了大運，否則他逃不出這種生活，唯一的去處就是監獄。就在這一刻，巴黎還有不少擁有大學文憑的人，每天刷上十個或十五個小時的盤子。你不能說他們只是出於懶惰，因為懶人是當不了洗碗工的；他們只是被一種讓人無法思考的日常作息困住了。如果洗碗工稍微動動腦筋，他們早就組織工會、發動罷工以爭取更好的待遇了。但他們不會思考，因為他們沒有閒暇思考；他們的生活已經把他們變成了奴隸。"
+        },
+        {
+          "en": "The question is, why does this slavery continue? People have a way of taking it for granted that all work is done for a sound purpose. They see somebody else doing a disagreeable job, and think that they have solved things by saying that the job is necessary. Coal-mining, for example, is hard work, but it is necessary—we must have coal. Working in the sewers is unpleasant, but somebody must work in the sewers. And similarly with a plongeur's work. Some people must feed in restaurants, and so other people must swab dishes for eighty hours a week. It is the work of civilization, therefore unquestionable. This point is worth considering.",
+          "zh": "問題在於，這種奴隸制為什麼會一直存在？人們總習慣理所當然地認為，所有的工作都有其正當的目的。他們看見別人在幹一份令人不快的活，便說這份工作是必要的，以為這樣就算解決了問題。比方說，挖煤很辛苦，但卻是必要的——我們必須有煤。在下水道裡工作很不好受，但總得有人去清理下水道。洗碗工的工作同理。既然總得有人在餐館裡吃飯，那就得有另一些人每週刷上八十個小時的碗。這是文明運作的一部分，因此無可置疑。這一點值得我們細究。"
+        },
+        {
+          "en": "Is a plongeur's work really necessary to civilization? We have a feeling that it must be 'honest' work, because it is hard and disagreeable, and we have made a sort of fetish of manual work. We see a man cutting down a tree, and we make sure that he is filling a social need, just because he uses his muscles; it does not occur to us that he may only be cutting down a beautiful tree to make room for a hideous statue. I believe it is the same with a plongeur. He earns his bread in the sweat of his brow, but it does not follow that he is doing anything useful; he may be only supplying a luxury which, very often, is not a luxury.",
+          "zh": "洗碗工的工作真的對文明不可或缺嗎？我們總覺得，既然這份活既辛苦又討厭，那它必然是「正派」的工作，因為我們對體力勞動懷有一種近乎迷信的崇拜。我們看見一個人在砍樹，只因為他動用了肌肉，就斷定他在滿足某種社會需求；我們從沒想過，他或許只是為了騰出地方立一座醜陋的雕像，才砍倒一棵美麗的大樹。我相信洗碗工也是如此。他汗流滿面地掙得麵包，但這並不表示他做的事情有任何用處；他可能只是在供應一種奢侈品，而這種奢侈品往往根本算不上什麼享受。"
+        },
+        {
+          "en": "As an example of what I mean by luxuries which are not luxuries, take an extreme case, such as one hardly sees in Europe. Take an Indian rickshaw puller, or a gharry pony. In any Far Eastern town there are rickshaw pullers by the hundred, black wretches weighing eight stone, clad in loin-cloths. Some of them are diseased; some of them are fifty years old. For miles on end they trot in the sun or rain, head down, dragging at the shafts, with the sweat dripping from their grey moustaches. When they go too slowly the passenger calls them bahinchut. They earn thirty or forty rupees a month, and cough their lungs out after a few years. The gharry ponies are gaunt, vicious things that have been sold cheap as having a few years' work left in them. Their master looks on the whip as a substitute for food. Their work expresses itself in a sort of equation—whip plus food equals energy; generally it is about sixty per cent whip and forty per cent food. Sometimes their necks are encircled by one vast sore, so that they drag all day on raw flesh. It is still possible to make them work, however; it is just a question of thrashing them so hard that the pain behind outweighs the pain in front. After a few years even the whip loses its virtue, and the pony goes to the knacker. These are instances of unnecessary work, for there is no real need for gharries and rickshaws; they only exist because Orientals consider it vulgar to walk. They are luxuries, and, as anyone who has ridden in them knows, very poor luxuries. They afford a small amount of convenience, which cannot possibly balance the suffering of the men and animals.",
+          "zh": "要舉例說明我所謂「算不上享受的奢侈品」，不妨看看一個在歐洲幾乎見不到的極端例子：印度的人力車夫，或是輕便馬車的小馬。在遠東的任何一座城鎮裡，都有成百上千名人力車夫，他們是一群皮膚黝黑、體重只有八英石、只纏著一塊兜襠布的可憐蟲。有些人身患疾病，有些人已經五十歲了。他們頂著烈日或大雨，低著頭拽著車轅，一路小跑好幾英里，汗水順著花白的鬍鬚往下滴。他們要是跑得太慢，乘客就會用下流的髒話罵他們。他們一個月掙三四十盧比，沒過幾年就把肺給咳壞了。至於拉馬車的小馬，則是些骨瘦如柴、性情暴躁的牲口，因為還剩幾年勞力而被賤價賣掉。主人把鞭子當作飼料的替代品。牠們的工作可以寫成一道算式——鞭子加飼料等於力氣；通常大約是六成鞭子配四成飼料。有時候牠們的脖子整圈都潰爛成一大片傷口，整天就用血肉模糊的皮肉拉車。即便如此，還是有辦法讓牠們幹活，無非是抽得夠狠，讓身後的劇痛蓋過身前的疼痛。過了幾年，連鞭子都不管用了，小馬就會被送進屠馬場。這些都是不必要勞動的實例，因為人們根本沒有真正需要馬車和人力車的理由；它們之所以存在，只是因為東方人覺得走路有失體面。它們是奢侈品，而且凡是坐過的人都知道，那是非常糟糕的奢侈品。它們帶來的那點微不足道的便利，根本無法與人畜所受的苦難相提並論。"
+        },
+        {
+          "en": "Similarly with the plongeur. He is a king compared with a rickshaw puller or a gharry pony, but his case is analogous. He is the slave of a hotel or a restaurant, and his slavery is more or less useless. For, after all, where is the real need of big hotels and smart restaurants? They are supposed to provide luxury, but in reality they provide only a cheap, shoddy imitation of it. Nearly everyone hates hotels. Some restaurants are better than others, but it is impossible to get as good a meal in a restaurant as one can get, for the same expense, in a private house. No doubt hotels and restaurants must exist, but there is no need that they should enslave hundreds of people. What makes the work in them is not the essentials; it is the shams that are supposed to represent luxury. Smartness, as it is called, means, in effect, merely that the staff work more and the customers pay more; no one benefits except the proprietor, who will presently buy himself a striped villa at Deauville. Essentially, a 'smart' hotel is a place where a hundred people toil like devils in order that two hundred may pay through the nose for things they do not really want. If the nonsense were cut out of hotels and restaurants, and the work done with simple efficiency, plongeurs might work six or eight hours a day instead often or fifteen.",
+          "zh": "洗碗工的情況也差不多。跟人力車夫或馬車小馬相比，他簡直像個國王，但兩者的處境如出一轍。他是大飯店或餐館的奴隸，而他的奴役或多或少是毫無用處的。說到底，大型飯店和高級餐館究竟有什麼真正的必要？它們號稱提供奢華享受，實際上提供的卻只是廉價、粗劣的贗品。幾乎人人都討厭住飯店。餐館固然有好有壞，但花同樣的錢，你在餐館裡絕對吃不到像私人家庭裡那麼好的飯菜。飯店和餐館無疑必須存在，卻沒有必要為此奴役成百上千的人。讓裡面工作如此繁重的，並非基本需求，而是那些用來裝點奢華門面的虛假排場。所謂的「高級」，實際上不過是員工幹得更累、客人付得更多；除了老闆誰也沒有好處，而老闆很快就能在多維爾給自己買下一棟條紋別墅。從本質上講，一家「高級」飯店就是這樣一個地方：一百個人像魔鬼一樣賣命勞作，只為了讓兩百個人花大冤枉錢，去買些他們其實並不想要的東西。如果把飯店和餐館裡那些荒唐的排場砍掉，用簡潔高效的方式運轉，洗碗工每天只要工作六到八個小時，而不是十個或十五個小時。"
+        },
+        {
+          "en": "Suppose it is granted that a plongeur's work is more or less useless. Then the question follows, Why does anyone want him to go on working? I am trying to go beyond the immediate economic cause, and to consider what pleasure it can give anyone to think of men swabbing dishes for life. For there is no doubt that people—comfortably situated people—do find a pleasure in such thoughts. A slave, Marcus Cato said, should be working when he is not sleeping. It does not matter whether his work is needed or not, he must work, because work in itself is good—for slaves, at least. This sentiment still survives, and it has piled up mountains of useless drudgery.",
+          "zh": "姑且承認洗碗工的工作大致是無用的。那麼緊接著的問題就是：為什麼還有人希望他繼續幹下去？我試圖越過直接的經濟原因，去思索一個問題——想到有人一輩子都在刷盤子，究竟能給別人帶來什麼快感？因為毫無疑問，有些人——生活優渥的人——確實能從這種念頭裡得到快感。馬爾庫斯・加圖說過，奴隸不睡覺的時候就應該幹活。不管他的勞動有沒有必要，他都必須幹活，因為勞動本身就是好事——至少對奴隸而言如此。這種心態至今依然存在，並且堆積起了如山一般無用的苦役。"
+        },
+        {
+          "en": "I believe that this instinct to perpetuate useless work is, at bottom, simply fear of the mob. The mob (the thought runs) are such low animals that they would be dangerous if they had leisure; it is safer to keep them too busy to think. A rich man who happens to be intellectually honest, if he is questioned about the improvement of working conditions, usually says something like this:",
+          "zh": "我相信，這種讓無用勞動延續下去的本能，說到底不過是出於對暴民的恐懼。人們暗自覺得，暴民是如此低劣的畜生，一旦有了閒暇就會變得危險；最穩妥的辦法，就是讓他們忙得沒工夫思考。一個恰好在理智上還算誠實的富人，如果被問起改善勞動條件的事，通常會說出類似下面這番話："
+        },
+        {
+          "en": "'We know that poverty is unpleasant; in fact, since it is so remote, we rather enjoy harrowing ourselves with the thought of its unpleasantness. But don't expect us to do anything about it. We are sorry for you lower classes, just as we are sorry for a, cat with the mange, but we will fight like devils against any improvement of your condition. We feel that you are much safer as you are. The present state of affairs suits us, and we are not going to take the risk of setting you free, even by an extra hour a day. So, dear brothers, since evidently you must sweat to pay for our trips to Italy, sweat and be damned to you.'",
+          "zh": "「我們知道貧窮很不好受；事實上，正因為它離我們那麼遙遠，我們反而頗喜歡想想它的苦處來折磨一下自己的良心。但別指望我們會為此做點什麼。我們同情你們下層階級，就像同情一隻長滿疥癬的貓，但只要涉及改善你們的處境，我們就會像魔鬼一樣拚死反對。我們覺得你們維持現狀安全得多。現在的局面正合我們心意，我們絕不冒險把你們解放出來，哪怕每天多給你們一小時自由也不行。所以，親愛的弟兄們，既然顯然你們得流汗才能供我們去義大利旅行，那你們就去流汗吧，管你們死活。」"
+        },
+        {
+          "en": "This is particularly the attitude of intelligent, cultivated people; one can read the substance of it in a hundred essays. Very few cultivated people have less than (say) four hundred pounds a year, and naturally they side with the rich, because they imagine that any liberty conceded to the poor is a threat to their own liberty. Foreseeing some dismal Marxian Utopia as the alternative, the educated man prefers to keep things as they are. Possibly he does not like his fellow-rich very much, but he supposes that even the vulgarest of them are less inimical to his pleasures, more his kind of people, than the poor, and that he had better stand by them. It is this fear of a supposedly dangerous mob that makes nearly all intelligent people conservative in their opinions.",
+          "zh": "這尤其是聰明、有教養的人所抱持的態度；我們可以在上百篇文章裡讀到這層意思。有教養的人當中，年收入低於四百英鎊的寥寥無幾，他們自然會站在富人那一邊，因為他們以為，只要讓窮人多得一分自由，就會威脅到他們自己的自由。受過教育的人預見到另一種選擇會是某種陰鬱的馬克思主義烏托邦，因此寧願維持現狀。他或許並不怎麼喜歡其他的富人，但他覺得，即便是最粗俗的富人，比起窮人來也較不會妨礙他的享樂，跟自己更算是同一路人，所以最好還是站在他們這邊。正是這種對所謂危險暴民的恐懼，讓幾乎所有聰明人在觀點上都趨於保守。"
+        },
+        {
+          "en": "Fear of the mob is a superstitious fear. It is based on the idea that there is some mysterious, fundamental difference between rich and poor, as though they were two different races, like Negroes and white men. But in reality there is no such difference. The mass of the rich and the poor are differentiated by their incomes and nothing else, and the average millionaire is only the average dishwasher dressed in a new suit. Change places, and handy dandy, which is the justice, which is the thief? Everyone who has mixed on equal terms with the poor knows this quite well. But the trouble is that intelligent, cultivated people, the very people who might be expected to have liberal opinions, never do mix with the poor. For what do the majority of educated people know about poverty? In my copy of Villon's poems the editor has actually thought it necessary to explain the line 'Ne pain ne voyent qu'aux fenestres' by a footnote; so remote is even hunger from the educated man's experience.",
+          "zh": "對暴民的恐懼是一種迷信的恐懼。它建立在一種觀念之上，以為富人和窮人之間存在某種神祕而根本的差異，彷彿他們是兩個不同的種族，就像黑人和白人一樣。可實際上根本沒有這種差異。絕大多數富人和窮人的區別只在於收入，此外別無二致；普通的百萬富翁不過是換了身新西裝的普通洗碗工。彼此換個位置，猜猜看吧，哪個是法官，哪個是小偷？凡是曾以平等身分和窮人打過交道的人，都十分清楚這一點。然而問題在於，那些聰明、有教養、本該持有開明見解的人，卻從來不跟窮人來往。畢竟，大多數受過教育的人對貧窮又了解多少呢？在我那本維庸詩集裡，編者竟然覺得有必要為「除了櫥窗裡，他們見不著麵包」這句詩加上腳註來解釋；就連飢餓，都離受過教育的人的生活經驗如此遙遠。"
+        },
+        {
+          "en": "From this ignorance a superstitious fear of the mob results quite naturally. The educated man pictures a horde of submen, wanting only a day's liberty to loot his house, burn his books, and set him to work minding a machine or sweeping out a lavatory. 'Anything,' he thinks, 'any injustice, sooner than let that mob loose.' He does not see that since there is no difference between the mass of rich and poor, there is no question of setting the mob loose. The mob is in fact loose now, and—in the shape of rich men—is using its power to set up enormous treadmills of boredom, such as 'smart' hotels.",
+          "zh": "由這種無知，很自然地滋生出對暴民的迷信恐懼。受過教育的人想像出一群野蠻的劣等人，只要得到一天自由，就會衝進他家大肆劫掠，燒掉他的藏書，逼他去照看機器或打掃廁所。「什麼都行，」他心想，「哪怕再不公正也無所謂，只要別把那群暴民放出來就好。」他看不見的是，既然大多數富人和窮人之間並無二致，那根本就不存在什麼放出暴民的問題。暴民其實早就被放出來了，而且正以富人的面目，運用手中的權力建造起一座座龐大而乏味的苦役磨坊，例如那些「高級」飯店。"
+        },
+        {
+          "en": "To sum up. A plongeur is a slave, and a wasted slave, doing stupid and largely unnecessary work. He is kept at work, ultimately, because of a vague feeling that he would be dangerous if he had leisure. And educated people, who should be on his side, acquiesce in the process, because they know nothing about him and consequently are afraid of him. I say this of the plongeur because it is his case I have been considering; it would apply equally to numberless other types of worker. These are only my own ideas about the basic facts of a plongeur's life, made without reference to immediate economic questions, and no doubt largely platitudes. I present them as a sample of the thoughts that are put into one's head by working in an hotel.",
+          "zh": "總而言之。洗碗工是個奴隸，而且是個被白白浪費的奴隸，幹著愚蠢且多半毫無必要的工作。他之所以一直被迫勞作，歸根究柢，是出於一種模糊的感覺，認為他一旦有了閒暇就會變得危險。而原本應該站在他這一邊的受過教育的人，卻默許了這一切，因為他們對他一無所知，進而對他心懷恐懼。我拿洗碗工來說事，只是因為我探討的正好是他的處境；這番話同樣適用於無數其他類型的勞動者。這些只是我個人對於洗碗工生活基本事實的一點淺見，沒有涉及直接的經濟問題，而且多半都是老生常談。我把它們寫出來，不過是作為一個樣本，展示在飯店工作會讓人腦子裡生出什麼樣的念頭。"
+        }
+      ]
     },
     {
       "number": 23,
