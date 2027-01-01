@@ -46,6 +46,7 @@ const VIGNETTES = {
 const state = {
   book: null,
   currentChapterNum: null,
+  activePartFilter: 'all',
   chapterCache: new Map(),
   glossaryMap: new Map(),
   glossaryRegex: null,
@@ -77,6 +78,7 @@ const els = {
   authorNoteGuideLink: document.getElementById('authorNoteGuideLink'),
   browseGalleryBtn: document.getElementById('browseGalleryBtn'),
   gallerySection: document.getElementById('gallerySection'),
+  partFilter: document.getElementById('partFilter'),
   chapterGallery: document.getElementById('chapterGallery'),
   upcomingGrid: document.getElementById('upcomingGrid'),
   guideView: document.getElementById('guideView'),
@@ -254,17 +256,20 @@ function renderToc() {
 }
 
 function renderGallery() {
-  const available = state.book.chapters.filter((c) => c.available);
+  const available = state.book.chapters.filter(
+    (c) => c.available && (state.activePartFilter === 'all' || c.part === state.activePartFilter)
+  );
   els.chapterGallery.innerHTML = available.map((ch) => {
     const artHtml = ch.illustration
       ? `<img src="${escapeHtml(ch.illustration.src)}" alt="${escapeHtml(ch.illustration.caption_zh)}" loading="lazy" />`
       : `<div class="card-vignette">${VIGNETTES[ch.vignette] || VIGNETTES.nib}</div>`;
+    const cityTag = ch.part === 'paris' ? 'PARIS' : 'LONDON';
     return `
       <button class="chapter-card" data-chapter="${ch.number}">
         <div class="card-art">${artHtml}</div>
         <div class="card-body">
           <div class="card-meta">
-            <span>CHAPTER ${ch.roman}</span>
+            <span>${cityTag} · CH. ${ch.roman}</span>
             <span>約 ${ch.readingMinutes} 分鐘</span>
           </div>
           <h3 class="card-title-zh">${escapeHtml(ch.title_zh)}</h3>
@@ -499,9 +504,9 @@ function renderChapterPager(currentNum) {
     `
     : `
       <button class="pager-btn next" data-action="cover">
-        <span class="pager-dir">巴黎篇全二十二章完 →</span>
-        <span class="pager-title">回到封面與插畫目錄</span>
-        <span class="pager-sub">Back to Cover & Gallery</span>
+        <span class="pager-dir">全書三十八章完 →</span>
+        <span class="pager-title">回到封面與全書畫廊</span>
+        <span class="pager-sub">Back to Cover & Complete Gallery</span>
       </button>
     `;
 
@@ -617,6 +622,16 @@ function bindEvents() {
 
   els.coverImage.addEventListener('click', () => {
     openLightbox(els.coverImage.src, '1929 年巴黎左岸・金雞街黃昏 — Dusk on Rue du Coq d’Or');
+  });
+
+  els.partFilter?.addEventListener('click', (e) => {
+    const tab = e.target.closest('[data-part]');
+    if (!tab) return;
+    state.activePartFilter = tab.dataset.part;
+    els.partFilter.querySelectorAll('.part-tab').forEach((btn) => {
+      btn.classList.toggle('active', btn === tab);
+    });
+    renderGallery();
   });
 
   els.tocTrigger.addEventListener('click', () => {

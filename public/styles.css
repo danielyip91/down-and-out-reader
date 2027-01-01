@@ -1149,6 +1149,44 @@ html[data-theme="midnight"] .primary-btn {
   font-size: calc(0.95rem * var(--reading-scale));
 }
 
+.part-filter {
+  margin-top: 1.4rem;
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.45rem;
+}
+
+.part-tab {
+  padding: 0.48rem 1.05rem;
+  border-radius: 999px;
+  border: 1px solid var(--rule-strong);
+  background: var(--bg-card);
+  color: var(--ink-soft);
+  font-family: var(--font-zh);
+  font-size: 0.85rem;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.part-tab:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.part-tab.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #faf7f0;
+  font-weight: 500;
+}
+
+html[data-theme="midnight"] .part-tab.active {
+  color: #182026;
+  font-weight: 600;
+}
+
 .chapter-gallery {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(305px, 1fr));
