@@ -3283,7 +3283,11 @@
       "title_zh": "流浪漢派迪素描",
       "wordCount": 1259,
       "readingMinutes": 6,
-      "illustration": null,
+      "illustration": {
+        "src": "./illustrations/ch28.jpg",
+        "caption_zh": "河堤長椅上的流浪漢派迪",
+        "caption_en": "Paddy on the Embankment Bench"
+      },
       "vignette": "emigre",
       "paragraphs": [
         {
@@ -3353,7 +3357,11 @@
       "title_zh": "救世軍收容所與廉價旅舍",
       "wordCount": 2275,
       "readingMinutes": 10,
-      "illustration": null,
+      "illustration": {
+        "src": "./illustrations/ch29.jpg",
+        "caption_zh": "霧夜煤氣燈下的廉價旅舍入口",
+        "caption_en": "Entering the Gaslit London Lodging-House"
+      },
       "vignette": "bureau",
       "paragraphs": [
         {
@@ -3965,7 +3973,11 @@
       "title_zh": "下賓菲爾德救濟院",
       "wordCount": 2163,
       "readingMinutes": 10,
-      "illustration": null,
+      "illustration": {
+        "src": "./illustrations/ch35.jpg",
+        "caption_zh": "下賓菲爾德橡樹下的秋日午後",
+        "caption_en": "Autumn Afternoon on Lower Binfield Green"
+      },
       "vignette": "bureau",
       "paragraphs": [
         {
