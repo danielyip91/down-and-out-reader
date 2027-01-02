@@ -1677,7 +1677,11 @@
       "title_zh": "咖啡間的烈火時光",
       "wordCount": 1919,
       "readingMinutes": 9,
-      "illustration": null,
+      "illustration": {
+        "src": "./illustrations/ch11.jpg",
+        "caption_zh": "咖啡間裡的黃銅壺與蒸氣",
+        "caption_en": "Brass Urns and Steam in the Cafeterie"
+      },
       "vignette": "emigre",
       "paragraphs": [
         {
@@ -1797,7 +1801,11 @@
       "title_zh": "大飯店裡的階級秩序",
       "wordCount": 1670,
       "readingMinutes": 8,
-      "illustration": null,
+      "illustration": {
+        "src": "./illustrations/ch13.jpg",
+        "caption_zh": "飯店走廊裡的嚴密階級",
+        "caption_en": "The Hierarchy of the Hotel Back-Stairs"
+      },
       "vignette": "bureau",
       "paragraphs": [
         {
@@ -1985,7 +1993,11 @@
       "title_zh": "瓦倫蒂向聖埃洛伊絲禱告",
       "wordCount": 1764,
       "readingMinutes": 8,
-      "illustration": null,
+      "illustration": {
+        "src": "./illustrations/ch15.jpg",
+        "caption_zh": "巴黎老教堂裡的燭光禱告",
+        "caption_en": "Valenti Praying by Candlelight"
+      },
       "vignette": "nib",
       "paragraphs": [
         {
@@ -2175,7 +2187,11 @@
       "title_zh": "洗碗工的日常節奏",
       "wordCount": 1127,
       "readingMinutes": 5,
-      "illustration": null,
+      "illustration": {
+        "src": "./illustrations/ch16.jpg",
+        "caption_zh": "晨霧中走向地鐵口的洗碗工",
+        "caption_en": "Early Dawn Outside the Paris Métro"
+      },
       "vignette": "pawnshop",
       "paragraphs": [
         {
@@ -2279,7 +2295,11 @@
       "title_zh": "查理的產院奇談",
       "wordCount": 821,
       "readingMinutes": 4,
-      "illustration": null,
+      "illustration": {
+        "src": "./illustrations/ch18.jpg",
+        "caption_zh": "深夜酒館角落裡的查理長談",
+        "caption_en": "Charlie’s Late-Night Tale at the Bistro"
+      },
       "vignette": "emigre",
       "paragraphs": [
         {
@@ -2385,7 +2405,11 @@
       "title_zh": "客棧開張",
       "wordCount": 1856,
       "readingMinutes": 8,
-      "illustration": null,
+      "illustration": {
+        "src": "./illustrations/ch19.jpg",
+        "caption_zh": "暮色燈籠下的約翰・科塔德客棧",
+        "caption_en": "The Auberge de Jehan Cottard at Dusk"
+      },
       "vignette": "bureau",
       "paragraphs": [
         {
@@ -2577,7 +2601,11 @@
       "title_zh": "廚房混戰與脫身",
       "wordCount": 1257,
       "readingMinutes": 6,
-      "illustration": null,
+      "illustration": {
+        "src": "./illustrations/ch21.jpg",
+        "caption_zh": "解下圍裙步入午夜巴黎庭院",
+        "caption_en": "Hanging Up the Apron at Midnight"
+      },
       "vignette": "nib",
       "paragraphs": [
         {
@@ -2717,7 +2745,11 @@
       "title_zh": "守財奴老魯科爾",
       "wordCount": 1326,
       "readingMinutes": 6,
-      "illustration": null,
+      "illustration": {
+        "src": "./illustrations/ch23.jpg",
+        "caption_zh": "月色閣樓裡的守財奴老魯科爾",
+        "caption_en": "Old Roucolle in the Moonlit Garret"
+      },
       "vignette": "nib",
       "paragraphs": [
         {
@@ -2929,7 +2961,11 @@
       "title_zh": "倫敦東區的廉價旅社",
       "wordCount": 1766,
       "readingMinutes": 8,
-      "illustration": null,
+      "illustration": {
+        "src": "./illustrations/ch25.jpg",
+        "caption_zh": "倫敦東區廉價旅社的焦炭火爐旁",
+        "caption_en": "Toasting Bread by the East End Lodging Fire"
+      },
       "vignette": "bureau",
       "paragraphs": [
         {
@@ -3039,7 +3075,11 @@
       "title_zh": "羅姆頓之路與祈禱茶會",
       "wordCount": 1303,
       "readingMinutes": 6,
-      "illustration": null,
+      "illustration": {
+        "src": "./illustrations/ch26.jpg",
+        "caption_zh": "黃昏教會禮堂裡的熱茶與麵包",
+        "caption_en": "Hot Tea and Bread at the Parish Mission"
+      },
       "vignette": "pawnshop",
       "paragraphs": [
         {
